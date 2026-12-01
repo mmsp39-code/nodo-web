@@ -1638,9 +1638,8 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 @media (min-width:900px){body>nav .hamburger,#mobile-menu{display:none}}
 @media (max-width:599px){body>nav{height:60px;padding:0 14px 0 20px}body>nav .nav-actions{display:none}body>nav .hamburger{margin-left:auto}body>nav .nav-logo{gap:8px;font-size:22px}body>nav .nav-logo img{width:40px;height:40px}#hero.portada{padding-top:60px}#portada{max-width:430px;margin:0 auto}#mobile-menu{top:60px;max-height:calc(100vh - 60px);max-height:calc(100dvh - 60px)}}
 </style>
-<link rel="preload" as="image" href="img/portada/peluqueria-ancho.jpg" media="(min-width: 600px)">
-<link rel="preload" as="image" href="img/portada/peluqueria-alto.jpg" media="(max-width: 599px)">
-<link rel="preload" as="script" href="/nodo-portada.js">
+<link rel="preload" as="image" href="img/portada/peluqueria-ancho.jpg" media="(min-width: 760px)">
+<link rel="preload" as="image" href="img/portada/peluqueria-alto.jpg" media="(max-width: 759px)">
 <style id="demo-escaparate">
 section#demo{display:block!important;background:#fff!important;padding:44px 0 56px!important;margin:0!important;max-width:none!important;position:relative;z-index:1;color:#0F1420;font-family:'Schibsted Grotesk',sans-serif;text-align:left}
 section#demo::before,section#demo::after{display:none!important}
@@ -1722,10 +1721,6 @@ section#demo::before,section#demo::after{display:none!important}
 #demo .dv-aviso small{display:block;font-size:14px;color:#3E4657}
 @keyframes dvsube{from{opacity:0;transform:translateY(8px)}}
 @keyframes dventra{from{opacity:0;transform:translateX(-120px) scale(1.12)}}
-@media (max-width:1099px){
-  #demo .dv{grid-template-columns:minmax(0,1fr)}
-  #demo .dv-texto{padding:32px 30px 6px}
-}
 @media (max-width:759px){
   section#demo{padding:28px 0 40px!important}
   #demo .dv{width:calc(100% - 16px);border-width:5px}
@@ -1743,6 +1738,56 @@ section#demo::before,section#demo::after{display:none!important}
   #demo .dv-aviso{position:static;width:auto;order:2;display:none;transform:none}
   #demo .dv-aviso.si{display:flex;animation:dvsube .4s both}
 }
+/* Bloque único: portada + demo */
+section#demo{--acento:#E11D48;--fuerte:#BE123C;--rgb:225,29,72;--fondo-demo:url(img/portada/peluqueria-ancho.jpg);--cab:url(img/portada/cab-peluqueria.jpg);padding:80px 0 40px!important;font-family:'Schibsted Grotesk',sans-serif;line-height:normal;text-align:left}
+@media (min-height:880px){section#demo{padding-top:88px!important}}
+#demo .dv{display:grid;grid-template-columns:clamp(400px,38vw,540px) minmax(0,1fr);align-items:center;min-height:var(--alto,600px)}
+#demo .dv-texto{display:flex;flex-direction:column;align-items:flex-start;padding:22px 0 22px 42px;zoom:var(--zt,1)}
+#demo h1{margin:0;font:800 clamp(40px,4.3vw,60px)/1.02 'Schibsted Grotesk',sans-serif;letter-spacing:-.03em;color:#fff;text-align:left;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+#demo h1 span{display:block;margin-top:14px;max-width:21em;font-size:20px;line-height:1.3;letter-spacing:-.01em;font-weight:700;text-wrap:balance}
+#demo .dv-texto p{margin:0;max-width:420px;font-size:16.5px;line-height:1.45;color:rgba(255,255,255,.92);text-shadow:0 1px 8px rgba(0,0,0,.55)}
+#demo .dv-texto p.dv-secre{margin-top:12px}
+#demo .dv-elige{margin-top:16px}
+#demo .dv-texto p.dv-pide{margin-top:14px;font-size:15px}
+#demo .dv-quiero{display:inline-block;margin-top:14px;box-shadow:0 0 0 1.5px rgba(255,255,255,.35),0 12px 28px rgba(0,0,0,.4)}
+#demo .dv-quiero:hover{background:#5324B8}
+#demo .dv-reinicia{margin-top:8px;min-height:32px;padding:2px 0}
+#demo .dv-texto p.dv-precio{margin-top:14px;font-size:14.5px;color:rgba(255,255,255,.86)}
+#demo .dv-precio strong{color:#fff}
+#demo .dv-dudas{display:flex;align-items:center;gap:8px;margin-top:8px;min-height:34px;color:#fff;font-size:15px;text-decoration:none;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+#demo .dv-dudas:hover{text-decoration:underline}
+#demo .dv-hueco{height:calc(774px*var(--k,.8) + 18px)}
+@media (min-width:760px){#demo .dv-escena{transform:scale(var(--k,.8))}}
+html:not(.js) #demo .dv-hueco{display:none}
+#nb-root.dv-aparta #nb-tip{display:none}
+@media (max-width:959px){
+  #demo .dv{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+  #demo .dv-texto{display:contents}
+  #demo .dv>.dv-texto>*{position:relative;z-index:2;order:5;align-self:flex-start;margin-left:30px;margin-right:30px}
+  #demo .dv>.dv-texto>h1{order:1;margin-top:26px;font-size:clamp(31px,8.4vw,52px)}
+  #demo h1 br{display:none}
+  #demo h1 span{margin-top:10px;font-size:17px}
+  #demo .dv>.dv-texto>.dv-elige{order:2;margin-top:12px;align-self:stretch}
+  #demo .dv-hueco{order:3}
+  #demo .dv>.dv-texto>.dv-reinicia{order:4}
+  #demo .dv>.dv-texto>.dv-dudas{margin-bottom:22px}
+}
+@media (max-width:759px){
+  section#demo{padding:68px 0 32px!important}
+  #demo .dv>.dv-texto>*{margin-left:16px;margin-right:16px}
+  #demo .dv>.dv-texto>h1{margin-top:18px;font-size:clamp(29px,8vw,44px)}
+  #demo .dv-miralo{display:none}
+  #demo .dv-tabs{display:flex;overflow-x:auto;gap:18px;scrollbar-width:none}
+  #demo .dv-tabs::-webkit-scrollbar{display:none}
+  #demo .dv-tabs button{flex:none}
+  #demo .dv-hueco{height:auto;padding:12px 10px 14px}
+  #demo .dv-persp{height:600px;height:clamp(390px,calc(100svh - 300px),600px)}
+  #nb-tip{display:none!important}
+  #nb-root #nb-bot{width:56px;height:56px}
+  #nb-root #nb-bot img{width:46px;height:46px}
+  #nb-root.dv-aparta #nb-bot{visibility:hidden}
+}
+@media (max-width:599px){section#demo{padding-top:66px!important}}
 @media (prefers-reduced-motion:reduce){#demo *{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -1753,7 +1798,7 @@ section#demo::before,section#demo::after{display:none!important}
      NAVBAR
 ════════════════════════════════════════ -->
 <nav>
-  <a href="#hero" class="nav-logo">
+  <a href="#demo" class="nav-logo">
     <img src="img/nodobots-asistente.png" alt="" width="46" height="46">
     <span>NodoBots</span>
   </a>
@@ -1803,191 +1848,46 @@ section#demo::before,section#demo::after{display:none!important}
      HERO
 ════════════════════════════════════════ -->
 <main id="contenido" tabindex="-1">
-<section id="hero" class="portada">
-<div id="portada"><div style="overflow: hidden; background: #FFFFFF; color: #0F1420; font-family: 'Schibsted Grotesk', sans-serif">
-<div class="vidrio" style="position: relative; margin: 0 12px; height: 712px; box-sizing: border-box; border: 8px solid #2B3038; border-radius: 10px; background: #1B2029; overflow: hidden; color: #FFFFFF; box-shadow: 0 0 0 1px #14171C">
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: var(--fondo) center / cover; opacity: 1; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: none; opacity: 0; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: none; opacity: 0; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: none; opacity: 0; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: none; opacity: 0; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: none; opacity: 0; transition: opacity 0.6s"></div>
-
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9,13,22,0.90) 0px, rgba(9,13,22,0.80) 396px, rgba(9,13,22,0.42) 516px, rgba(9,13,22,0.04) 726px)"></div>
-<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 482px; width: 7px; display: block; background: linear-gradient(90deg, #171A20, #3A414C 45%, #20242B); box-shadow: 0 0 14px rgba(0,0,0,0.35)"></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(190,215,255,0.16) 0%, rgba(190,215,255,0) 24%), linear-gradient(116deg, rgba(255,255,255,0) 44%, rgba(255,255,255,0.16) 44.2%, rgba(255,255,255,0.07) 54%, rgba(255,255,255,0) 54.2%, rgba(255,255,255,0) 57%, rgba(255,255,255,0.12) 57.2%, rgba(255,255,255,0.05) 60%, rgba(255,255,255,0) 60.2%)"></div>
-<div style="position: relative; max-width: 1500px; margin: 0 auto; display: flex; flex-direction: row; height: 100%">
-<section style="position: relative; z-index: 2; width: 486px; flex-shrink: 0; box-sizing: border-box; padding: 0 0 0 42px; display: flex; flex-direction: column; justify-content: center">
-<div style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 18px; zoom: 0.922">
-<h1 style="margin: 0; font-size: 58px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 800; text-shadow: 0 2px 18px rgba(0,0,0,0.45)">Tu cliente <span style="display: inline"><br></span>escribe. <br>La cita queda <span style="display: inline"><br></span>apuntada. <span style="display: block; margin-top: 16px; font-size: 21px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 700; text-wrap: balance">Chatbot y recepcionista virtual para negocios de Alzira y la Ribera Alta</span></h1>
-<p style="margin: 0; max-width: 390px; font-size: 17px; line-height: 1.45; color: rgba(255,255,255,0.94); text-shadow: 0 1px 8px rgba(0,0,0,0.55)">Y una secretaria virtual con IA que automatiza tus tareas repetitivas. También en Valencia.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 12px 22px; margin-top: 4px">
-<a href="#demo" style="display: flex; align-items: center; height: 54px; padding: 0 28px; border-radius: 27px; background: #6330D1; color: #FFFFFF; font-weight: 700; font-size: 17px; box-shadow: 0 0 0 1.5px rgba(255,255,255,0.35), 0 12px 28px rgba(0,0,0,0.40)">Probar la demo</a>
-<a href="#contacto" style="display: flex; align-items: center; font-weight: 700; font-size: 16px; border-bottom: 2px solid #FFFFFF; min-height: 30px">Quiero uno para mi negocio</a>
+<section id="demo">
+<div class="dv"><div class="dv-fondo" aria-hidden="true"></div>
+  <div class="dv-texto">
+    <h1>Tu cliente <br>escribe. <br>La cita queda <br>apuntada. <span>Chatbot y recepcionista virtual para negocios de Alzira y la Ribera Alta</span></h1>
+    <p class="dv-secre">Y una secretaria virtual con IA que automatiza tus tareas repetitivas. También en Valencia.</p>
+    <div class="dv-elige"><b class="dv-miralo">Míralo con tu negocio</b>
+    <div class="dv-tabs" role="group" aria-label="Tipo de negocio">
+      <button type="button" data-s="peluqueria">Peluquería</button><button type="button" data-s="restaurante">Restaurante</button><button type="button" data-s="clinica">Fisioterapia</button>
+      <button type="button" data-s="estetica">Estética</button><button type="button" data-s="dentista">Dentista</button><button type="button" data-s="lavanderia">Lavandería</button>
+    </div></div>
+    <p class="dv-pide">Pide cita en el móvil y mira cómo queda apuntada. Es una demostración con respuestas preparadas.</p>
+    <a class="dv-quiero" href="https://wa.me/34620502131?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20NodoBots" target="_blank" rel="noopener">Quiero uno para mi negocio</a>
+    <button type="button" class="dv-reinicia">Empezar de nuevo</button>
+    <p class="dv-precio">Desde <strong>97&nbsp;€ al mes</strong>, más configuración inicial desde 297&nbsp;€. Sin permanencia.</p>
+    <a class="dv-dudas" href="#asistente"><img src="img/nodobots-asistente.png" alt="" width="30" height="30">¿Dudas? Pregunta a nuestro asistente</a>
+  </div>
+  <div class="dv-hueco"><div class="dv-escena">
+    <div class="dv-luz" aria-hidden="true"></div>
+    <div class="dv-peana" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dv-persp"><div class="dv-movil"><i style="transform:translateZ(-14px);background:#9298A3"></i><i style="transform:translateZ(-13px);background:#9298A3"></i><i style="transform:translateZ(-12px);background:#B9BEC7"></i><i style="transform:translateZ(-11px);background:#B9BEC7"></i><i style="transform:translateZ(-10px);background:#B9BEC7"></i><i style="transform:translateZ(-9px);background:#B9BEC7"></i><i style="transform:translateZ(-8px);background:#C9CDD4"></i><i style="transform:translateZ(-7px);background:#C9CDD4"></i><i style="transform:translateZ(-6px);background:#C9CDD4"></i><i style="transform:translateZ(-5px);background:#C9CDD4"></i><i style="transform:translateZ(-4px);background:#AEB4BE"></i><i style="transform:translateZ(-3px);background:#AEB4BE"></i><i style="transform:translateZ(-2px);background:#AEB4BE"></i><i style="transform:translateZ(-1px);background:#AEB4BE"></i>
+      <div class="dv-marco"><div class="dv-negro"><div class="dv-pantalla">
+        <div class="dv-estado"><span class="dv-hora">22:14</span>
+          <svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true" fill="#0F1420"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="21" y="1" width="19" height="10" rx="3" fill="none" stroke="#0F1420" stroke-width="1.2"/><rect x="23" y="3" width="12" height="6" rx="1.5"/><rect x="41.5" y="4" width="2" height="4" rx="1"/></svg></div>
+        <span class="dv-camara" aria-hidden="true"></span>
+        <div class="dv-cab"><span class="dv-avatar"></span><div><strong class="dv-negocio">Peluquería Demo</strong><small>Asistente de ejemplo</small></div></div>
+        <div class="dv-msgs" aria-live="polite"></div>
+        <div class="dv-chips"></div>
+        <form class="dv-escribe"><input type="text" maxlength="120" autocomplete="off" placeholder="Escribe un mensaje" aria-label="Escribe un mensaje al asistente de la demo">
+          <button type="submit" aria-label="Enviar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></button></form>
+      </div></div></div>
+    </div></div>
+    <div class="dv-agenda"><div class="dv-agenda-cab"><strong class="dv-dia">Mañana</strong><span class="dv-agenda-de"></span></div><div class="dv-filas"></div></div>
+    <div class="dv-aviso" role="status"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></span><div><strong>Apuntado en tu agenda</strong><small></small></div></div>
+  </div></div>
+  <div class="dv-brillo" aria-hidden="true"></div>
 </div>
-<p style="margin: 0; max-width: 380px; font-size: 15px; line-height: 1.5; color: rgba(255,255,255,0.84); text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Desde <strong style="color: #FFFFFF">97&nbsp;€ al mes</strong>, más configuración inicial desde 297&nbsp;€. Sin permanencia.</p>
-<div style="margin-top: 10px">
-<div style="font-size: 15px; font-weight: 700; margin-bottom: 4px; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Míralo con tu negocio</div>
-<div role="group" aria-label="Tipo de negocio" style="display: grid; grid-template-columns: repeat(3, max-content); justify-content: flex-start; gap: 0 22px">
-
-<button type="button" aria-pressed="true" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid #E11D48; background: transparent; color: #FFFFFF; font-size: 15.5px; font-weight: 800; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Peluquería</button>
-
-<button type="button" aria-pressed="false" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid rgba(255,255,255,0.30); background: transparent; color: rgba(255,255,255,0.82); font-size: 15.5px; font-weight: 500; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Restaurante</button>
-
-<button type="button" aria-pressed="false" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid rgba(255,255,255,0.30); background: transparent; color: rgba(255,255,255,0.82); font-size: 15.5px; font-weight: 500; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Fisioterapia</button>
-
-<button type="button" aria-pressed="false" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid rgba(255,255,255,0.30); background: transparent; color: rgba(255,255,255,0.82); font-size: 15.5px; font-weight: 500; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Estética</button>
-
-<button type="button" aria-pressed="false" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid rgba(255,255,255,0.30); background: transparent; color: rgba(255,255,255,0.82); font-size: 15.5px; font-weight: 500; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Dentista</button>
-
-<button type="button" aria-pressed="false" style="height: 44px; padding: 0; border: 0; border-bottom: 4px solid rgba(255,255,255,0.30); background: transparent; color: rgba(255,255,255,0.82); font-size: 15.5px; font-weight: 500; text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,0.6)">Lavandería</button>
-
-</div></div>
-<a href="#asistente" style="display: flex; align-items: center; gap: 8px; margin-top: 4px; min-height: 36px; font-size: 15px; text-shadow: 0 1px 8px rgba(0,0,0,0.6)"><img src="img/nodobots-asistente.png" alt="" style="width: 30px; height: 30px">¿Dudas? Pregunta a nuestro asistente</a>
-</div>
+<div class="dv-repisa" aria-hidden="true"></div>
 </section>
-<section aria-label="Ejemplo: del mensaje a la cita" style="position: relative; flex: 1; min-width: 0; min-height: 0; color: #0F1420">
-<div style="position: absolute; left: 50%; top: 0px; width: 720px; height: 774px; margin-left: -360px; transform: scale(0.902); transform-origin: 50% 0">
-<div aria-hidden="true" style="position: absolute; left: -60px; top: -60px; width: 840px; height: 840px; background: radial-gradient(closest-side, rgba(225,29,72,0.20), rgba(225,29,72,0.07) 55%, rgba(225,29,72,0) 100%); transition: background 0.5s"></div>
-<div aria-hidden="true" style="position: absolute; left: -8px; top: 672px; width: 460px; height: 96px">
-<div style="position: absolute; left: -30px; right: -30px; bottom: -22px; height: 56px; border-radius: 50%; background: radial-gradient(closest-side, rgba(5,8,14,0.55), rgba(5,8,14,0))"></div>
-<div style="position: absolute; left: 0; right: 0; top: 36px; height: 60px; border-radius: 50%; background: linear-gradient(90deg, #8C929C, #E9E8E4 45%, #7E848F)"></div>
-<div style="position: absolute; left: 0; right: 0; top: 30px; height: 36px; background: linear-gradient(90deg, #8C929C, #E9E8E4 45%, #7E848F)"></div>
-<div style="position: absolute; left: 0; right: 0; top: 0; height: 60px; box-sizing: border-box; border-radius: 50%; background: radial-gradient(closest-side, #FFFFFF 30%, #E2E1DD); border: 3px solid #E11D48; box-shadow: 0 0 26px 3px #E11D48; transition: border-color 0.5s, box-shadow 0.5s"></div>
-<div style="position: absolute; left: 22%; right: 22%; top: 21px; height: 18px; border-radius: 50%; background: radial-gradient(closest-side, rgba(5,8,14,0.45), rgba(5,8,14,0))"></div>
-</div>
-<div style="position: absolute; left: 52px; top: 10px; width: 336px; height: 692px; perspective: 1600px">
-<div style="position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateY(-11deg)">
-<div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-14px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-13px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #B9BEC7; transform: translateZ(-12px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-11px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-10px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-9px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #B9BEC7; transform: translateZ(-8px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-7px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-6px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-5px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #B9BEC7; transform: translateZ(-4px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-3px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-2px)"></div><div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 54px; background: #9298A3; transform: translateZ(-1px)"></div><div aria-hidden="true" style="position: absolute; right: -3px; top: 150px; width: 5px; height: 92px; border-radius: 3px; background: #7D838F; transform: translateZ(-7px)"></div><div aria-hidden="true" style="position: absolute; right: -3px; top: 262px; width: 5px; height: 54px; border-radius: 3px; background: #7D838F; transform: translateZ(-7px)"></div>
-<div style="position: absolute; inset: 0; box-sizing: border-box; padding: 4px; border-radius: 54px; background: linear-gradient(145deg, #F4F5F7 0%, #A4AAB5 18%, #E9EBEF 42%, #8B919C 68%, #D5D8DE 100%); transform: translateZ(0.5px)">
-<div style="width: 100%; height: 100%; box-sizing: border-box; padding: 9px; border-radius: 50px; background: #07090D">
-<div style="position: relative; width: 100%; height: 100%; border-radius: 41px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
-<div style="height: 42px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 26px; font-size: 14px; font-weight: 700"><span>22:14</span>
-<svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true" fill="#0F1420"><rect x="0" y="8" width="3" height="4" rx="1"></rect><rect x="5" y="5" width="3" height="7" rx="1"></rect><rect x="10" y="2" width="3" height="10" rx="1"></rect><rect x="21" y="1" width="19" height="10" rx="3" fill="none" stroke="#0F1420" stroke-width="1.2"></rect><rect x="23" y="3" width="12" height="6" rx="1.5"></rect><rect x="41.5" y="4" width="2" height="4" rx="1"></rect></svg></div>
-<span aria-hidden="true" style="position: absolute; left: 50%; top: 13px; width: 17px; height: 17px; margin-left: -8px; border-radius: 50%; background: radial-gradient(circle at 38% 35%, #31405E 0, #0B0F18 38%, #05070A 100%)"></span>
-<div style="flex-shrink: 0; display: flex; align-items: center; gap: 11px; padding: 8px 16px 12px; border-bottom: 1px solid #E8EAEE">
-<span style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: url(img/portada/cab-peluqueria.jpg) center / cover; color: #FFFFFF; font-weight: 800; font-size: 19px; display: flex; align-items: center; justify-content: center"></span>
-<div><div style="font-weight: 800; font-size: 16px; line-height: 1.2">Peluquería Demo</div><div style="font-size: 13px; color: #565E6D">Asistente de ejemplo</div></div>
-</div>
-<div style="flex: 1; min-height: 0; padding: 12px 12px 2px; display: flex; flex-direction: column; justify-content: flex-end; gap: 9px; background: #F5F6F8">
-<div style="align-self: center; padding: 3px 12px; border-radius: 10px; background: #E9EBEF; color: #565E6D; font-size: 12px; font-weight: 600">Hoy</div>
-
-<div style="position: relative; align-self: flex-end; max-width: 86%">
-<div style="padding: 9px 13px 6px; border-radius: 18px 18px 5px 18px; background: #BE123C; color: #FFFFFF; font-size: 15px; line-height: 1.34; box-shadow: 0 1px 3px rgba(15,20,32,0.10); opacity: 1; transform: translateY(0px); transition: opacity 0.35s, transform 0.35s">Hola, ¿tenéis hueco mañana para cortarme el pelo?<div style="font-size: 11px; text-align: right; color: rgba(255,255,255,0.85)">22:14</div></div>
-<div aria-hidden="true" style="position: absolute; left: 0; top: 0; display: none; gap: 5px; padding: 14px 15px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; box-shadow: 0 1px 3px rgba(15,20,32,0.10)"><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.18s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.36s infinite"></span></div>
-</div>
-
-<div style="position: relative; align-self: flex-start; max-width: 86%">
-<div style="padding: 9px 13px 6px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; color: #0F1420; font-size: 15px; line-height: 1.34; box-shadow: 0 1px 3px rgba(15,20,32,0.10); opacity: 1; transform: translateY(0px); transition: opacity 0.35s, transform 0.35s">Sí. Mañana quedan libres las 11:30, 16:00 y 17:30. ¿Cuál te va mejor?<div style="font-size: 11px; text-align: right; color: #5F6776">22:14</div></div>
-<div aria-hidden="true" style="position: absolute; left: 0; top: 0; display: none; gap: 5px; padding: 14px 15px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; box-shadow: 0 1px 3px rgba(15,20,32,0.10)"><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.18s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.36s infinite"></span></div>
-</div>
-
-<div style="position: relative; align-self: flex-end; max-width: 86%">
-<div style="padding: 9px 13px 6px; border-radius: 18px 18px 5px 18px; background: #BE123C; color: #FFFFFF; font-size: 15px; line-height: 1.34; box-shadow: 0 1px 3px rgba(15,20,32,0.10); opacity: 1; transform: translateY(0px); transition: opacity 0.35s, transform 0.35s">A las 17:30<div style="font-size: 11px; text-align: right; color: rgba(255,255,255,0.85)">22:15</div></div>
-<div aria-hidden="true" style="position: absolute; left: 0; top: 0; display: none; gap: 5px; padding: 14px 15px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; box-shadow: 0 1px 3px rgba(15,20,32,0.10)"><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.18s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.36s infinite"></span></div>
-</div>
-
-<div style="position: relative; align-self: flex-start; max-width: 86%">
-<div style="padding: 9px 13px 6px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; color: #0F1420; font-size: 15px; line-height: 1.34; box-shadow: 0 1px 3px rgba(15,20,32,0.10); opacity: 1; transform: translateY(0px); transition: opacity 0.35s, transform 0.35s">Apuntado: mañana a las 17:30, corte. Te mando un recordatorio antes.<div style="font-size: 11px; text-align: right; color: #5F6776">22:15</div></div>
-<div aria-hidden="true" style="position: absolute; left: 0; top: 0; display: none; gap: 5px; padding: 14px 15px; border-radius: 18px 18px 18px 5px; background: #FFFFFF; box-shadow: 0 1px 3px rgba(15,20,32,0.10)"><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.18s infinite"></span><span style="width: 7px; height: 7px; border-radius: 50%; background: #565E6D; animation: punto 1s 0.36s infinite"></span></div>
-</div>
-
-</div>
-<div style="flex-shrink: 0; display: flex; gap: 8px; align-items: center; padding: 10px 14px 18px; background: #F5F6F8"><span style="flex: 1; padding: 10px 15px; border-radius: 22px; background: #FFFFFF; border: 1px solid #DDE0E6; font-size: 14px; color: #565E6D">Escribe un mensaje</span><span style="width: 40px; height: 40px; border-radius: 50%; background: #BE123C; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7.5 3L13.5 21z"></path></svg></span></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(112deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.06) 22%, rgba(255,255,255,0) 22.4%)"></div>
-</div></div></div></div></div>
-<div style="position: absolute; left: 372px; top: 218px; width: 330px; z-index: 3; border-radius: 22px; background: #FFFFFF; box-shadow: 0 2px 6px rgba(15,20,32,0.08), 0 34px 70px rgba(15,20,32,0.22)">
-<div style="box-sizing: border-box; height: 124px; padding: 0 18px 12px; border-radius: 22px 22px 0 0; background: linear-gradient(180deg, rgba(10,14,24,0.05) 20%, rgba(10,14,24,0.78) 100%), url(img/portada/cab-peluqueria.jpg) center / cover; color: #FFFFFF; display: flex; flex-direction: column; justify-content: flex-end">
-<div style="font-size: 27px; font-weight: 800; line-height: 1.1">Mañana</div><div style="font-size: 14px">Agenda de Peluquería Demo</div></div>
-<div style="padding-bottom: 12px">
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">09:00</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #F1F2F5; border: 1.5px solid #F1F2F5; color: #0F1420; font-size: 15px; font-weight: 500">Corte y color</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">10:00</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #F1F2F5; border: 1.5px solid #F1F2F5; color: #0F1420; font-size: 15px; font-weight: 500">Mechas</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">11:30</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #FFFFFF; border: 1.5px dashed #C3C8D2; color: #565E6D; font-size: 15px; font-weight: 500">Libre</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">13:00</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #F1F2F5; border: 1.5px solid #F1F2F5; color: #0F1420; font-size: 15px; font-weight: 500">Tinte</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">16:00</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #FFFFFF; border: 1.5px dashed #C3C8D2; color: #565E6D; font-size: 15px; font-weight: 500">Libre</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 5; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">17:30</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #FFFFFF; border: 1.5px dashed #C3C8D2; color: #565E6D; font-size: 15px; font-weight: 500">Libre</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: flex; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-<div style="position: relative; z-index: 1; height: 46px; box-sizing: border-box; display: flex; align-items: center; padding: 0 12px 0 18px">
-<span style="width: 56px; flex-shrink: 0; font-size: 14.5px; font-weight: 600; color: #565E6D">19:00</span>
-<span style="flex: 1; box-sizing: border-box; height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: 11px; background: #F1F2F5; border: 1.5px solid #F1F2F5; color: #0F1420; font-size: 15px; font-weight: 500">Balayage</span>
-<div style="position: absolute; left: 74px; right: 12px; top: 4px; height: 38px; display: none; transform: translateX(0px); transition: transform 0.9s cubic-bezier(0.35, 0, 0.25, 1)">
-<div style="flex: 1; display: flex; transform: translateY(0px); transition: transform 0.9s cubic-bezier(0.6, 0, 0.2, 1)">
-<div style="flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 11px; background: #BE123C; color: #FFFFFF; font-size: 15px; font-weight: 700; white-space: nowrap; opacity: 1; transform: scale(1); box-shadow: 0 0 0 rgba(15,20,32,0); transition: opacity 0.3s, transform 0.3s, box-shadow 0.3s"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5.2 5.2L20 6.8"></path></svg><span style="flex: 1">Corte</span><span style="font-size: 12.5px; font-weight: 600">Nueva</span></div>
-</div></div>
-</div>
-
-</div></div>
-<div style="position: absolute; left: 398px; top: 112px; width: 304px; z-index: 6; box-sizing: border-box; display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-radius: 18px; background: rgba(255,255,255,0.96); box-shadow: 0 2px 6px rgba(15,20,32,0.08), 0 22px 44px rgba(15,20,32,0.18); opacity: 1; transform: translateY(0px); transition: opacity 0.4s, transform 0.4s">
-<span style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 12px; background: #BE123C; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4M16 3v4M4 10h16m-11 4.5 2.2 2.2 4-4"></path></svg></span>
-<div><div style="font-size: 15px; font-weight: 800">Apuntado en tu agenda</div><div style="font-size: 14px; color: #3E4657">Mañana a las 17:30: corte</div></div></div>
-</div>
-</section>
-</div>
-<div aria-hidden="true" style="position: absolute; inset: 0; z-index: 8; pointer-events: none; background: linear-gradient(116deg, rgba(255,255,255,0) 62%, rgba(255,255,255,0.10) 74%, rgba(255,255,255,0.02) 84%, rgba(255,255,255,0) 84.2%, rgba(255,255,255,0) 87%, rgba(255,255,255,0.09) 87.2%, rgba(255,255,255,0.03) 91%, rgba(255,255,255,0) 91.2%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.45), inset 0 0 46px rgba(0,0,0,0.30)"></div>
-</div>
-<div aria-hidden="true" style="height: 14px; margin: 0 4px; border-radius: 0 0 7px 7px; background: linear-gradient(180deg, #F1EEE8, #C4BFB5); box-shadow: 0 5px 10px rgba(15,20,32,0.18)"></div>
-</div></div>
-</section>
-<script src="/nodo-portada.js" onerror="document.documentElement.classList.remove('js')"></script>
 
 
-<!-- ═══════════════════════════════════════
-     DEMO INTERACTIVA (movida aquí desde más abajo)
-════════════════════════════════════════ -->
 <style>
   /* ── DEMO NUEVA ── */
   .demo-header { text-align:center; margin-bottom:2.5rem; }
@@ -2247,43 +2147,7 @@ section#demo::before,section#demo::after{display:none!important}
   }
 </style>
 
-<section id="demo">
-<div class="dv"><div class="dv-fondo" aria-hidden="true"></div>
-  <div class="dv-texto">
-    <h2>Escríbele al bot como si fueras un cliente</h2>
-    <p>Elige tu negocio, pide cita y mira cómo queda apuntada. Es una demostración con respuestas preparadas.</p>
-    <b class="dv-miralo">Míralo con tu negocio</b>
-    <div class="dv-tabs" role="group" aria-label="Tipo de negocio">
-      <button type="button" data-s="peluqueria">Peluquería</button><button type="button" data-s="restaurante">Restaurante</button><button type="button" data-s="clinica">Fisioterapia</button>
-      <button type="button" data-s="estetica">Estética</button><button type="button" data-s="dentista">Dentista</button><button type="button" data-s="lavanderia">Lavandería</button>
-    </div>
-    <div class="dv-acciones">
-      <a class="dv-quiero" href="https://wa.me/34620502131?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20NodoBots" target="_blank" rel="noopener">Quiero uno para mi negocio</a>
-      <button type="button" class="dv-reinicia">Empezar de nuevo</button>
-    </div>
-  </div>
-  <div class="dv-hueco"><div class="dv-escena">
-    <div class="dv-luz" aria-hidden="true"></div>
-    <div class="dv-peana" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="dv-persp"><div class="dv-movil"><i style="transform:translateZ(-14px);background:#9298A3"></i><i style="transform:translateZ(-13px);background:#9298A3"></i><i style="transform:translateZ(-12px);background:#B9BEC7"></i><i style="transform:translateZ(-11px);background:#B9BEC7"></i><i style="transform:translateZ(-10px);background:#B9BEC7"></i><i style="transform:translateZ(-9px);background:#B9BEC7"></i><i style="transform:translateZ(-8px);background:#C9CDD4"></i><i style="transform:translateZ(-7px);background:#C9CDD4"></i><i style="transform:translateZ(-6px);background:#C9CDD4"></i><i style="transform:translateZ(-5px);background:#C9CDD4"></i><i style="transform:translateZ(-4px);background:#AEB4BE"></i><i style="transform:translateZ(-3px);background:#AEB4BE"></i><i style="transform:translateZ(-2px);background:#AEB4BE"></i><i style="transform:translateZ(-1px);background:#AEB4BE"></i>
-      <div class="dv-marco"><div class="dv-negro"><div class="dv-pantalla">
-        <div class="dv-estado"><span class="dv-hora">22:14</span>
-          <svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true" fill="#0F1420"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="21" y="1" width="19" height="10" rx="3" fill="none" stroke="#0F1420" stroke-width="1.2"/><rect x="23" y="3" width="12" height="6" rx="1.5"/><rect x="41.5" y="4" width="2" height="4" rx="1"/></svg></div>
-        <span class="dv-camara" aria-hidden="true"></span>
-        <div class="dv-cab"><span class="dv-avatar"></span><div><strong class="dv-negocio">Peluquería Demo</strong><small>Asistente de ejemplo</small></div></div>
-        <div class="dv-msgs" aria-live="polite"></div>
-        <div class="dv-chips"></div>
-        <form class="dv-escribe"><input type="text" maxlength="120" autocomplete="off" placeholder="Escribe un mensaje" aria-label="Escribe un mensaje al asistente de la demo">
-          <button type="submit" aria-label="Enviar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></button></form>
-      </div></div></div>
-    </div></div>
-    <div class="dv-agenda"><div class="dv-agenda-cab"><strong class="dv-dia">Mañana</strong><span class="dv-agenda-de"></span></div><div class="dv-filas"></div></div>
-    <div class="dv-aviso" role="status"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></span><div><strong>Apuntado en tu agenda</strong><small></small></div></div>
-  </div></div>
-  <div class="dv-brillo" aria-hidden="true"></div>
-</div>
-<div class="dv-repisa" aria-hidden="true"></div>
-</section>
+
 
 
 <!-- ═══════════════════════════════════════
@@ -2697,7 +2561,7 @@ section#demo::before,section#demo::after{display:none!important}
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#hero" class="nav-logo" style="margin-bottom:0.8rem; display:inline-flex;">
+        <a href="#demo" class="nav-logo" style="margin-bottom:0.8rem; display:inline-flex;">
           <img src="nodobots-logo.png" alt="NodoBots" class="nav-logo-img">
         </a>
         <p>Automatización inteligente para negocios locales. Bots de WhatsApp y Telegram que trabajan mientras tú descansas.</p>
@@ -3241,8 +3105,30 @@ function elige(nuevo){
 demo.querySelectorAll('.dv-tabs button').forEach(function(b){ b.addEventListener('click',function(){ elige(b.dataset.s); }); });
 q('.dv-reinicia').addEventListener('click',function(){ empieza(); });
 q('.dv-escribe').addEventListener('submit',function(e){ e.preventDefault(); var t=campo.value; campo.value=''; envia(t); });
-function mide(){ demo.style.setProperty('--k',Math.min(.95,q('.dv-hueco').clientWidth/720)); }
+var visto='', visible=false;
+function mide(){
+  /* En el móvil, la barra del navegador cambia el alto al desplazar: no se recalcula por eso */
+  var marca=window.innerWidth+(window.matchMedia('(pointer: coarse)').matches?'':'x'+window.innerHeight);
+  if(marca===visto) return; visto=marca;
+  var nav=document.querySelector('body>nav'), alto=Math.max(560,window.innerHeight-(nav?nav.offsetHeight:68)-44), dos=window.innerWidth>=960;
+  var texto=q('.dv-texto');
+  demo.style.setProperty('--zt',1); demo.style.setProperty('--alto',(dos?alto:0)+'px');
+  if(dos){
+    /* altura natural de la columna de texto */
+    var h=texto.getBoundingClientRect().height;
+    demo.style.setProperty('--zt',Math.max(.8,Math.min(1,alto/h)).toFixed(3));
+  }
+  var ancho=q('.dv-hueco').clientWidth;
+  var k=dos?Math.max(.72,Math.min(1.15,ancho/720,(alto-14)/774)):Math.min(.95,ancho/720);
+  demo.style.setProperty('--k',k.toFixed(3));
+}
 window.addEventListener('resize',mide);
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ visto=''; mide(); });
+q('.dv-dudas').addEventListener('click',function(e){ e.preventDefault(); var b=document.getElementById('nb-bot'), p=document.getElementById('nb-panel'); if(b&&p&&getComputedStyle(p).display==='none') b.click(); });
+/* En el móvil, el botón del asistente se aparta mientras se ve la caja de escribir de la demo */
+if(window.IntersectionObserver) new IntersectionObserver(function(e){ var r=document.getElementById('nb-root'); visible=e[e.length-1].isIntersecting; if(r) r.classList.toggle('dv-aparta',visible); }).observe(q('.dv-escribe'));
+window.addEventListener('load',function(){ var r=document.getElementById('nb-root'); if(r) r.classList.toggle('dv-aparta',visible); });
+document.querySelectorAll('a[href="#demo"]:not(.nav-logo)').forEach(function(a){ a.addEventListener('click',function(){ if(window.matchMedia('(pointer: fine)').matches) setTimeout(function(){ campo.focus({preventScroll:true}); },600); }); });
 q('.dv-hora').textContent=ahora();
 elige('peluqueria'); mide();
 })();
