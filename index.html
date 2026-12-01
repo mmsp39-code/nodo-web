@@ -1641,6 +1641,110 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 <link rel="preload" as="image" href="img/portada/peluqueria-ancho.jpg" media="(min-width: 600px)">
 <link rel="preload" as="image" href="img/portada/peluqueria-alto.jpg" media="(max-width: 599px)">
 <link rel="preload" as="script" href="/nodo-portada.js">
+<style id="demo-escaparate">
+section#demo{display:block!important;background:#fff!important;padding:44px 0 56px!important;margin:0!important;max-width:none!important;position:relative;z-index:1;color:#0F1420;font-family:'Schibsted Grotesk',sans-serif;text-align:left}
+section#demo::before,section#demo::after{display:none!important}
+#demo *{box-sizing:border-box}
+#demo .dv{position:relative;max-width:1420px;margin:0 auto;width:calc(100% - 24px);border:8px solid #2B3038;border-radius:10px;box-shadow:0 0 0 1px #14171C;background:#1B2029;overflow:hidden;overflow:clip;display:grid;grid-template-columns:minmax(340px,430px) minmax(0,1fr);align-items:center}
+#demo .dv-fondo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,16,26,.90) 0%,rgba(12,16,26,.62) 45%,rgba(12,16,26,.28) 100%),var(--fondo-demo) center/cover}
+#demo .dv-brillo{position:absolute;inset:0;pointer-events:none;z-index:8;background:linear-gradient(116deg,transparent 62%,rgba(255,255,255,.10) 74%,rgba(255,255,255,.02) 84%,transparent 84.2%,transparent 87%,rgba(255,255,255,.09) 87.2%,rgba(255,255,255,.03) 91%,transparent 91.2%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}
+#demo .dv-repisa{max-width:1412px;height:14px;margin:0 auto;width:calc(100% - 32px);border-radius:0 0 7px 7px;background:linear-gradient(180deg,#F1EEE8,#C4BFB5);box-shadow:0 5px 10px rgba(15,20,32,.18)}
+#demo .dv-texto{position:relative;z-index:2;color:#fff;padding:40px 0 40px 42px}
+#demo h2{font:800 clamp(32px,3.5vw,48px)/1.04 'Schibsted Grotesk',sans-serif;letter-spacing:-.025em;margin:0 0 16px;color:#fff;text-align:left;text-wrap:balance}
+#demo .dv-texto p{font-size:16px;line-height:1.5;color:rgba(255,255,255,.86);margin:0 0 26px;max-width:40ch}
+#demo .dv-miralo{display:block;font-size:14px;margin-bottom:4px}
+#demo .dv-tabs{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:20px;row-gap:2px}
+#demo .dv-tabs button{background:none;border:0;border-bottom:3px solid rgba(255,255,255,.3);color:rgba(255,255,255,.82);font:500 15px 'Schibsted Grotesk',sans-serif;padding:9px 0 7px;min-height:44px;cursor:pointer;text-align:left}
+#demo .dv-tabs button[aria-pressed=true]{color:#fff;font-weight:800;border-bottom-color:var(--acento)}
+#demo .dv-acciones{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:30px}
+#demo .dv-quiero{background:#6330D1;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 24px;border-radius:28px}
+#demo .dv-reinicia{background:none;border:0;border-bottom:1px solid #fff;color:#fff;font:700 15px 'Schibsted Grotesk',sans-serif;padding:6px 0;cursor:pointer}
+#demo button:focus-visible,#demo a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#demo .dv-hueco{position:relative;height:calc(774px*var(--k,.95) + 18px);min-width:0}
+#demo .dv-escena{position:absolute;left:50%;top:14px;width:720px;height:774px;margin-left:-360px;transform:scale(var(--k,.95));transform-origin:50% 0}
+#demo .dv-luz{position:absolute;left:-60px;top:-60px;width:840px;height:840px;pointer-events:none;background:radial-gradient(closest-side,rgba(var(--rgb),.22),rgba(var(--rgb),.07) 55%,rgba(var(--rgb),0))}
+#demo .dv-peana{position:absolute;left:-8px;top:672px;width:460px;height:96px;pointer-events:none}
+#demo .dv-peana i{position:absolute;left:0;right:0}
+#demo .dv-peana i:nth-child(1){left:-30px;right:-30px;bottom:-22px;height:56px;border-radius:50%;background:radial-gradient(closest-side,rgba(5,8,14,.55),rgba(5,8,14,0))}
+#demo .dv-peana i:nth-child(2){top:36px;height:60px;border-radius:50%;background:linear-gradient(90deg,#8C929C,#E9E8E4 45%,#7E848F)}
+#demo .dv-peana i:nth-child(3){top:30px;height:36px;background:linear-gradient(90deg,#8C929C,#E9E8E4 45%,#7E848F)}
+#demo .dv-peana i:nth-child(4){top:0;height:60px;border-radius:50%;background:radial-gradient(closest-side,#fff 30%,#E2E1DD);border:3px solid var(--acento);box-shadow:0 0 26px 3px var(--acento)}
+#demo .dv-peana i:nth-child(5){left:22%;right:22%;top:21px;height:18px;border-radius:50%;background:radial-gradient(closest-side,rgba(5,8,14,.45),rgba(5,8,14,0))}
+#demo .dv-persp{position:absolute;left:52px;top:10px;width:336px;height:692px;perspective:1600px}
+#demo .dv-movil{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateY(-11deg)}
+#demo .dv-movil>i{position:absolute;inset:0;border-radius:54px;pointer-events:none}
+#demo .dv-marco{position:absolute;inset:0;padding:4px;border-radius:54px;background:linear-gradient(145deg,#F4F5F7,#A4AAB5 18%,#E9EBEF 42%,#8B919C 68%,#D5D8DE);transform:translateZ(.5px)}
+#demo .dv-negro{width:100%;height:100%;padding:9px;border-radius:50px;background:#07090D}
+#demo .dv-pantalla{position:relative;width:100%;height:100%;border-radius:41px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+#demo .dv-estado{height:42px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26px;font-size:14px;font-weight:700}
+#demo .dv-camara{position:absolute;left:50%;top:13px;width:17px;height:17px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#31405E 0,#0B0F18 38%,#05070A)}
+#demo .dv-cab{flex:none;display:flex;align-items:center;gap:11px;padding:8px 16px 12px;border-bottom:1px solid #E8EAEE}
+#demo .dv-avatar{width:44px;height:44px;flex:none;border-radius:50%;background:var(--cab) center/cover}
+#demo .dv-cab strong{display:block;font-size:16px;line-height:1.2}
+#demo .dv-cab small{display:block;font-size:13px;color:#565E6D}
+#demo .dv-msgs{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 12px 6px;display:flex;flex-direction:column;gap:9px;background:#F5F6F8;scrollbar-width:thin}
+#demo .dv-msgs>:first-child{margin-top:auto}
+#demo .dv-msg{max-width:86%;flex:none;padding:9px 13px 6px;font-size:15px;line-height:1.34;white-space:pre-line;box-shadow:0 1px 3px rgba(15,20,32,.1);animation:dvsube .3s ease both}
+#demo .dv-msg small{display:block;font-size:11px;text-align:right;margin-top:2px}
+#demo .dv-msg.bot{align-self:flex-start;background:#fff;border-radius:18px 18px 18px 5px}
+#demo .dv-msg.bot small{color:#5F6776}
+#demo .dv-msg.yo{align-self:flex-end;background:var(--fuerte);color:#fff;border-radius:18px 18px 5px 18px}
+#demo .dv-puntos{align-self:flex-start;flex:none;display:flex;gap:5px;padding:14px 15px;border-radius:18px 18px 18px 5px;background:#fff}
+#demo .dv-puntos i{width:7px;height:7px;border-radius:50%;background:#565E6D;animation:punto 1s infinite}
+#demo .dv-puntos i:nth-child(2){animation-delay:.15s}#demo .dv-puntos i:nth-child(3){animation-delay:.3s}
+#demo .dv-chips{flex:none;display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px;background:#F5F6F8;max-height:132px;overflow-y:auto}
+#demo .dv-chips button{background:#fff;border:1.5px solid var(--fuerte);color:var(--fuerte);border-radius:18px;font:700 13.5px 'Schibsted Grotesk',sans-serif;padding:0 12px;height:34px;cursor:pointer}
+#demo .dv-chips button:hover{background:var(--fuerte);color:#fff}
+#demo .dv-chips button:focus-visible,#demo .dv-escribe button:focus-visible{outline:3px solid #6330D1}
+#demo .dv-escribe{flex:none;display:flex;gap:8px;align-items:center;padding:8px 14px 18px;margin:0;background:#F5F6F8}
+#demo .dv-escribe input{flex:1;min-width:0;height:42px;padding:0 15px;border-radius:22px;background:#fff;border:1px solid #DDE0E6;font:400 16px 'Schibsted Grotesk',sans-serif;color:#0F1420;outline:none}
+#demo .dv-escribe input:focus{border:2px solid var(--fuerte)}
+#demo .dv-escribe button{width:42px;height:42px;flex:none;border:0;border-radius:50%;background:var(--fuerte);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+#demo .dv-agenda{position:absolute;left:386px;top:218px;width:322px;z-index:3;border-radius:22px;background:#fff;box-shadow:0 2px 6px rgba(15,20,32,.08),0 34px 70px rgba(15,20,32,.35)}
+#demo .dv-agenda-cab{height:124px;padding:0 18px 12px;border-radius:22px 22px 0 0;background:linear-gradient(180deg,rgba(10,14,24,.05) 20%,rgba(10,14,24,.78)),var(--cab) center/cover;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+#demo .dv-agenda-cab strong{font-size:27px;line-height:1.1}
+#demo .dv-agenda-cab span{font-size:14px}
+#demo .dv-filas{padding:4px 0 12px}
+#demo .dv-fila{height:46px;display:flex;align-items:center;padding:0 12px 0 18px}
+#demo .dv-fila time{width:56px;flex:none;font-size:14.5px;font-weight:600;color:#565E6D}
+#demo .dv-fila span{flex:1;min-width:0;height:38px;display:flex;align-items:center;padding:0 12px;border-radius:11px;background:#F1F2F5;border:1.5px solid #F1F2F5;font-size:15px;font-weight:500;white-space:nowrap;overflow:hidden}
+#demo .dv-fila.libre span{background:#fff;border:1.5px dashed #C3C8D2;color:#565E6D}
+#demo .dv-fila.mia span{background:var(--fuerte);border-color:var(--fuerte);color:#fff;font-weight:700;gap:8px;box-shadow:0 8px 18px rgba(var(--rgb),.4)}
+#demo .dv-fila.mia span b{overflow:hidden;text-overflow:ellipsis}
+#demo .dv-fila.mia span b{line-height:1.15;font-size:14px;min-width:0;white-space:nowrap}
+#demo .dv-fila.mia span b i{display:block;overflow:hidden;text-overflow:ellipsis;font-style:normal;font-weight:500;font-size:12.5px}
+#demo .dv-fila.mia span em{padding-left:8px;margin-left:auto;font-style:normal;font-size:12px}
+#demo .dv-fila.nueva span{animation:dventra .8s cubic-bezier(.3,0,.2,1) both}
+#demo .dv-aviso{position:absolute;left:398px;top:112px;width:304px;z-index:6;display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:18px;background:rgba(255,255,255,.96);box-shadow:0 22px 44px rgba(15,20,32,.3);opacity:0;transform:translateY(-14px);pointer-events:none;transition:opacity .4s,transform .4s}
+#demo .dv-aviso.si{opacity:1;transform:none}
+#demo .dv-aviso>span{width:40px;height:40px;flex:none;border-radius:12px;background:var(--fuerte);display:flex;align-items:center;justify-content:center}
+#demo .dv-aviso strong{display:block;font-size:15px}
+#demo .dv-aviso small{display:block;font-size:14px;color:#3E4657}
+@keyframes dvsube{from{opacity:0;transform:translateY(8px)}}
+@keyframes dventra{from{opacity:0;transform:translateX(-120px) scale(1.12)}}
+@media (max-width:1099px){
+  #demo .dv{grid-template-columns:minmax(0,1fr)}
+  #demo .dv-texto{padding:32px 30px 6px}
+}
+@media (max-width:759px){
+  section#demo{padding:28px 0 40px!important}
+  #demo .dv{width:calc(100% - 16px);border-width:5px}
+  #demo .dv-fondo{background:linear-gradient(180deg,rgba(12,16,26,.86),rgba(12,16,26,.5)),var(--fondo-demo) center/cover}
+  #demo .dv-texto{padding:24px 16px 4px}
+  #demo .dv-tabs{column-gap:18px}
+  #demo .dv-acciones{margin-top:18px}
+  #demo .dv-hueco{height:auto;padding:16px 10px 22px}
+  #demo .dv-escena{position:static;width:auto;height:auto;margin:0 auto;max-width:390px;left:auto;top:auto;transform:none;display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
+  #demo .dv-luz,#demo .dv-peana,#demo .dv-movil>i{display:none}
+  #demo .dv-persp{position:static;width:auto;height:620px;perspective:none}
+  #demo .dv-movil{transform:none}
+  #demo .dv-marco{position:relative;height:100%;transform:none}
+  #demo .dv-agenda{position:static;width:auto;order:3}
+  #demo .dv-aviso{position:static;width:auto;order:2;display:none;transform:none}
+  #demo .dv-aviso.si{display:flex;animation:dvsube .4s both}
+}
+@media (prefers-reduced-motion:reduce){#demo *{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 <a href="#contenido" class="skip-link">Saltar al contenido</a>
@@ -1682,11 +1786,11 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 </nav>
 
 <div class="mobile-menu" id="mobile-menu">
-  <a href="fisios.html" class="mobile-link">🏥 Fisioterapia</a>
-  <a href="dentistas.html" class="mobile-link">🦷 Clínicas Dentales</a>
-  <a href="peluquerias.html" class="mobile-link">💇 Peluquerías</a>
-  <a href="restaurantes.html" class="mobile-link">🍽️ Restaurantes</a>
-  <a href="talleres.html" class="mobile-link">🔧 Talleres Mecánicos</a>
+  <a href="fisios.html" class="mobile-link">Fisioterapia</a>
+  <a href="dentistas.html" class="mobile-link">Clínicas Dentales</a>
+  <a href="peluquerias.html" class="mobile-link">Peluquerías</a>
+  <a href="restaurantes.html" class="mobile-link">Restaurantes</a>
+  <a href="talleres.html" class="mobile-link">Talleres Mecánicos</a>
   <a href="#demo" class="mobile-link">Demo en vivo</a>
   <a href="#precios" class="mobile-link">Precios</a>
   <a href="blog.html" class="mobile-link">Blog</a>
@@ -2144,112 +2248,41 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 </style>
 
 <section id="demo">
-  <div class="container">
-    <div class="demo-header reveal">
-      <span class="section-tag">Mira cómo funciona</span>
-      <h2 class="section-h2">Escríbele al bot como si fueras un cliente</h2>
-      <p style="color:var(--text2); max-width:540px; margin:0.8rem auto 0; line-height:1.7;">
-        Elige el tipo de negocio y prueba a pedir cita, preguntar precios o lo que se te ocurra. Es un bot real.
-      </p>
-      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;justify-content:center;margin-top:1.2rem;">
-        <button class="sector-btn active" data-sector="peluqueria" onclick="setSector(this)">💇 Peluquería</button>
-        <button class="sector-btn" data-sector="restaurante" onclick="setSector(this)">🍽️ Restaurante</button>
-        <button class="sector-btn" data-sector="clinica" onclick="setSector(this)">🏥 Clínica / Fisio</button>
-        <button class="sector-btn" data-sector="estetica" onclick="setSector(this)">💅 Estética</button>
-        <button class="sector-btn" data-sector="dentista" onclick="setSector(this)">🦷 Dentista</button>
-        <button class="sector-btn" data-sector="lavanderia" onclick="setSector(this)">👕 Lavandería</button>
-      </div>
+<div class="dv"><div class="dv-fondo" aria-hidden="true"></div>
+  <div class="dv-texto">
+    <h2>Escríbele al bot como si fueras un cliente</h2>
+    <p>Elige tu negocio, pide cita y mira cómo queda apuntada. Es una demostración con respuestas preparadas.</p>
+    <b class="dv-miralo">Míralo con tu negocio</b>
+    <div class="dv-tabs" role="group" aria-label="Tipo de negocio">
+      <button type="button" data-s="peluqueria">Peluquería</button><button type="button" data-s="restaurante">Restaurante</button><button type="button" data-s="clinica">Fisioterapia</button>
+      <button type="button" data-s="estetica">Estética</button><button type="button" data-s="dentista">Dentista</button><button type="button" data-s="lavanderia">Lavandería</button>
     </div>
-    <style>
-    .sector-btn { background:rgba(139,92,246,0.08); border:1px solid rgba(139,92,246,0.2); color:var(--text2); padding:0.4rem 0.9rem; border-radius:999px; cursor:pointer; font-family:'DM Sans',sans-serif; font-size:0.78rem; transition:all 0.2s; }
-    .sector-btn:hover { border-color:var(--violet); color:var(--text); }
-    .sector-btn.active { background:rgba(139,92,246,0.22); border-color:var(--violet); color:white; }
-    </style>
-
-    <div class="demo-panels">
-
-      <!-- CHAT -->
-      <div class="panel-chat reveal">
-        <div class="panel-topbar">
-          <div class="panel-avatar">N</div>
-          <div class="panel-info">
-            <div class="panel-name">NodoBots · Demo Bot</div>
-            <div class="panel-status">IA activa</div>
-          </div>
-          <div class="panel-tag">Telegram</div>
-        </div>
-        <div class="panel-msgs" id="panel-msgs">
-          <div class="msg bot">¡Hola! Soy el asistente virtual de este negocio. Puedo ayudarte a reservar cita, consultar horarios o resolver dudas. ¿En qué te puedo ayudar?</div>
-        </div>
-        <div class="panel-input-row">
-          <input class="panel-input" id="panel-input" type="text" aria-label="Escribe un mensaje al asistente de la demo" placeholder="Escribe un mensaje..." maxlength="200" autocomplete="off">
-          <button class="panel-send" id="panel-send">➤</button>
-        </div>
-      </div>
-
-      <!-- CALENDARIO -->
-      <div class="panel-cal reveal" id="panel-cal">
-        <div class="cal-topbar">
-          <div class="cal-topbar-icon">📅</div>
-          <div class="cal-topbar-info">
-            <div class="cal-topbar-name">Demo Agenda — NodoBots</div>
-            <div class="cal-topbar-sync">Sincronizado con Google Calendar</div>
-          </div>
-        </div>
-        <div class="cal-body">
-          <div class="cal-month-nav">
-            <button class="cal-nav-btn" id="cal-prev">‹</button>
-            <div class="cal-month-title" id="cal-month-title">Mayo 2026</div>
-            <button class="cal-nav-btn" id="cal-next">›</button>
-          </div>
-          <div>
-            <div class="cal-weekdays">
-              <div class="cal-wd">Lu</div><div class="cal-wd">Ma</div>
-              <div class="cal-wd">Mi</div><div class="cal-wd">Ju</div>
-              <div class="cal-wd">Vi</div><div class="cal-wd">Sá</div>
-              <div class="cal-wd">Do</div>
-            </div>
-            <div class="cal-grid" id="cal-grid"></div>
-          </div>
-          <div class="cal-slots" id="cal-slots" style="display:none;">
-            <div class="cal-slots-title" id="slots-title">Horas disponibles</div>
-            <div class="slots-row" id="slots-row"></div>
-          </div>
-          <div class="booking-card" id="booking-card">
-            <div class="booking-card-title">✓ Cita confirmada</div>
-            <div class="booking-card-data" id="booking-data"></div>
-            <div class="booking-card-sub" id="booking-sub"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- GOOGLE CALENDAR DEMO -->
-      <div class="panel-cal reveal" id="panel-gcal" style="background:rgba(28,28,40,0.7);border:1px solid rgba(6,182,212,0.2);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;">
-        <div style="background:rgba(6,182,212,0.08);padding:0.9rem 1.2rem;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(6,182,212,0.12);flex-shrink:0;">
-          <span style="font-size:1rem">📅</span>
-          <div style="flex:1">
-            <div id="gcal-title" style="font-size:0.78rem;font-weight:600">Clínica Demo · Agenda</div>
-            <div style="font-size:0.62rem;color:var(--cyan)">● Sincronizado con Google Calendar</div>
-          </div>
-          <div style="font-size:0.58rem;color:var(--text3);letter-spacing:.05em">SEMANA</div>
-        </div>
-        <div id="gcal-content" style="flex:1;overflow:hidden;"></div>
-      </div>
-
-    </div>
-
-    <div class="demo-hint">
-      <span>💡</span>
-      <span>Prueba a escribir: <em>"quiero cita para mañana"</em> · <em>"¿cuánto cuesta?"</em> · <em>"tengo el hombro mal"</em></span>
-    </div>
-
-    <div class="demo-whatsapp-cta">
-      <a href="https://wa.me/34620502131?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20NodoBots" target="_blank" rel="noopener" class="btn-whatsapp-demo">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Escríbeme por WhatsApp y te enseño una demo
-      </a>
+    <div class="dv-acciones">
+      <a class="dv-quiero" href="https://wa.me/34620502131?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20NodoBots" target="_blank" rel="noopener">Quiero uno para mi negocio</a>
+      <button type="button" class="dv-reinicia">Empezar de nuevo</button>
     </div>
   </div>
+  <div class="dv-hueco"><div class="dv-escena">
+    <div class="dv-luz" aria-hidden="true"></div>
+    <div class="dv-peana" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dv-persp"><div class="dv-movil"><i style="transform:translateZ(-14px);background:#9298A3"></i><i style="transform:translateZ(-13px);background:#9298A3"></i><i style="transform:translateZ(-12px);background:#B9BEC7"></i><i style="transform:translateZ(-11px);background:#B9BEC7"></i><i style="transform:translateZ(-10px);background:#B9BEC7"></i><i style="transform:translateZ(-9px);background:#B9BEC7"></i><i style="transform:translateZ(-8px);background:#C9CDD4"></i><i style="transform:translateZ(-7px);background:#C9CDD4"></i><i style="transform:translateZ(-6px);background:#C9CDD4"></i><i style="transform:translateZ(-5px);background:#C9CDD4"></i><i style="transform:translateZ(-4px);background:#AEB4BE"></i><i style="transform:translateZ(-3px);background:#AEB4BE"></i><i style="transform:translateZ(-2px);background:#AEB4BE"></i><i style="transform:translateZ(-1px);background:#AEB4BE"></i>
+      <div class="dv-marco"><div class="dv-negro"><div class="dv-pantalla">
+        <div class="dv-estado"><span class="dv-hora">22:14</span>
+          <svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true" fill="#0F1420"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="21" y="1" width="19" height="10" rx="3" fill="none" stroke="#0F1420" stroke-width="1.2"/><rect x="23" y="3" width="12" height="6" rx="1.5"/><rect x="41.5" y="4" width="2" height="4" rx="1"/></svg></div>
+        <span class="dv-camara" aria-hidden="true"></span>
+        <div class="dv-cab"><span class="dv-avatar"></span><div><strong class="dv-negocio">Peluquería Demo</strong><small>Asistente de ejemplo</small></div></div>
+        <div class="dv-msgs" aria-live="polite"></div>
+        <div class="dv-chips"></div>
+        <form class="dv-escribe"><input type="text" maxlength="120" autocomplete="off" placeholder="Escribe un mensaje" aria-label="Escribe un mensaje al asistente de la demo">
+          <button type="submit" aria-label="Enviar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></button></form>
+      </div></div></div>
+    </div></div>
+    <div class="dv-agenda"><div class="dv-agenda-cab"><strong class="dv-dia">Mañana</strong><span class="dv-agenda-de"></span></div><div class="dv-filas"></div></div>
+    <div class="dv-aviso" role="status"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></span><div><strong>Apuntado en tu agenda</strong><small></small></div></div>
+  </div></div>
+  <div class="dv-brillo" aria-hidden="true"></div>
+</div>
+<div class="dv-repisa" aria-hidden="true"></div>
 </section>
 
 
@@ -2261,31 +2294,31 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
     <p class="sectores-label">Funcionamos para</p>
     <div class="sectores-marquee">
       <div class="sectores-track">
-        <div class="sector-pill">🏥 Clínicas</div>
-        <div class="sector-pill">💇 Peluquerías</div>
-        <div class="sector-pill">🍽️ Restaurantes</div>
-        <div class="sector-pill">👕 Lavanderías</div>
-        <div class="sector-pill">💪 Gimnasios</div>
-        <div class="sector-pill">🏠 Inmobiliarias</div>
-        <div class="sector-pill">🔧 Talleres</div>
-        <div class="sector-pill">🦷 Dentistas</div>
-        <div class="sector-pill">💅 Estéticas</div>
-        <div class="sector-pill">🏋️ Centros deportivos</div>
-        <div class="sector-pill">🚗 Talleres mecánicos</div>
-        <div class="sector-pill">🍺 Bares</div>
+        <div class="sector-pill">Clínicas</div>
+        <div class="sector-pill">Peluquerías</div>
+        <div class="sector-pill">Restaurantes</div>
+        <div class="sector-pill">Lavanderías</div>
+        <div class="sector-pill">Gimnasios</div>
+        <div class="sector-pill">Inmobiliarias</div>
+        <div class="sector-pill">Talleres</div>
+        <div class="sector-pill">Dentistas</div>
+        <div class="sector-pill">Estéticas</div>
+        <div class="sector-pill">Centros deportivos</div>
+        <div class="sector-pill">Talleres mecánicos</div>
+        <div class="sector-pill">Bares</div>
         <!-- duplicado para loop infinito -->
-        <div class="sector-pill">🏥 Clínicas</div>
-        <div class="sector-pill">💇 Peluquerías</div>
-        <div class="sector-pill">🍽️ Restaurantes</div>
-        <div class="sector-pill">👕 Lavanderías</div>
-        <div class="sector-pill">💪 Gimnasios</div>
-        <div class="sector-pill">🏠 Inmobiliarias</div>
-        <div class="sector-pill">🔧 Talleres</div>
-        <div class="sector-pill">🦷 Dentistas</div>
-        <div class="sector-pill">💅 Estéticas</div>
-        <div class="sector-pill">🏋️ Centros deportivos</div>
-        <div class="sector-pill">🚗 Talleres mecánicos</div>
-        <div class="sector-pill">🍺 Bares</div>
+        <div class="sector-pill">Clínicas</div>
+        <div class="sector-pill">Peluquerías</div>
+        <div class="sector-pill">Restaurantes</div>
+        <div class="sector-pill">Lavanderías</div>
+        <div class="sector-pill">Gimnasios</div>
+        <div class="sector-pill">Inmobiliarias</div>
+        <div class="sector-pill">Talleres</div>
+        <div class="sector-pill">Dentistas</div>
+        <div class="sector-pill">Estéticas</div>
+        <div class="sector-pill">Centros deportivos</div>
+        <div class="sector-pill">Talleres mecánicos</div>
+        <div class="sector-pill">Bares</div>
       </div>
     </div>
   </div>
@@ -2305,24 +2338,24 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 
     <div class="pain-grid">
       <div class="pain-card reveal">
-        <span class="pain-icon">📞</span>
+        <span class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/><path d="m15 4 5 5m0-5-5 5"/></svg></span>
         <div class="pain-title">Llamadas perdidas fuera de horario</div>
         <p class="pain-desc">Un paciente llama a las 22:00 para reservar cita. Nadie contesta. Al día siguiente ya ha encontrado otro sitio.</p>
       </div>
       <div class="pain-card reveal">
-        <span class="pain-icon">📅</span>
+        <span class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/><path d="m10 13 4 4m0-4-4 4"/></svg></span>
         <div class="pain-title">Citas que no se presentan</div>
         <p class="pain-desc">Sin recordatorios automáticos, hay citas que se quedan vacías sin avisar. Tiempo y dinero perdido.</p>
       </div>
       <div class="pain-card reveal">
-        <span class="pain-icon">💬</span>
+        <span class="pain-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l1-4.2A8 8 0 1 1 20 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span>
         <div class="pain-title">WhatsApp sin respuesta</div>
         <p class="pain-desc">Mensajes a las 8 de la mañana, en fin de semana, en vacaciones. Si nadie contesta a tiempo, el cliente busca otra opción.</p>
       </div>
     </div>
 
     <div class="roi-block reveal">
-      <div class="roi-icon">💰</div>
+      <div class="roi-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h9M4 14h8"/></svg></div>
       <div class="roi-content">
         <div class="roi-title">Ahorro estimado</div>
         <p class="roi-text">Recuperando solo 2 o 3 citas perdidas al mes, el bot se paga solo.</p>
@@ -2383,37 +2416,37 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 
     <div class="services-grid">
       <div class="service-card reveal">
-        <div class="service-icon-wrap">📅</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></div>
         <div class="service-title">Bot de reservas y citas</div>
         <p class="service-desc">Gestiona citas en lenguaje natural. El cliente escribe como hablaría, el bot lee tu calendario y confirma en segundos.</p>
         <a href="#contacto" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
-        <div class="service-icon-wrap">🔔</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
         <div class="service-title">Recordatorios automáticos</div>
         <p class="service-desc">Envía recordatorios 24h y 2h antes de cada cita. Reduce las no-presentaciones en torno a un 30% de media, sin intervención manual.</p>
         <a href="#contacto" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
-        <div class="service-icon-wrap">💬</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
         <div class="service-title">Atención al cliente 24/7</div>
         <p class="service-desc">Responde preguntas frecuentes, precios, horarios y ubicación a cualquier hora. Tu negocio nunca duerme.</p>
         <a href="#contacto" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
-        <div class="service-icon-wrap">🍽️</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a2.5 2.5 0 0 0 5 0V3M7.5 3v18M18 21V3c-2.5 1.5-3.5 4.5-3.5 8H18"/></svg></div>
         <div class="service-title">Bot de pedidos y delivery</div>
         <p class="service-desc">Recoge pedidos por WhatsApp, confirma disponibilidad y notifica al equipo. Ideal para restaurantes y dark kitchens.</p>
         <a href="#contacto" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
-        <div class="service-icon-wrap">🏠</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-7 9 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></svg></div>
         <div class="service-title">Bot para inmobiliarias</div>
         <p class="service-desc">Filtra leads automáticamente, envía fichas de propiedades y agenda visitas sin tocar el teléfono.</p>
         <a href="#contacto" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
-        <div class="service-icon-wrap">⚡</div>
+        <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></div>
         <div class="service-title">Tu secretaria virtual</div>
         <p class="service-desc">Te ayudo a automatizar tus tareas más repetitivas: avisos a tus clientes cuando les toca una revisión, el resumen de tus citas cada mañana, avisos cuando se libera un hueco… ¿Tienes otra? Cuéntamela.</p>
         <a href="#contacto" class="service-link">Hablemos →</a>
@@ -2485,7 +2518,7 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
       </div>
 
       <div class="precio-card featured reveal">
-        <div class="featured-badge">⭐ Recomendado</div>
+        <div class="featured-badge">Recomendado</div>
         <div class="precio-name">Profesional</div>
         <div class="precio-desc">Para negocios que quieren automatizar de verdad</div>
         <div class="precio-amount">
@@ -2524,7 +2557,7 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 
     <div class="precios-roi-card reveal">
       <div class="roi-card-inner">
-        <div class="roi-card-icon">💰</div>
+        <div class="roi-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h9M4 14h8"/></svg></div>
         <div class="roi-card-content">
           <h3 class="roi-card-title">Ahorro estimado</h3>
           <p class="roi-card-text">Con recuperar solo <strong>2 citas perdidas al mes</strong>, la automatización se paga sola.</p>
@@ -2532,9 +2565,9 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
       </div>
       <div class="roi-card-divider"></div>
       <div class="roi-card-footer">
-        <span class="facilidades-badge">🤝 Configuración: 50% al empezar y 50% cuando lo des por bueno</span>
+        <span class="facilidades-badge">Configuración: 50% al empezar y 50% cuando lo des por bueno</span>
         <a href="https://wa.me/34620502131?text=Hola%2C%20quiero%20una%20llamada%20de%20diagn%C3%B3stico%20gratuita" target="_blank" rel="noopener" class="btn-diagnostico">
-          📞 Agendar llamada de diagnóstico gratuita
+          Agendar llamada de diagnóstico gratuita
         </a>
       </div>
     </div>
@@ -2631,25 +2664,25 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
 <!-- ═══════════════════════════════════════
      CONTACTO
 ════════════════════════════════════════ -->
-<section id="contacto" style="padding:7rem 0; background:var(--bg2);">
+<section id="contacto">
   <div class="container">
-    <div style="max-width:560px; margin:0 auto; text-align:center;" class="reveal">
+    <div class="reveal">
       <span class="section-tag">Contacto</span>
       <h2 class="section-h2">Solicita tu demo gratuita</h2>
-      <p style="color:var(--text2); margin-bottom:2.5rem; line-height:1.7;">Sin compromiso. Te respondemos en menos de 24 horas para explicarte si un bot encaja con tu negocio.</p>
+      <p>Sin compromiso. Te respondemos en menos de 24 horas para explicarte si un bot encaja con tu negocio.</p>
     </div>
 
-    <form id="contact-form" style="max-width:420px; margin:0 auto; display:flex; flex-direction:column; gap:1rem;" class="reveal">
+    <form id="contact-form" class="reveal">
       <div>
-        <label for="f-nombre" style="display:block; font-size:0.8rem; color:var(--text2); margin-bottom:6px;">Nombre *</label>
-        <input id="f-nombre" type="text" required placeholder="Tu nombre" style="width:100%; background:rgba(28,28,40,0.6); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:12px 14px; color:var(--text); font-family:'DM Sans',sans-serif; font-size:0.9rem; outline:none; transition:border-color 0.2s;" onfocus="this.style.borderColor='rgba(139,92,246,0.4)'" onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
+        <label for="f-nombre">Nombre *</label>
+        <input id="f-nombre" type="text" required placeholder="Tu nombre">
       </div>
       <div>
-        <label for="f-telefono" style="display:block; font-size:0.8rem; color:var(--text2); margin-bottom:6px;">WhatsApp *</label>
-        <input id="f-telefono" type="tel" required placeholder="600 000 000" style="width:100%; background:rgba(28,28,40,0.6); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:12px 14px; color:var(--text); font-family:'DM Sans',sans-serif; font-size:0.9rem; outline:none; transition:border-color 0.2s;" onfocus="this.style.borderColor='rgba(139,92,246,0.4)'" onblur="this.style.borderColor='rgba(255,255,255,0.08)'">
+        <label for="f-telefono">WhatsApp *</label>
+        <input id="f-telefono" type="tel" required placeholder="600 000 000">
       </div>
-      <button type="submit" class="btn-full grad" style="margin-top:0.5rem; font-size:1rem; padding:14px;">Enviar solicitud →</button>
-      <div id="form-msg" style="text-align:center; font-size:0.85rem; display:none;"></div>
+      <button type="submit" class="btn-full grad">Enviar solicitud →</button>
+      <div id="form-msg" style="display:none;"></div>
     </form>
   </div>
 </section>
@@ -2710,10 +2743,10 @@ body>nav .hamburger{min-width:44px;min-height:44px;align-items:center;justify-co
     <div class="footer-bottom">
       <span>© 2026 NodoBots · Alzira · La Ribera · Valencia · Todos los derechos reservados</span>
       <div class="footer-social">
-        <a href="https://www.facebook.com/profile.php?id=61589833066077" target="_blank" class="social-icon" title="Facebook">👍</a>
-        <a href="https://www.instagram.com/nodobots_com/" target="_blank" class="social-icon" title="Instagram">📸</a>
-        <a href="https://www.linkedin.com/company/nodo-bots/" target="_blank" class="social-icon" title="LinkedIn">💼</a>
-        <a href="https://t.me/nodobots" target="_blank" class="social-icon" title="Telegram">✈️</a>
+        <a href="https://www.facebook.com/profile.php?id=61589833066077" target="_blank" class="social-icon" title="Facebook">Facebook</a>
+        <a href="https://www.instagram.com/nodobots_com/" target="_blank" class="social-icon" title="Instagram">Instagram</a>
+        <a href="https://www.linkedin.com/company/nodo-bots/" target="_blank" class="social-icon" title="LinkedIn">LinkedIn</a>
+        <a href="https://t.me/nodobots" target="_blank" class="social-icon" title="Telegram">Telegram</a>
       </div>
     </div>
   </div>
@@ -2797,418 +2830,6 @@ document.querySelectorAll('.faq-q').forEach(btn => {
 // DEMO CHAT + CALENDARIO INTERACTIVO
 // ══════════════════════════════════════════
 
-// ── Estado global de la demo ──
-let demoState = {
-  step: 'inicio',
-  // pasos: inicio | preguntando-dia | preguntando-hora | preguntando-nombre | preguntando-telefono | esperando-confirmacion | confirmado
-  pendingDay: null,
-  pendingMonth: null,
-  pendingHour: null,
-  pendingService: null,
-  userName: null,
-  userPhone: null
-};
-
-const DEMO_SERVICIOS = {
-  clinica:    { label: 'Tratamiento', items: ['Sesión fisioterapia', 'Masaje relajante', 'Punción seca', 'Rehabilitación', 'Valoración inicial'] },
-  peluqueria: { label: 'Servicio',    items: ['Corte y secado', 'Tinte', 'Mechas', 'Balayage', 'Manicura', 'Peinado especial'] },
-  restaurante:{ label: 'Reserva',     items: ['Mesa para 2', 'Mesa para 4', 'Mesa para 6', 'Mesa para 8', 'Evento privado'] },
-  lavanderia: { label: 'Servicio',    items: ['Lavado y secado', 'Planchado', 'Limpieza en seco', 'Edredón', 'Recogida a domicilio'] },
-  estetica:   { label: 'Tratamiento', items: ['Manicura', 'Pedicura', 'Depilación láser', 'Facial hidratante', 'Diseño de cejas'] },
-  dentista:   { label: 'Tratamiento', items: ['Revisión y limpieza', 'Empaste', 'Blanqueamiento', 'Ortodoncia', 'Implante'] }
-};
-
-// ── CALENDARIO ──
-const MESES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-const today = new Date();
-let calYear = today.getFullYear();
-let calMonth = today.getMonth();
-
-// Citas ya existentes en el calendario (demo)
-const existingBookings = {}; // día → [{hour, name, tratamiento}]
-
-function getKey(y, m, d) { return `${y}-${m}-${d}`; }
-
-function renderCal() {
-  const grid = document.getElementById('cal-grid');
-  const title = document.getElementById('cal-month-title');
-  title.textContent = `${MESES[calMonth]} ${calYear}`;
-  grid.innerHTML = '';
-
-  const firstDay = new Date(calYear, calMonth, 1).getDay();
-  const offset = (firstDay === 0) ? 6 : firstDay - 1; // lunes primero
-  const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-
-  // Celdas vacías al inicio
-  for (let i = 0; i < offset; i++) {
-    const cell = document.createElement('div');
-    cell.className = 'cal-cell empty';
-    grid.appendChild(cell);
-  }
-
-  for (let d = 1; d <= daysInMonth; d++) {
-    const cell = document.createElement('div');
-    const cellDate = new Date(calYear, calMonth, d);
-    const isToday = (d === today.getDate() && calMonth === today.getMonth() && calYear === today.getFullYear());
-    const isPast = cellDate < new Date(today.getFullYear(), today.getMonth(), today.getDate());
-    const key = getKey(calYear, calMonth, d);
-    const isBooked = existingBookings[key] && existingBookings[key].length > 0;
-    const isSelected = (demoState.pendingDay === d && demoState.pendingMonth === calMonth);
-
-    cell.className = 'cal-cell' +
-      (isToday ? ' today' : '') +
-      (isPast ? ' past' : '') +
-      (isBooked ? ' booked' : '') +
-      (isSelected ? ' selected' : '');
-    cell.textContent = d;
-    cell.dataset.day = d;
-
-    if (!isPast) {
-      cell.addEventListener('click', () => onDayClick(d));
-    }
-    grid.appendChild(cell);
-  }
-}
-
-function onDayClick(day) {
-  demoState.pendingDay = day;
-  demoState.pendingMonth = calMonth;
-  renderCal();
-  showSlots(day);
-
-  // Si el chat está en modo reserva, el bot responde al clic
-  if (demoState.step === 'preguntando-dia') {
-    const dateStr = `${day} de ${MESES[calMonth]}`;
-    addPanelMsg(`${dateStr}`, 'user');
-    demoState.step = 'preguntando-hora';
-    showBotTyping(() => {
-      const horasDisp = {
-        clinica:    '09:00, 10:00, 11:30, 13:00, 16:00, 17:30, 19:00 y 20:00',
-        peluqueria: '09:00, 10:00, 11:30, 13:00, 16:00, 17:30 y 19:00',
-        restaurante:'13:00, 14:00, 15:00, 20:00, 21:00, 22:00 y 23:00',
-        lavanderia: '09:00, 10:00, 11:00, 12:00, 13:00, 16:00, 17:00 y 18:00',
-        estetica:   '09:00, 10:00, 11:30, 13:00, 16:00, 17:30, 19:00 y 20:00',
-        dentista:   '09:00, 10:00, 11:30, 13:00, 16:00, 17:30, 19:00 y 20:00',
-      }[sectorActual] || '10:00, 11:30, 16:00, 17:30 y 19:00';
-      addPanelMsg(`Perfecto, el ${dateStr}. ¿A qué hora te viene mejor? Tenemos disponible: ${horasDisp}. Toca la hora en el calendario o escríbela aquí.`, 'bot');
-    });
-  }
-}
-
-function showSlots(day) {
-  const slotsSection = document.getElementById('cal-slots');
-  const slotsRow = document.getElementById('slots-row');
-  const slotsTitle = document.getElementById('slots-title');
-  const key = getKey(calYear, calMonth, day);
-  const booked = existingBookings[key] || [];
-  const bookedHours = booked.map(b => b.hour);
-
-  const allSlots = {
-    clinica:    ['09:00','10:00','11:30','13:00','16:00','17:30','19:00','20:00'],
-    peluqueria: ['09:00','10:00','11:30','13:00','16:00','17:30','19:00'],
-    restaurante:['13:00','14:00','15:00','20:00','21:00','22:00','23:00'],
-    lavanderia: ['09:00','10:00','11:00','12:00','13:00','16:00','17:00','18:00'],
-    estetica:   ['09:00','10:00','11:30','13:00','16:00','17:30','19:00','20:00'],
-    dentista:   ['09:00','10:00','11:30','13:00','16:00','17:30','19:00','20:00'],
-  }[sectorActual] || ['09:00','10:00','11:30','13:00','16:00','17:30','19:00'];
-  slotsRow.innerHTML = '';
-  slotsTitle.textContent = `${day} de ${MESES[calMonth]} · Horas disponibles`;
-
-  allSlots.forEach(hour => {
-    const btn = document.createElement('button');
-    btn.className = 'slot-btn' + (bookedHours.includes(hour) ? ' booked-slot' : '');
-    btn.textContent = bookedHours.includes(hour) ? `${hour} ✓` : hour;
-    if (!bookedHours.includes(hour)) {
-      btn.addEventListener('click', () => onSlotClick(hour, day));
-    }
-    slotsRow.appendChild(btn);
-  });
-
-  slotsSection.style.display = 'flex';
-}
-
-function onSlotClick(hour, day) {
-  demoState.pendingHour = hour;
-
-  // Resaltar el slot seleccionado
-  document.querySelectorAll('.slot-btn').forEach(b => {
-    b.style.borderColor = '';
-    b.style.color = '';
-    b.style.background = '';
-  });
-  if (event && event.target) {
-    event.target.style.borderColor = 'var(--violet)';
-    event.target.style.color = 'var(--violet)';
-    event.target.style.background = 'rgba(139,92,246,0.15)';
-  }
-
-  if (demoState.step === 'preguntando-hora' || demoState.step === 'inicio') {
-    addPanelMsg(`A las ${hour}`, 'user');
-    demoState.step = 'preguntando-nombre';
-    showBotTyping(() => {
-      addPanelMsg('Perfecto, apuntado. Para completar la reserva necesito tu nombre completo. ¿Cómo te llamas?', 'bot');
-    });
-  }
-}
-
-function confirmBooking() {
-  const day = demoState.pendingDay;
-  const month = demoState.pendingMonth ?? calMonth;
-  const hour = demoState.pendingHour;
-  const name = demoState.userName;
-  const phone = demoState.userPhone;
-  const servicioData = DEMO_SERVICIOS[sectorActual] || DEMO_SERVICIOS.clinica;
-  const trat = demoState.pendingService || 'Por concretar';
-  const tratLabel = servicioData.label;
-  const key = getKey(calYear, month, day);
-
-  if (!existingBookings[key]) existingBookings[key] = [];
-  existingBookings[key].push({ hour, name, phone, tratamiento: trat });
-
-  // Actualizar calendario
-  renderCal();
-  if (demoState.pendingDay) showSlots(demoState.pendingDay);
-
-  // Mostrar tarjeta de confirmación
-  const card = document.getElementById('booking-card');
-  document.getElementById('booking-data').textContent = `${name} · ${day} de ${MESES[month]} · ${hour}`;
-  document.getElementById('booking-sub').textContent = `Tel: ${phone} · ${tratLabel}: ${trat} · Recordatorio programado`;
-  card.classList.add('show');
-
-  // Borde cyan en el panel cal
-  document.getElementById('panel-cal').classList.add('has-booking');
-
-  demoState.step = 'confirmado';
-}
-
-
-// ── CHAT ──
-const panelMsgs = document.getElementById('panel-msgs');
-const panelInput = document.getElementById('panel-input');
-const panelSend = document.getElementById('panel-send');
-
-function addPanelMsg(text, type) {
-  const div = document.createElement('div');
-  div.classList.add('msg', type);
-  // Saltos de línea en mensajes del bot
-  div.innerHTML = text.replace(/\n/g, '<br>');
-  panelMsgs.appendChild(div);
-  panelMsgs.scrollTop = panelMsgs.scrollHeight;
-}
-
-function showBotTyping(callback) {
-  const div = document.createElement('div');
-  div.classList.add('msg', 'typing');
-  div.id = 'panel-typing';
-  div.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div> escribiendo...';
-  panelMsgs.appendChild(div);
-  panelMsgs.scrollTop = panelMsgs.scrollHeight;
-  setTimeout(() => {
-    document.getElementById('panel-typing')?.remove();
-    callback();
-    panelMsgs.scrollTop = panelMsgs.scrollHeight;
-  }, 1000 + Math.random() * 600);
-}
-
-// Detectar intención del mensaje
-function getIntent(text) {
-  const t = text.toLowerCase();
-  if (/hola|buenas|buenos|hey/.test(t)) return 'saludo';
-  if (/precio|cuánto|cuanto|cuesta|coste|tarifa|cobr/.test(t)) return 'precio';
-  if (/cita|reserv|apunt|pedir|quiero|necesit|mañana|semana|lunes|martes|miércoles|jueves|viernes|sábado|domingo|día/.test(t)) return 'reserva';
-  if (/horario|hora|cuándo|cuando|abierto|abren/.test(t)) return 'horario';
-  if (/cancelar|anular|quitar|borrar/.test(t)) return 'cancelar';
-  if ((sectorActual === 'clinica' || sectorActual === 'dentista') && /dolor|duele|mal|lesión|lesion|espalda|cervical|lumbar|hombro|rodilla|cuello|pierna/.test(t)) return 'sintoma';
-  if (/mech|tint|corte|balayage|peinado|manicura|pedicura|depilaci|facial|blanquea|empaste|ortodoncia|implante|lavado|planchado|recogida|masaje|fisio|rehabilit|punción|valoraci/.test(t)) return 'servicio';
-  if (/sí|si|ok|vale|perfecto|correcto|confirm|exacto/.test(t)) return 'confirmar';
-  if (/no|cancel|incorrecto/.test(t)) return 'negar';
-  if (/gracias|graci/.test(t)) return 'gracias';
-  return 'default';
-}
-
-// Detecta el servicio que pide el cliente según el sector (para no apuntar uno al azar)
-const DEMO_SERVICIO_REGLAS = {
-  lavanderia: [
-    [/(traje|vestido|abrigo|chaqueta|americana|chaquet[oó]n|gabardina|blusa|camisa de seda|corbata|fular|pa[ñn]uelo)(\s+de\s+[a-záéíóúñ]+)?/i, m => 'Limpieza en seco · ' + m[0].toLowerCase()],
-    [/fallera|fallero|indumentaria|tintorer|en seco|seda|cuero|\bante\b/i, () => 'Limpieza en seco'],
-    [/n[oó]rdico|edred[oó]n|manta|colcha|funda n[oó]rdica/i, () => 'Edredón'],
-    [/plancha/i, () => 'Planchado'],
-    [/recog|a domicilio|pas[aá]is a buscar/i, () => 'Recogida a domicilio'],
-    [/lavar|lavado|colada|ropa|secado|secar/i, () => 'Lavado y secado']
-  ],
-  peluqueria: [
-    [/balayage/i, () => 'Balayage'], [/mecha/i, () => 'Mechas'], [/tint|color|canas/i, () => 'Tinte'],
-    [/manicura|u[ñn]as/i, () => 'Manicura'], [/peinado|recogido|boda|evento/i, () => 'Peinado especial'],
-    [/corte|cortar|pelo|flequillo/i, () => 'Corte y secado']
-  ],
-  restaurante: [
-    [/evento|celebraci|cumplea|comuni[oó]n|cena de empresa/i, () => 'Evento privado'],
-    [/(?:somos|mesa para|para)\s+(\d+|dos|tres|cuatro|cinco|seis|siete|ocho)|(\d+|dos|tres|cuatro|cinco|seis|siete|ocho)\s+(?:personas|comensales|adultos)/i, m => {
-      const w = {dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8};
-      const v = (m[1] || m[2]).toLowerCase(); const n = w[v] || parseInt(v, 10);
-      return n ? 'Mesa para ' + n : null;
-    }]
-  ],
-  clinica: [
-    [/masaje/i, () => 'Masaje relajante'], [/punci[oó]n/i, () => 'Punción seca'],
-    [/rehabilit|operaci|recuperaci/i, () => 'Rehabilitación'],
-    [/fisio|sesi[oó]n|contractura/i, () => 'Sesión fisioterapia']
-  ],
-  estetica: [
-    [/pedicura|pies/i, () => 'Pedicura'], [/manicura|u[ñn]as/i, () => 'Manicura'],
-    [/depila|l[aá]ser/i, () => 'Depilación láser'], [/facial|cara|limpieza/i, () => 'Facial hidratante'],
-    [/ceja/i, () => 'Diseño de cejas']
-  ],
-  dentista: [
-    [/blanquea/i, () => 'Blanqueamiento'], [/empaste|caries/i, () => 'Empaste'],
-    [/ortodon|bracket|aparato|invisalign/i, () => 'Ortodoncia'], [/implante/i, () => 'Implante'],
-    [/limpieza|revisi/i, () => 'Revisión y limpieza']
-  ]
-};
-
-function detectarServicio(text) {
-  const reglas = DEMO_SERVICIO_REGLAS[sectorActual] || [];
-  for (const [re, fn] of reglas) {
-    const m = text.match(re);
-    const r = m ? fn(m) : null;
-    if (r) return r;
-  }
-  return null;
-}
-
-function processMessage(text) {
-  const intent = getIntent(text);
-  const trimmed = text.trim();
-  if (!['preguntando-nombre','preguntando-telefono'].includes(demoState.step)) {
-    const serv = detectarServicio(text);
-    if (serv) demoState.pendingService = serv;
-  }
-
-  // ── PASO: esperando nombre ──
-  if (demoState.step === 'preguntando-nombre') {
-    // Validación básica: al menos 2 palabras o 3 letras
-    if (trimmed.length < 2) {
-      showBotTyping(() => addPanelMsg('Por favor, dime tu nombre completo para que quede bien en la cita.', 'bot'));
-      return;
-    }
-    demoState.userName = trimmed;
-    demoState.step = 'preguntando-telefono';
-    showBotTyping(() => {
-      addPanelMsg(`Perfecto, ${trimmed.split(' ')[0]}. ¿Y tu número de teléfono? Lo usaremos para enviarte el recordatorio.`, 'bot');
-    });
-    return;
-  }
-
-  // ── PASO: esperando teléfono ──
-  if (demoState.step === 'preguntando-telefono') {
-    const phoneClean = trimmed.replace(/\s/g, '');
-    const phoneValid = /^[+]?[0-9]{9,13}$/.test(phoneClean);
-    if (!phoneValid) {
-      showBotTyping(() => addPanelMsg('Ese número no parece válido. Escríbelo sin espacios, por ejemplo: 600123456', 'bot'));
-      return;
-    }
-    demoState.userPhone = phoneClean;
-    const day = demoState.pendingDay;
-    const month = demoState.pendingMonth ?? calMonth;
-    const hour = demoState.pendingHour;
-    demoState.step = 'esperando-confirmacion';
-    showBotTyping(() => {
-      addPanelMsg(`Perfecto. Aquí el resumen de tu cita:\n📅 ${day} de ${MESES[month]} a las ${hour}\n${demoState.pendingService ? '🧾 ' + demoState.pendingService + '\n' : ''}👤 ${demoState.userName}\n📞 ${phoneClean}\n\n¿Es todo correcto? Escribe SÍ para confirmar.`, 'bot');
-    });
-    return;
-  }
-
-  // ── PASO: esperando confirmación final ──
-  if (demoState.step === 'esperando-confirmacion') {
-    if (intent === 'confirmar') {
-      confirmBooking();
-      showBotTyping(() => {
-        addPanelMsg(`✅ ¡Cita confirmada, ${demoState.userName.split(' ')[0]}! La encontrarás marcada en el calendario. Recibirás un recordatorio por Telegram 24h antes. ¡Hasta pronto! 😊`, 'bot');
-      });
-    } else if (intent === 'negar') {
-      demoState.step = 'preguntando-dia';
-      showBotTyping(() => {
-        addPanelMsg('Sin problema. ¿Quieres elegir otro día u hora? Selecciónalo en el calendario de la derecha.', 'bot');
-      });
-    } else {
-      showBotTyping(() => addPanelMsg('Escribe SÍ para confirmar la cita o NO si quieres cambiar algo.', 'bot'));
-    }
-    return;
-  }
-
-  // ── FLUJO NORMAL según intención ──
-  switch(intent) {
-    case 'saludo':
-      showBotTyping(() => addPanelMsg('¡Hola! Encantado/a. ¿En qué puedo ayudarte? Puedo gestionar citas, decirte precios y horarios, o resolver cualquier duda. 😊', 'bot'));
-      break;
-
-    case 'servicio':
-    case 'reserva':
-      demoState.step = 'preguntando-dia';
-      showBotTyping(() => addPanelMsg('¡Claro! Para reservar tu cita, selecciona el día en el calendario de la derecha o dime cuándo te viene mejor.', 'bot'));
-      break;
-
-    case 'sintoma':
-      demoState.step = 'preguntando-dia';
-      demoState.pendingService = 'Valoración inicial';
-      showBotTyping(() => addPanelMsg('Entendido. Para ese tipo de molestia te recomendamos una valoración inicial con nuestro especialista. ¿Qué día te viene bien? Selecciónalo en el calendario.', 'bot'));
-      break;
-
-    case 'precio':
-      showBotTyping(() => addPanelMsg(((SECTORES[sectorActual] || {}).precios || 'Te paso los precios enseguida.') + (sectorActual === 'restaurante' ? ' ¿Quieres que te reserve mesa?' : ' ¿Quieres que te busque hueco algún día?'), 'bot'));
-      break;
-
-    case 'horario':
-      showBotTyping(() => addPanelMsg(((SECTORES[sectorActual] || {}).horario || 'Atendemos de lunes a viernes.') + ' ¿Quieres que te busque hueco en algún día concreto?', 'bot'));
-      break;
-
-    case 'cancelar':
-      showBotTyping(() => addPanelMsg('Puedo gestionar la cancelación. ¿Me dices tu nombre y el día de la cita que quieres cancelar? (Recuerda que las cancelaciones con menos de 24h pueden tener cargo)', 'bot'));
-      break;
-
-    case 'gracias':
-      showBotTyping(() => addPanelMsg('¡De nada! Para cualquier cosa que necesites, aquí estaré. ¡Hasta pronto! 😊', 'bot'));
-      break;
-
-    default:
-      if ((demoState.pendingService || intent === 'confirmar') && demoState.step === 'inicio') {
-        demoState.step = 'preguntando-dia';
-        const que = demoState.pendingService ? `Perfecto, te apunto: ${demoState.pendingService}. ` : '¡Genial! ';
-        showBotTyping(() => addPanelMsg(`${que}¿Qué día te viene bien? Elígelo en el calendario de la derecha o dímelo por aquí.`, 'bot'));
-        break;
-      }
-      showBotTyping(() => addPanelMsg('Entendido. Para darte la mejor atención, ¿me puedes dar un poco más de detalle? Puedo gestionar tu consulta o conectarte directamente con el equipo.', 'bot'));
-  }
-}
-
-
-function sendPanelMessage() {
-  const text = panelInput.value.trim();
-  if (!text) return;
-  addPanelMsg(text, 'user');
-  panelInput.value = '';
-  processMessage(text);
-}
-
-panelSend.addEventListener('click', sendPanelMessage);
-panelInput.addEventListener('keydown', e => { if (e.key === 'Enter') sendPanelMessage(); });
-
-// ── INICIALIZAR CALENDARIO ──
-document.getElementById('cal-prev').addEventListener('click', () => {
-  calMonth--;
-  if (calMonth < 0) { calMonth = 11; calYear--; }
-  renderCal();
-  document.getElementById('cal-slots').style.display = 'none';
-});
-document.getElementById('cal-next').addEventListener('click', () => {
-  calMonth++;
-  if (calMonth > 11) { calMonth = 0; calYear++; }
-  renderCal();
-  document.getElementById('cal-slots').style.display = 'none';
-});
-
-renderCal();
-
 // ── FORM SUBMIT → Google Forms (fetch) ──
 document.getElementById('contact-form').addEventListener('submit', function(e) {
   e.preventDefault();
@@ -3261,220 +2882,6 @@ document.getElementById('cookie-decline').addEventListener('click', () => {
 });
 
 // ── ACTIVE NAV ──
-// ── SECTORES Y GCAL ─────────────────────────────────────────
-const SECTORES = {
-  clinica:    { nombre:'Clínica Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta clínica. Puedo ayudarte a reservar cita, consultar precios o resolver dudas. ¿En qué te puedo ayudar?', precios:'Valoración inicial 50€. Sesión de fisioterapia 38€. Masajes desde 40€.', horario:'Lunes a viernes de 9:00 a 21:00.', servicios:'Fisioterapia, masajes, punción seca, electroterapia y rehabilitación.', horaInicio:9, horaFin:21, eventos:[['Sesión fisio','green',0,0],['Disponible','yellow',1,1],['Masaje relax','green',2,2],['Rehabilitación','green',3,0],['Disponible','yellow',4,3],['Valoración','green',0,4],['Disponible','yellow',1,2],['Masaje desc.','green',2,1],['Sesión fisio','green',3,3],['Disponible','yellow',4,0]] },
-  peluqueria: { nombre:'Peluquería Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta peluquería. ¿Quieres reservar turno o consultar algo?', precios:'Corte mujer desde 20€, hombre desde 12€. Tinte desde 35€. Mechas desde 50€.', horario:'Martes a sábado de 9:00 a 20:00. Lunes cerrado.', servicios:'Corte, tinte, mechas, balayage, tratamientos capilares y peinados.', horaInicio:9, horaFin:20, eventos:[['Corte+color','green',0,0],['Mechas','green',1,1],['Disponible','yellow',2,2],['Tinte','green',3,0],['Corte mujer','green',4,3],['Disponible','yellow',0,4],['Balayage','green',1,2],['Corte hombre','green',2,1],['Disponible','yellow',3,3],['Manicura','green',4,0]] },
-  restaurante:{ nombre:'Restaurante Demo · Agenda', bienvenida:'¡Bienvenido! Puedo ayudarte a hacer una reserva o informarte del menú. ¿Qué necesitas?', precios:'Menú del día 13€. Carta desde 10€. Menú degustación 45€ por persona.', horario:'Todos los días de 13:00 a 16:00 y de 20:00 a 24:00.', servicios:'Cocina mediterránea, menú del día, carta, eventos privados y catering.', horaInicio:12, horaFin:24, eventos:[['Reserva x4','green',0,0],['Disponible','yellow',1,1],['Reserva x2','green',2,2],['Evento privado','green',3,0],['Disponible','yellow',4,3],['Reserva x6','green',0,4],['Disponible','yellow',1,2],['Reserva x3','green',2,1],['Disponible','yellow',3,3],['Reserva x2','green',4,0],['Reserva x8','green',5,0],['Disponible','yellow',5,3],['Reserva x5','green',5,4],['Reserva x6','green',6,0],['Reserva x4','green',6,1],['Disponible','yellow',6,3]] },
-  lavanderia: { nombre:'Lavandería Demo · Agenda', bienvenida:'¡Hola! Puedo informarte de precios, tiempos de entrega y servicios. ¿En qué te ayudo?', precios:'Lavado y secado desde 5€. Planchado desde 3€. Edredones desde 12€. Limpieza en seco y tintorería desde 8€ (trajes regionales y de fallera, según la prenda).', horario:'Lunes a sábado de 9:00 a 20:00. Recogida a domicilio lunes a viernes.', servicios:'Lavado, secado, planchado, tintorería, limpieza en seco y recogida a domicilio.', horaInicio:9, horaFin:20, eventos:[['Recogida','green',0,0],['Disponible','yellow',1,1],['Entrega','green',2,2],['Recogida','green',3,0],['Disponible','yellow',4,3],['Entrega','green',0,4],['Recogida','green',1,2],['Disponible','yellow',2,1],['Entrega','green',3,3],['Recogida','green',4,0]] },
-  estetica:   { nombre:'Estética Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de este centro de estética. ¿Quieres reservar cita o consultar tratamientos?', precios:'Manicura desde 15€, pedicura desde 20€. Depilación láser desde 25€. Faciales desde 35€.', horario:'Lunes a sábado de 9:00 a 21:00. Solo con cita previa.', servicios:'Manicura, pedicura, depilación láser, faciales, masajes y diseño de cejas.', horaInicio:9, horaFin:21, eventos:[['Manicura','green',0,0],['Depilación','green',1,1],['Facial','green',2,2],['Disponible','yellow',3,0],['Pedicura','green',4,3],['Masaje','green',0,4],['Disponible','yellow',1,2],['Depilación','green',2,1],['Facial','green',3,3],['Manicura','green',4,0]] },
-  dentista:   { nombre:'Clínica Dental Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta clínica dental. ¿Necesitas cita o tienes alguna duda?', precios:'Revisión y limpieza desde 50€. Empaste desde 60€. Blanqueamiento desde 200€.', horario:'Lunes a viernes de 9:00 a 21:00. Urgencias disponibles.', servicios:'Revisiones, limpiezas, empastes, blanqueamiento, ortodoncia e implantes.', horaInicio:9, horaFin:21, eventos:[['Revisión','green',0,0],['Limpieza','green',1,1],['Disponible','yellow',2,2],['Empaste','green',3,0],['Disponible','yellow',4,3],['Ortodoncia','green',0,4],['Revisión','green',1,2],['Disponible','yellow',2,1],['Limpieza','green',3,3],['Blanqueo','green',4,0]] },
-};
-
-const DIAS_G  = ['LUN','MAR','MIÉ','JUE','VIE','SÁ','DOM'];
-let sectorActual = 'clinica';
-let gcalCells = {};
-
-function getHorasGcal(sector) {
-  const s = SECTORES[sector];
-  const horas = [];
-  for (let h = s.horaInicio; h < s.horaFin; h++) {
-    horas.push(h < 12 ? `${h}am` : h === 12 ? '12pm' : `${h-12}pm`);
-  }
-  return horas;
-}
-
-function buildGcal(sector, refDate) {
-  const s = SECTORES[sector];
-  document.getElementById('gcal-title').textContent = s.nombre;
-  const now = refDate || new Date();
-  const dayOfWeek = now.getDay() === 0 ? 7 : now.getDay();
-  const weekDates = [];
-  for (let i = 0; i < 7; i++) {
-    const d = new Date(now);
-    d.setDate(now.getDate() - (dayOfWeek - 1) + i);
-    weekDates.push(d);
-  }
-
-  const today = new Date();
-  let html = '<div style="display:grid;grid-template-columns:28px repeat(7,1fr);border-bottom:1px solid rgba(255,255,255,0.05);padding:4px 0;">';
-  html += '<div></div>';
-  weekDates.forEach((d, i) => {
-    const isToday = d.toDateString() === today.toDateString();
-    const isRef = refDate && d.toDateString() === refDate.toDateString();
-    const highlight = isToday || isRef;
-    html += `<div style="text-align:center;font-size:0.58rem;color:${highlight?'var(--cyan)':'var(--text3)'}">
-      <div>${DIAS_G[i]}</div>
-      <div style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;${highlight?'background:var(--cyan);color:#000;':'color:var(--text2);'}font-size:0.7rem;font-weight:600;">${d.getDate()}</div>
-    </div>`;
-  });
-  html += '</div>';
-
-  html += '<div style="overflow-y:auto;max-height:380px;" id="gcal-rows">';
-  const cellMap = {};
-  s.eventos.forEach(([txt, color, col, hi]) => { cellMap[`${col}-${hi}`] = {txt, color}; });
-  const horasG = getHorasGcal(sector);
-
-  horasG.forEach((h, hi) => {
-    html += `<div style="display:grid;grid-template-columns:28px repeat(7,1fr);">`;
-    html += `<div style="font-size:0.52rem;color:var(--text3);text-align:right;padding-right:4px;border-top:1px solid rgba(255,255,255,0.04);padding-top:2px;">${h}</div>`;
-    for (let ci = 0; ci < 7; ci++) {
-      const ev = cellMap[`${ci}-${hi}`];
-      const id = `gc-${ci}-${hi}`;
-      html += `<div id="${id}" style="border-left:1px solid rgba(255,255,255,0.04);border-top:1px solid rgba(255,255,255,0.04);min-height:36px;position:relative;">`;
-      if (ev) {
-        const bg = ev.color === 'green' ? 'rgba(52,168,83,0.75)' : 'rgba(251,188,4,0.7)';
-        const col = ev.color === 'green' ? '#fff' : '#000';
-        html += `<div style="position:absolute;inset:1px;border-radius:3px;font-size:0.52rem;padding:2px 3px;overflow:hidden;white-space:nowrap;background:${bg};color:${col};font-weight:500;">${ev.txt}</div>`;
-      }
-      html += '</div>';
-    }
-    html += '</div>';
-  });
-  html += '</div>';
-  html += '<div id="gcal-confirm" style="display:none;padding:0.5rem 0.8rem;font-size:0.68rem;border-top:1px solid rgba(6,182,212,0.2);background:rgba(6,182,212,0.06);"></div>';
-
-  document.getElementById('gcal-content').innerHTML = html;
-}
-
-function addGcalBooking(nombre) {
-  const now = new Date();
-  const pendingDay = demoState.pendingDay;
-  const pendingMonth = demoState.pendingMonth ?? now.getMonth();
-
-  // Fecha exacta de la cita
-  const bookingDate = pendingDay
-    ? new Date(now.getFullYear(), pendingMonth, pendingDay)
-    : new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
-
-  // Reconstruir el gcal mostrando la semana de la cita
-  buildGcal(sectorActual, bookingDate);
-
-  // Día de semana de la cita (0=lun, 4=vie)
-  const bookingDow = bookingDate.getDay() === 0 ? 7 : bookingDate.getDay();
-  const colIndex = bookingDow - 1;
-
-  // Mapear hora de la cita al índice de fila del gcal
-  const pendingHour = demoState.pendingHour; // ej: "11:30"
-  let rowIndex = -1;
-  if (pendingHour) {
-    const hourNum = parseInt(pendingHour.split(':')[0]);
-    const horaInicio = SECTORES[sectorActual].horaInicio;
-    const horaFin = SECTORES[sectorActual].horaFin;
-    rowIndex = hourNum - horaInicio;
-    if (rowIndex < 0) rowIndex = 0;
-    if (rowIndex > horaFin - horaInicio - 1) rowIndex = horaFin - horaInicio - 1;
-  }
-
-  // Poner cita en la celda correcta (hora y columna)
-  let placed = false;
-  if (rowIndex >= 0) {
-    const cell = document.getElementById(`gc-${colIndex}-${rowIndex}`);
-    if (cell) {
-      cell.innerHTML = `<div style="position:absolute;inset:1px;border-radius:3px;font-size:0.52rem;padding:2px 3px;overflow:hidden;white-space:nowrap;background:rgba(6,182,212,0.85);color:#000;font-weight:700;animation:fadeSlide .4s ease">✓ ${nombre.split(' ')[0]} ${pendingHour}</div>`;
-      placed = true;
-    }
-  }
-  if (!placed) {
-    for (let hi = 0; hi < 9; hi++) {
-      const cell = document.getElementById(`gc-${colIndex}-${hi}`);
-      if (cell && !cell.querySelector('div')) {
-        cell.innerHTML = `<div style="position:absolute;inset:1px;border-radius:3px;font-size:0.52rem;padding:2px 3px;overflow:hidden;white-space:nowrap;background:rgba(6,182,212,0.85);color:#000;font-weight:700;animation:fadeSlide .4s ease">✓ ${nombre.split(' ')[0]}</div>`;
-        break;
-      }
-    }
-  }
-
-  const c = document.getElementById('gcal-confirm');
-  if (c) {
-    c.style.display = 'block';
-    c.innerHTML = `<span style="color:var(--cyan);font-weight:700">✅ ${nombre}</span>${pendingDay ? ' · ' + pendingDay + ' de ' + MESES[pendingMonth] : ''} · <span style="color:var(--cyan)">🔔 Recordatorio programado 24h antes</span>`;
-  }
-}
-
-function setSector(btn) {
-  document.querySelectorAll('.sector-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  sectorActual = btn.dataset.sector;
-  const s = SECTORES[sectorActual];
-  document.querySelector('.panel-name').textContent = s.nombre.split('·')[0].trim() + ' · Bot IA';
-  const msgs = document.getElementById('panel-msgs');
-  msgs.innerHTML = `<div class="msg bot">${s.bienvenida}</div>`;
-  demoState = { step:'inicio', pendingDay:null, pendingMonth:null, pendingHour:null, pendingService:null, userName:null, userPhone:null };
-  document.getElementById('booking-card').classList.remove('show');
-  buildGcal(sectorActual);
-}
-
-const _origProcess = processMessage;
-processMessage = function(text) {
-  const s = SECTORES[sectorActual];
-  const t = text.toLowerCase();
-  // Fecha escrita en el chat (p. ej. "2 de octubre", "el 15", "mañana")
-  if (demoState.step === 'preguntando-dia') {
-    let dia = null, mes = null;
-    const hoy = new Date();
-    if (/pasado ma[ñn]ana/.test(t)) { const d = new Date(hoy); d.setDate(d.getDate() + 2); dia = d.getDate(); mes = d.getMonth(); }
-    else if (/ma[ñn]ana/.test(t)) { const d = new Date(hoy); d.setDate(d.getDate() + 1); dia = d.getDate(); mes = d.getMonth(); }
-    else if (/\bhoy\b/.test(t)) { dia = hoy.getDate(); mes = hoy.getMonth(); }
-    else {
-      const m = t.match(/\b(\d{1,2})\b(?:\s*de\s*(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre))?/);
-      if (m) {
-        dia = parseInt(m[1], 10);
-        if (m[2]) mes = MESES.map(x => x.toLowerCase()).indexOf(m[2] === 'setiembre' ? 'septiembre' : m[2]);
-      }
-    }
-    if (dia && dia >= 1 && dia <= 31) {
-      if (mes !== null && mes >= 0 && mes !== calMonth) { if (mes < calMonth) calYear++; calMonth = mes; }
-      const ultimo = new Date(calYear, calMonth + 1, 0).getDate();
-      if (dia <= ultimo) {
-        const eco = addPanelMsg;
-        addPanelMsg = (txt, tipo) => { if (tipo !== 'user') eco(txt, tipo); };
-        try { onDayClick(dia); } finally { addPanelMsg = eco; }
-        return;
-      }
-    }
-  }
-  // Hora escrita en el chat (p. ej. "10:00", "a las 5 de la tarde", "17h")
-  if (demoState.step === 'preguntando-hora') {
-    const m = t.match(/\b(\d{1,2})(?:[:.h](\d{2}))?\s*(?:h|horas)?\s*(de la tarde|de la noche|pm)?/);
-    if (m) {
-      let h = parseInt(m[1], 10); const min = m[2] || '00';
-      if (m[3] && h < 12) h += 12;
-      const libres = [...document.querySelectorAll('#slots-row .slot-btn')].filter(b => !b.disabled).map(b => b.textContent.replace(/[^0-9:]/g, ''));
-      let hora = String(h).padStart(2, '0') + ':' + min;
-      if (!libres.includes(hora) && h < 12 && libres.includes(String(h + 12).padStart(2, '0') + ':' + min)) hora = String(h + 12).padStart(2, '0') + ':' + min;
-      if (libres.includes(hora)) {
-        const dia = demoState.pendingDay;
-        setTimeout(() => {
-          const eco = addPanelMsg;
-          addPanelMsg = (txt, tipo) => { if (tipo !== 'user') eco(txt, tipo); };
-          try { onSlotClick(hora, dia); } finally { addPanelMsg = eco; }
-          const btn = [...document.querySelectorAll('#slots-row .slot-btn')].find(b => b.textContent.replace(/[^0-9:]/g, '') === hora);
-          if (btn) { btn.style.borderColor = 'var(--violet)'; btn.style.color = 'var(--violet)'; btn.style.background = 'rgba(139,92,246,0.15)'; }
-        }, 0);
-        return;
-      }
-      if (libres.length) { showBotTyping(() => addPanelMsg(`Esa hora no la tengo libre. Puedo darte: ${libres.join(', ')}. ¿Cuál prefieres?`, 'bot')); return; }
-    }
-  }
-  const enDatos = ['preguntando-nombre','preguntando-telefono'].includes(demoState.step);
-  if (!enDatos) { const serv = detectarServicio(text); if (serv) demoState.pendingService = serv; }
-  const sigue = sectorActual === 'restaurante' ? ' ¿Quieres que te reserve mesa?' : ' ¿Quieres que te busque hueco algún día?';
-  if (t.includes('precio')||t.includes('cuánto')||t.includes('cuanto')||t.includes('cuesta')) { showBotTyping(()=>addPanelMsg(s.precios + (enDatos ? '' : sigue),'bot')); return; }
-  if (t.includes('horario')||(t.includes('hora')&&t.includes('abr'))) { showBotTyping(()=>addPanelMsg(s.horario + (enDatos ? '' : ' ¿Quieres que te busque hueco en algún día concreto?'),'bot')); return; }
-  if (t.includes('servicio')||t.includes('ofrecéis')||t.includes('ofreceis')) { showBotTyping(()=>addPanelMsg(s.servicios,'bot')); return; }
-  _origProcess(text);
-};
-
-// Conectar confirmación con gcal
-const _origConfirm = confirmBooking;
-confirmBooking = function() {
-  _origConfirm();
-  if (demoState.userName) addGcalBooking(demoState.userName);
-};
-
-buildGcal('clinica');
-
 </script>
 
 <!-- ═══════════════════════════════════════
@@ -3636,5 +3043,355 @@ if(_h&&document.getElementById(_h)) openModal(_h);
 
 <script src="/nodo-nav.js" defer></script><script src="/nodo-cookies.js" defer></script><script src="/nodo-eventos.js" defer></script>
 <script src="/nodo-chat.js" defer></script>
+<script id="demo-escaparate-js">
+(function(){
+var TEXTOS = {
+  clinica:    { nombre:'Clínica Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta clínica. Puedo ayudarte a reservar cita, consultar precios o resolver dudas. ¿En qué te puedo ayudar?', precios:'Valoración inicial 50€. Sesión de fisioterapia 38€. Masajes desde 40€.', horario:'Lunes a viernes de 9:00 a 21:00.', servicios:'Fisioterapia, masajes, punción seca, electroterapia y rehabilitación.', horaInicio:9, horaFin:21, eventos:[['Sesión fisio','green',0,0],['Disponible','yellow',1,1],['Masaje relax','green',2,2],['Rehabilitación','green',3,0],['Disponible','yellow',4,3],['Valoración','green',0,4],['Disponible','yellow',1,2],['Masaje desc.','green',2,1],['Sesión fisio','green',3,3],['Disponible','yellow',4,0]] },
+  peluqueria: { nombre:'Peluquería Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta peluquería. ¿Quieres reservar turno o consultar algo?', precios:'Corte mujer desde 20€, hombre desde 12€. Tinte desde 35€. Mechas desde 50€.', horario:'Martes a sábado de 9:00 a 20:00. Lunes cerrado.', servicios:'Corte, tinte, mechas, balayage, tratamientos capilares y peinados.', horaInicio:9, horaFin:20, eventos:[['Corte+color','green',0,0],['Mechas','green',1,1],['Disponible','yellow',2,2],['Tinte','green',3,0],['Corte mujer','green',4,3],['Disponible','yellow',0,4],['Balayage','green',1,2],['Corte hombre','green',2,1],['Disponible','yellow',3,3],['Manicura','green',4,0]] },
+  restaurante:{ nombre:'Restaurante Demo · Agenda', bienvenida:'¡Bienvenido! Puedo ayudarte a hacer una reserva o informarte del menú. ¿Qué necesitas?', precios:'Menú del día 13€. Carta desde 10€. Menú degustación 45€ por persona.', horario:'Todos los días de 13:00 a 16:00 y de 20:00 a 24:00.', servicios:'Cocina mediterránea, menú del día, carta, eventos privados y catering.', horaInicio:12, horaFin:24, eventos:[['Reserva x4','green',0,0],['Disponible','yellow',1,1],['Reserva x2','green',2,2],['Evento privado','green',3,0],['Disponible','yellow',4,3],['Reserva x6','green',0,4],['Disponible','yellow',1,2],['Reserva x3','green',2,1],['Disponible','yellow',3,3],['Reserva x2','green',4,0],['Reserva x8','green',5,0],['Disponible','yellow',5,3],['Reserva x5','green',5,4],['Reserva x6','green',6,0],['Reserva x4','green',6,1],['Disponible','yellow',6,3]] },
+  lavanderia: { nombre:'Lavandería Demo · Agenda', bienvenida:'¡Hola! Puedo informarte de precios, tiempos de entrega y servicios. ¿En qué te ayudo?', precios:'Lavado y secado desde 5€. Planchado desde 3€. Edredones desde 12€. Limpieza en seco y tintorería desde 8€ (trajes regionales y de fallera, según la prenda).', horario:'Lunes a sábado de 9:00 a 20:00. Recogida a domicilio lunes a viernes.', servicios:'Lavado, secado, planchado, tintorería, limpieza en seco y recogida a domicilio.', horaInicio:9, horaFin:20, eventos:[['Recogida','green',0,0],['Disponible','yellow',1,1],['Entrega','green',2,2],['Recogida','green',3,0],['Disponible','yellow',4,3],['Entrega','green',0,4],['Recogida','green',1,2],['Disponible','yellow',2,1],['Entrega','green',3,3],['Recogida','green',4,0]] },
+  estetica:   { nombre:'Estética Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de este centro de estética. ¿Quieres reservar cita o consultar tratamientos?', precios:'Manicura desde 15€, pedicura desde 20€. Depilación láser desde 25€. Faciales desde 35€.', horario:'Lunes a sábado de 9:00 a 21:00. Solo con cita previa.', servicios:'Manicura, pedicura, depilación láser, faciales, masajes y diseño de cejas.', horaInicio:9, horaFin:21, eventos:[['Manicura','green',0,0],['Depilación','green',1,1],['Facial','green',2,2],['Disponible','yellow',3,0],['Pedicura','green',4,3],['Masaje','green',0,4],['Disponible','yellow',1,2],['Depilación','green',2,1],['Facial','green',3,3],['Manicura','green',4,0]] },
+  dentista:   { nombre:'Clínica Dental Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta clínica dental. ¿Necesitas cita o tienes alguna duda?', precios:'Revisión y limpieza desde 50€. Empaste desde 60€. Blanqueamiento desde 200€.', horario:'Lunes a viernes de 9:00 a 21:00. Urgencias disponibles.', servicios:'Revisiones, limpiezas, empastes, blanqueamiento, ortodoncia e implantes.', horaInicio:9, horaFin:21, eventos:[['Revisión','green',0,0],['Limpieza','green',1,1],['Disponible','yellow',2,2],['Empaste','green',3,0],['Disponible','yellow',4,3],['Ortodoncia','green',0,4],['Revisión','green',1,2],['Disponible','yellow',2,1],['Limpieza','green',3,3],['Blanqueo','green',4,0]] },
+};
+
+const DIAS_G  = ['LUN','MAR','MIÉ','JUE','VIE','SÁ','DOM'];
+var SERVICIOS = {
+  clinica:    { label: 'Tratamiento', items: ['Sesión fisioterapia', 'Masaje relajante', 'Punción seca', 'Rehabilitación', 'Valoración inicial'] },
+  peluqueria: { label: 'Servicio',    items: ['Corte y secado', 'Tinte', 'Mechas', 'Balayage', 'Manicura', 'Peinado especial'] },
+  restaurante:{ label: 'Reserva',     items: ['Mesa para 2', 'Mesa para 4', 'Mesa para 6', 'Mesa para 8', 'Evento privado'] },
+  lavanderia: { label: 'Servicio',    items: ['Lavado y secado', 'Planchado', 'Limpieza en seco', 'Edredón', 'Recogida a domicilio'] },
+  estetica:   { label: 'Tratamiento', items: ['Manicura', 'Pedicura', 'Depilación láser', 'Facial hidratante', 'Diseño de cejas'] },
+  dentista:   { label: 'Tratamiento', items: ['Revisión y limpieza', 'Empaste', 'Blanqueamiento', 'Ortodoncia', 'Implante'] }
+};
+var MIRADA = {
+  peluqueria:{c:'#E11D48',f:'#BE123C',foto:'peluqueria',cab:'cab-peluqueria',cerrado:[0,1],agenda:[['09:00','Corte y color'],['10:00','Mechas'],['11:30',''],['13:00','Tinte'],['16:00',''],['17:30',''],['19:00','Balayage']]},
+  restaurante:{c:'#D97706',f:'#A34A08',foto:'restaurante',cab:'cab-restaurante',cerrado:[],agenda:[['13:00','Mesa para 2'],['13:30','Mesa para 6'],['14:00','Mesa para 3'],['15:00','Mesa para 2'],['20:30',''],['21:00','Mesa para 8'],['22:00','']]},
+  clinica:{c:'#059669',f:'#047857',foto:'fisio',cab:'cab-fisio',cerrado:[0,6],agenda:[['09:00','Valoración'],['10:00',''],['11:00','Masaje'],['12:00','Rehabilitación'],['16:00','Punción seca'],['17:00',''],['18:00','Fisioterapia']]},
+  estetica:{c:'#8B5CF6',f:'#6D28D9',foto:'estetica',cab:'',cerrado:[0],agenda:[['09:00','Facial'],['10:00','Depilación'],['11:00',''],['12:00','Pedicura'],['16:00','Masaje'],['18:00',''],['19:00','Depilación']]},
+  dentista:{c:'#2563EB',f:'#1D4ED8',foto:'dentista',cab:'cab-dentista',cerrado:[0,6],agenda:[['09:30',''],['10:30','Revisión'],['11:30','Empaste'],['12:30','Ortodoncia'],['16:30',''],['17:30','Blanqueamiento'],['18:30','Revisión']]},
+  lavanderia:{c:'#0D9488',f:'#0F766E',foto:'lavanderia',cab:'',cerrado:[0],agenda:[['09:00','Entrega'],['10:00',''],['11:00','Recogida'],['12:00','Entrega'],['16:00','Recogida'],['17:00',''],['18:00','Entrega']]}
+};
+var demo = document.getElementById('demo');
+function q(s){ return demo.querySelector(s); }
+var msgs=q('.dv-msgs'), chips=q('.dv-chips'), campo=q('.dv-escribe input'), aviso=q('.dv-aviso');
+var DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+var NUM={dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8};
+var k, cita, paso, citas, reloj=[];
+
+function llano(t){ return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
+function ahora(){ var d=new Date(); return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
+function mayus(t){ return t.charAt(0).toUpperCase()+t.slice(1); }
+function dias(){
+  var r=[], i=1;
+  while(r.length<5){ var d=new Date(); d.setHours(12,0,0,0); d.setDate(d.getDate()+i);
+    if(MIRADA[k].cerrado.indexOf(d.getDay())<0) r.push({d:d,salto:i,nombre:i===1?'Mañana':mayus(DIAS[d.getDay()])+' '+d.getDate()});
+    i++; }
+  return r;
+}
+function libres(dia){ return MIRADA[k].agenda.filter(function(f){ return !f[1] && !(citas[dia.nombre]||{})[f[0]]; }).map(function(f){ return f[0]; }); }
+
+function burbuja(texto,quien){
+  var m=document.createElement('div'); m.className='dv-msg '+quien; m.textContent=texto;
+  var h=document.createElement('small'); h.textContent=ahora(); m.appendChild(h);
+  msgs.appendChild(m); msgs.scrollTop=msgs.scrollHeight;
+}
+function opciones(lista){
+  chips.textContent='';
+  (lista||[]).forEach(function(o){ var b=document.createElement('button'); b.type='button'; b.textContent=o;
+    b.addEventListener('click',function(){ envia(o); }); chips.appendChild(b); });
+  msgs.scrollTop=msgs.scrollHeight;
+}
+function responde(texto,lista){
+  opciones([]);
+  var p=document.createElement('div'); p.className='dv-puntos'; p.innerHTML='<i></i><i></i><i></i>';
+  msgs.appendChild(p); msgs.scrollTop=msgs.scrollHeight;
+  reloj.push(setTimeout(function(){ p.remove(); burbuja(texto,'bot'); opciones(lista); },550));
+}
+function pintaAgenda(dia,nueva){
+  q('.dv-dia').textContent=dia.nombre;
+  var caja=q('.dv-filas'); caja.textContent='';
+  MIRADA[k].agenda.forEach(function(f){
+    var mia=(citas[dia.nombre]||{})[f[0]];
+    var fila=document.createElement('div'); fila.className='dv-fila'+(mia?' mia':f[1]?'':' libre')+(mia&&nueva===f[0]?' nueva':'');
+    var t=document.createElement('time'); t.textContent=f[0]; fila.appendChild(t);
+    var s=document.createElement('span');
+    if(mia){ var b=document.createElement('b'); b.textContent='✓ '+mia[0]; var c=document.createElement('i'); c.textContent=mia[1]; b.appendChild(c); var e=document.createElement('em'); e.textContent='Nueva'; s.appendChild(b); s.appendChild(e); }
+    else s.textContent=f[1]||'Libre';
+    fila.appendChild(s); caja.appendChild(fila);
+  });
+}
+
+function buscaServicio(t){
+  var s=llano(t), lista=SERVICIOS[k].items;
+  if(k==='restaurante'){
+    if(/evento/.test(s)) return 'Evento privado';
+    var n=s.match(/(?:para|somos|mesa de)\s+(\d{1,2}|dos|tres|cuatro|cinco|seis|siete|ocho)\b/)||s.match(/\b(\d{1,2}|dos|tres|cuatro|cinco|seis|siete|ocho)\s+personas/);
+    return n?'Mesa para '+(NUM[n[1]]||n[1]):null;
+  }
+  for(var i=0;i<lista.length;i++){ if(s.indexOf(llano(lista[i]))>=0) return lista[i]; }
+  for(var j=0;j<lista.length;j++){ var clave=llano(lista[j]).split(' ')[0]; if(clave==='sesion') clave='fisio'; if(clave==='diseno') clave='cejas'; if(s.indexOf(clave)>=0) return lista[j]; }
+  if(k==='dentista' && /limpieza/.test(s)) return 'Revisión y limpieza';
+  if((k==='clinica'||k==='dentista') && /duele|dolor|molest|lesion/.test(s)) return k==='clinica'?'Valoración inicial':'Revisión y limpieza';
+  return null;
+}
+function buscaDia(t){
+  var s=llano(t).replace(/(por|de) la manana/g,'');
+  var l=dias();
+  if(/pasado manana/.test(s)) return l.filter(function(x){return x.salto===2;})[0]||false;
+  if(/\bmanana\b/.test(s)) return l.filter(function(x){return x.salto===1;})[0]||false;
+  for(var i=0;i<7;i++){ if(new RegExp('\\b'+llano(DIAS[i])+'\\b').test(s)) return l.filter(function(x){return x.d.getDay()===i;})[0]||false; }
+  if(/\bhoy\b/.test(s)) return false;
+  var m=s.match(new RegExp('\\b(?:el|dia)\\s+(\\d{1,2})\\b|\\b(\\d{1,2})\\s+de\\s+(?:'+MESES.join('|')+')'));
+  if(!m && paso==='dia') m=s.match(/^\s*(\d{1,2})\s*$/);
+  if(m){ var n=+(m[1]||m[2]); return l.filter(function(x){return x.d.getDate()===n;})[0]||false; }
+  return null;
+}
+function buscaHora(t,dia){
+  var s=llano(t);
+  var m=s.match(/\b(\d{1,2})[:.h](\d{2})\b/)||s.match(/(?:a las|las)\s+(\d{1,2})\b/)||s.match(/\b(\d{1,2})\s*h\b/)||(paso==='hora'?s.match(/^\s*(\d{1,2})\b/):null);
+  if(!m) return null;
+  var h=+m[1], min=m[2]; if(/tarde|noche/.test(s)&&h<12) h+=12;
+  var l=libres(dia);
+  function casa(x){ var p=x.split(':'); return +p[0]===x_h && (!min||p[1]===min); }
+  var x_h=h, r=l.filter(casa)[0];
+  if(!r&&h<12){ x_h=h+12; r=l.filter(casa)[0]; }
+  return r||false;
+}
+
+function sigue(){
+  if(!cita.servicio){ paso='servicio'; return responde(k==='restaurante'?'¡Claro! ¿Para cuántas personas?':'¡Claro! ¿Qué necesitas?',SERVICIOS[k].items); }
+  if(!cita.dia){ paso='dia'; return responde('Apuntado: '+cita.servicio.toLowerCase()+'. ¿Qué día te viene bien?',dias().map(function(x){return x.nombre;})); }
+  pintaAgenda(cita.dia);
+  var l=libres(cita.dia);
+  if(!l.length){ cita.dia=null; paso='dia'; return responde('Ese día ya está completo. ¿Probamos otro?',dias().map(function(x){return x.nombre;})); }
+  if(!cita.hora){ paso='hora'; return responde(cita.dia.nombre+' tengo libre: '+l.join(', ')+'. ¿Cuál prefieres?',l); }
+  if(!cita.nombre){ paso='nombre'; return responde('Muy bien. ¿A nombre de quién la pongo? (puedes inventarlo)',[]); }
+  paso='confirmar';
+  responde('Repasamos:\n'+cita.servicio+'\n'+cita.dia.nombre+' a las '+cita.hora+'\nA nombre de '+cita.nombre+'\n\n¿Lo confirmo?',['Sí, confirmar','Cambiar']);
+}
+function confirma(){
+  var d=cita.dia, quien=cita.nombre.split(' ')[0];
+  (citas[d.nombre]=citas[d.nombre]||{})[cita.hora]=[quien,cita.servicio];
+  pintaAgenda(d,cita.hora);
+  aviso.querySelector('small').textContent=d.nombre+' a las '+cita.hora+': '+cita.servicio.toLowerCase();
+  aviso.classList.add('si'); paso='hecho';
+  responde('¡Hecho, '+quien+'! Ya está en la agenda. Es una demostración: no se envía ningún aviso.',['Otra cita','Precios']);
+}
+function envia(texto){
+  texto=texto.trim(); if(!texto) return;
+  burbuja(texto,'yo'); opciones([]);
+  var s=llano(texto), T=TEXTOS[k];
+  var enCurso=paso!=='inicio'&&paso!=='hecho';
+  var seguir=enCurso?[]:['Quiero cita'];
+  if(/precio|cuanto|cuesta|tarifa/.test(s)) return responde(T.precios,enCurso?['Continuar']:seguir);
+  if(/horario|abris|abierto|cerrai|cerrado/.test(s)) return responde(T.horario,enCurso?['Continuar']:seguir);
+  if(/que servicios|^servicios|ofrece/.test(s)) return responde(T.servicios,enCurso?['Continuar']:seguir);
+  if(s==='continuar') return sigue();
+  if(/^(cancelar|empezar)/.test(s)){ return empieza(); }
+  if(paso==='confirmar'){
+    if(/^(si\b|vale|ok|correcto|confirm|dale|claro|perfecto)/.test(s)) return confirma();
+    if(/^(no\b|cambiar)/.test(s)){ cita.dia=null; cita.hora=null; paso='dia'; return responde('Sin problema. ¿Qué día prefieres?',dias().map(function(x){return x.nombre;})); }
+    return responde('¿Lo confirmo? Contesta sí o cambiar.',['Sí, confirmar','Cambiar']);
+  }
+  if(paso==='nombre'){
+    var n=texto.replace(/^(me llamo|soy|a nombre de)\s+/i,'').slice(0,30);
+    if(n.length<2) return responde('Dime un nombre, aunque sea inventado.',[]);
+    cita.nombre=n; return sigue();
+  }
+  if(paso==='hecho') cita={servicio:null,dia:null,hora:null,nombre:cita.nombre};
+  var serv=buscaServicio(texto), dia=buscaDia(texto);
+  if(paso==='servicio' && !serv) { if(k==='restaurante'&&/^\d{1,2}$/.test(s)) serv='Mesa para '+s; else return responde('Elige una de estas opciones.',SERVICIOS[k].items); }
+  var quiere=/cita|reserv|hueco|mesa|recog|apunt|turno/.test(s)||!!serv||dia!==null;
+  if(!enCurso && !quiere){
+    if(/^(hola|buenas|buenos)/.test(s)) return responde('¡Hola! ¿En qué te ayudo?',['Quiero cita','Precios','Horario']);
+    return responde('En esta demostración puedo apuntarte una cita y decirte precios u horario.',['Quiero cita','Precios','Horario']);
+  }
+  if(serv) cita.servicio=serv;
+  if(dia){ cita.dia=dia; cita.hora=null; }
+  if(dia===false){ paso='dia'; return responde('Ese día no lo tengo disponible. Puedo darte uno de estos.',dias().map(function(x){return x.nombre;})); }
+  if(cita.dia){
+    var hora=buscaHora(texto,cita.dia);
+    if(hora) cita.hora=hora;
+    else if(hora===false){ pintaAgenda(cita.dia); paso='hora'; if(cita.servicio) return responde('Esa hora está ocupada. Libres: '+libres(cita.dia).join(', ')+'.',libres(cita.dia)); }
+    else if(paso==='hora'&&!dia&&!serv) return responde('Dime una de las horas libres.',libres(cita.dia));
+  } else if(paso==='dia') return responde('¿Qué día? Elige uno.',dias().map(function(x){return x.nombre;}));
+  sigue();
+}
+function url(n){ return 'url("'+new URL('img/portada/'+n+'.jpg',document.baseURI).href+'")'; }
+function empieza(){
+  reloj.forEach(clearTimeout); reloj=[];
+  cita={servicio:null,dia:null,hora:null,nombre:null}; paso='inicio'; citas={};
+  msgs.textContent=''; aviso.classList.remove('si');
+  var h=document.createElement('div'); h.className='dv-msg bot'; h.textContent=TEXTOS[k].bienvenida; msgs.appendChild(h);
+  opciones([k==='restaurante'?'Quiero reservar':'Quiero cita','Precios','Horario']);
+  pintaAgenda(dias()[0]);
+}
+function elige(nuevo){
+  k=nuevo; var d=MIRADA[k], v=demo.style;
+  v.setProperty('--acento',d.c); v.setProperty('--fuerte',d.f);
+  v.setProperty('--rgb',[1,3,5].map(function(i){return parseInt(d.c.substr(i,2),16);}).join(','));
+  v.setProperty('--fondo-demo',url(d.foto+(window.matchMedia('(max-width:759px)').matches?'-alto':'-ancho')));
+  v.setProperty('--cab',d.cab?url(d.cab):'linear-gradient(135deg,'+d.c+','+d.f+')');
+  var nombre=TEXTOS[k].nombre.split('·')[0].trim();
+  q('.dv-negocio').textContent=nombre; q('.dv-agenda-de').textContent='Agenda de '+nombre;
+  demo.querySelectorAll('.dv-tabs button').forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.s===k); });
+  empieza();
+}
+demo.querySelectorAll('.dv-tabs button').forEach(function(b){ b.addEventListener('click',function(){ elige(b.dataset.s); }); });
+q('.dv-reinicia').addEventListener('click',function(){ empieza(); });
+q('.dv-escribe').addEventListener('submit',function(e){ e.preventDefault(); var t=campo.value; campo.value=''; envia(t); });
+function mide(){ demo.style.setProperty('--k',Math.min(.95,q('.dv-hueco').clientWidth/720)); }
+window.addEventListener('resize',mide);
+q('.dv-hora').textContent=ahora();
+elige('peluqueria'); mide();
+})();
+</script>
+<style id="pagina-escaparate">
+:root{--bg:#fff;--bg2:#F5F6F8;--bg3:#EDEFF3;--violet:#6330D1;--cyan:#6330D1;--text:#0F1420;--text2:#3E4657;--text3:#565E6D;--border:#E1E4EA;--grad:linear-gradient(#6330D1,#6330D1);--glow-v:rgba(99,48,209,.18);--glow-c:rgba(99,48,209,.10);--marco:#2B3038}
+html,body{background:#fff}
+body{color:var(--text);font-family:'Schibsted Grotesk',sans-serif}
+main>section:not(#hero):not(#demo) :is(h2,h3,p,li,div,span,a,button,input,label),footer :is(h4,p,li,a,span),.modal-box,.cookie-banner{font-family:'Schibsted Grotesk',sans-serif}
+#problema,#como,#servicios,#precios,#faq,#contacto{padding:76px 0!important;position:relative}
+#problema::before,#problema::after,#como::before,#como::after,#servicios::before,#servicios::after,#stats::before,#precios::before,#precios::after,#faq::before,#faq::after,#cta-final::before,#cta-final::after,#contacto::before,#contacto::after{display:none!important}
+.section-tag{display:none}
+.section-h2{font-family:'Schibsted Grotesk',sans-serif!important;font-weight:800;letter-spacing:-.025em;line-height:1.06;font-size:clamp(30px,4vw,46px);color:var(--text);text-wrap:balance}
+.section-sub{font-size:17px;color:var(--text2)}
+main a:focus-visible,main button:focus-visible,footer a:focus-visible{outline:3px solid #6330D1;outline-offset:3px}
+
+/* franja de sectores */
+#sectores{background:#fff;border:0;padding:8px 0 26px}
+.sectores-label{padding:0 0 4px!important;text-transform:none;letter-spacing:0;font-size:14px;font-weight:700;color:var(--text)}
+.sectores-marquee::before{background:linear-gradient(90deg,#fff,transparent)}
+.sectores-marquee::after{background:linear-gradient(270deg,#fff,transparent)}
+.sectores-track{gap:26px}
+.sector-pill{border:0;border-bottom:4px solid #E11D48;border-radius:0;background:none;padding:8px 0 6px;font-size:15.5px;font-weight:500;color:var(--text);white-space:nowrap}
+.sector-pill:nth-child(6n+2){border-color:#D97706}.sector-pill:nth-child(6n+3){border-color:#059669}.sector-pill:nth-child(6n+4){border-color:#8B5CF6}.sector-pill:nth-child(6n+5){border-color:#2563EB}.sector-pill:nth-child(6n){border-color:#0D9488}
+.sector-pill:hover{color:var(--text)}
+
+/* problema: cada uno como un aviso del móvil */
+#problema{background:var(--bg2)}
+.pain-grid{gap:20px}
+.pain-card,.pain-card:hover{background:#fff;border:0;border-radius:20px;backdrop-filter:none;padding:22px;box-shadow:0 2px 6px rgba(15,20,32,.07),0 22px 44px rgba(15,20,32,.10);display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-content:start}
+.pain-icon{grid-row:span 2;width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#fff;background:#BE123C;margin:0}
+.pain-card:nth-child(2) .pain-icon{background:#A34A08}.pain-card:nth-child(3) .pain-icon{background:#047857}
+.pain-title{font-family:'Schibsted Grotesk',sans-serif;font-size:17px;font-weight:800;line-height:1.25;align-self:center}
+.pain-desc{font-size:15px;color:var(--text2);margin:8px 0 0}
+.roi-block{background:#fff;border:2px solid #6330D1;border-radius:20px;max-width:640px;margin-left:auto;margin-right:auto}
+.roi-icon,.roi-card-icon{width:48px;height:48px;border-radius:14px;background:#6330D1;color:#fff;display:flex;align-items:center;justify-content:center}
+.roi-title,.roi-card-title{font-family:'Schibsted Grotesk',sans-serif;color:var(--text);font-weight:800}
+
+/* cómo funciona: una agenda */
+#como{background:#fff}
+.steps-grid{display:block;max-width:820px;margin:40px auto 0;background:#fff;border-radius:24px;padding:12px;box-shadow:0 2px 6px rgba(15,20,32,.08),0 30px 60px rgba(15,20,32,.14)}
+.step,.step:hover{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:12px;align-items:start;background:none;border:0;border-radius:0;padding:6px 0;transform:none;box-shadow:none;text-align:left}
+.step::before,.step::after{display:none!important}
+.step-num,.step-icon{display:none}
+.step-time{grid-column:1;grid-row:1/span 2;margin:0;padding:20px 0 0 10px;background:none;border:0;border-radius:0;color:var(--text3);font-size:15px;font-weight:700}
+.step-title{grid-column:2;font-family:'Schibsted Grotesk',sans-serif;font-size:18px;font-weight:800;background:#F1F2F5;border-radius:16px 16px 0 0;padding:18px 20px 6px;margin:0}
+.step-desc{grid-column:2;background:#F1F2F5;border-radius:0 0 16px 16px;padding:0 20px 18px;margin:0;font-size:15px;color:var(--text2);line-height:1.6}
+.step:last-child .step-title{background:#6330D1;color:#fff}
+.step:last-child .step-desc{background:#6330D1;color:#fff}
+
+/* servicios: sin cajas, con el color de cada cosa */
+#servicios{background:var(--bg2)}
+.services-grid{gap:44px 36px}
+.service-card,.service-card:hover{background:none;border:0;border-radius:0;backdrop-filter:none;padding:0;transform:none;box-shadow:none}
+.service-card::before,.service-card::after{display:none!important}
+.service-icon-wrap{width:52px;height:52px;border:0;border-radius:15px;background:#BE123C;color:#fff;box-shadow:0 10px 22px rgba(15,20,32,.16)}
+.service-card:nth-child(2) .service-icon-wrap{background:#A34A08}.service-card:nth-child(3) .service-icon-wrap{background:#047857}.service-card:nth-child(4) .service-icon-wrap{background:#6D28D9}.service-card:nth-child(5) .service-icon-wrap{background:#1D4ED8}.service-card:nth-child(6) .service-icon-wrap{background:#0F766E}
+.service-title{font-family:'Schibsted Grotesk',sans-serif;font-size:19px;font-weight:800;margin-top:6px}
+.service-desc{font-size:15px;color:var(--text2)}
+.service-link{font-size:15px;font-weight:700;color:var(--text);width:max-content;border-bottom:2px solid #6330D1;padding-bottom:2px;margin-bottom:0}
+
+/* escaparates: cifras y llamada final */
+#stats,#cta-final{background:#fff;padding:44px 0 56px!important;border:0}
+#stats>.container,#cta-final>.container{position:relative;max-width:1420px;width:calc(100% - 24px);margin:0 auto;border:8px solid var(--marco);border-radius:10px;box-shadow:0 0 0 1px #14171C;background:linear-gradient(rgba(12,16,26,.78),rgba(12,16,26,.78)),url(img/portada/restaurante-ancho.jpg) center/cover;padding:52px 28px;color:#fff}
+#cta-final>.container{background:linear-gradient(rgba(12,16,26,.74),rgba(12,16,26,.74)),url(img/portada/peluqueria-ancho.jpg) center/cover;padding:72px 24px}
+#stats>.container::after,#cta-final>.container::after{content:'';position:absolute;left:-12px;right:-12px;bottom:-22px;height:14px;border-radius:0 0 7px 7px;background:linear-gradient(180deg,#F1EEE8,#C4BFB5);box-shadow:0 5px 10px rgba(15,20,32,.18)}
+.stats-grid{max-width:1000px;margin:0 auto}
+.stat-card,.stat-card:hover{background:none;border:0;padding:8px}
+.stat-num{font-family:'Schibsted Grotesk',sans-serif;font-size:clamp(40px,6vw,68px);letter-spacing:-.03em;background:none;-webkit-text-fill-color:#fff;color:#fff}
+.stat-label{font-size:15px;color:#fff}
+#stats p{color:rgba(255,255,255,.85)!important;max-width:70ch;margin-left:auto!important;margin-right:auto!important}
+#cta-final .section-h2{color:#fff}
+#cta-final .cta-inner p{color:rgba(255,255,255,.9);font-size:17px}
+.cta-pills{gap:8px 24px;margin-top:28px}
+.cta-pill{background:none;border:0;border-bottom:3px solid #8B5CF6;border-radius:0;padding:4px 0;color:#fff;font-size:14.5px}
+
+/* botones */
+.btn-full,#cta-final .btn-primary,.btn-diagnostico{border-radius:28px;font-weight:700;font-size:15px;min-height:50px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.btn-full.grad,#cta-final .btn-primary{background:#6330D1;color:#fff}
+.btn-full.outline,.btn-diagnostico{background:#fff;color:var(--text);border:2px solid var(--text)}
+.btn-full.outline:hover,.btn-diagnostico:hover{background:var(--text);color:#fff;border-color:var(--text)}
+
+/* precios: el recomendado va dentro del escaparate */
+#precios{background:var(--bg2)}
+.precio-card{background:#fff;border:8px solid #fff;border-radius:22px;box-shadow:0 2px 6px rgba(15,20,32,.07),0 22px 44px rgba(15,20,32,.10);padding:26px 22px}
+.precio-card:hover{transform:none}
+.precio-card.featured{background:#1B2029;border-color:var(--marco);border-radius:12px;box-shadow:0 0 0 1px #14171C,0 30px 60px rgba(15,20,32,.30);--text:#fff;--text2:#D5D9E3;--text3:#AEB5C4;--cyan:#B9A2FF;color:#fff}
+.featured-badge{background:#6330D1;font-size:13px;text-transform:none;letter-spacing:0;white-space:nowrap}
+.precio-name{font-family:'Schibsted Grotesk',sans-serif;font-size:20px;font-weight:800}
+.precio-desc{font-size:14.5px;color:var(--text2)}
+.precio-eur,.precio-eur.grad-text{font-family:'Schibsted Grotesk',sans-serif;font-size:50px;letter-spacing:-.03em;background:none;-webkit-text-fill-color:currentColor;color:var(--text)}
+.precio-setup{font-size:13.5px;color:var(--text3)}
+.precio-features li{font-size:15px;color:var(--text2);align-items:flex-start}
+.precio-features li::before{font-size:14px;font-weight:800;color:var(--cyan)}
+.precios-roi-card{background:#fff;border:2px solid #6330D1;border-radius:22px}
+.facilidades-badge{background:var(--bg2)!important;border:0!important;color:var(--text)!important;text-align:center}
+
+/* preguntas */
+#faq{background:#fff}
+.faq-list{gap:0;max-width:760px;border-top:2px solid var(--text)}
+.faq-item,.faq-item.open{background:none;border:0;border-bottom:1px solid #D7DAE2;border-radius:0}
+.faq-q{padding:20px 0;font-size:17px;font-weight:700;color:var(--text);text-align:left;gap:16px}
+.faq-q:hover{color:#6330D1}
+.faq-a{padding:0;font-size:15.5px;color:var(--text2)}
+.faq-item.open .faq-a{max-height:420px;padding:0 0 20px}
+.faq-arrow{color:var(--text)}
+
+/* contacto */
+#contacto{background:var(--bg2)!important}
+#contacto .container>div{max-width:560px;margin:0 auto;text-align:center}
+#contacto .container>div p{color:var(--text2);margin:14px 0 30px;line-height:1.7}
+#contact-form{max-width:480px;margin:0 auto;display:flex;flex-direction:column;gap:16px;background:#fff;border-radius:24px;padding:28px;box-shadow:0 2px 6px rgba(15,20,32,.08),0 30px 60px rgba(15,20,32,.14)}
+#contact-form label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+#contact-form input{width:100%;box-sizing:border-box;height:50px;padding:0 16px;border-radius:14px;border:1.5px solid #C3C8D2;background:#fff;color:var(--text);font-size:16px}
+#contact-form input:focus{border-color:#6330D1;outline:3px solid rgba(99,48,209,.25)}
+#form-msg{text-align:center;font-size:14px}
+
+/* pie, del color del marco */
+footer{background:#1B2029;border-top:10px solid var(--marco);--text:#fff;--text2:#D5D9E3;--text3:#AEB5C4;--cyan:#B9A2FF;color:#fff}
+.footer-col h4{text-transform:none;letter-spacing:0;font-size:15px;color:#fff}
+.footer-col a{font-size:14.5px}
+.footer-brand p{color:var(--text3)}
+.footer-social{flex-wrap:wrap;gap:6px 20px}
+.social-icon{width:auto;height:auto;border:0;border-bottom:2px solid #8B5CF6;border-radius:0;font-size:14px;color:#fff;padding:4px 0}
+
+/* aviso de cookies y ventanas legales */
+.cookie-banner,#cookie-banner{background:#fff!important;border:1px solid var(--border)!important;color:var(--text)!important;box-shadow:0 20px 50px rgba(15,20,32,.22)!important}
+.btn-cookie-decline{color:var(--text);border-color:#8A92A3}
+#modal-overlay{background:rgba(15,20,32,.6)!important}
+.legal-modal{background:#fff!important;color:var(--text)!important;border:8px solid var(--marco)!important;border-radius:12px!important;font-family:'Schibsted Grotesk',sans-serif!important}
+.legal-modal :is(h2,h3,p,li,strong,td,th){font-family:'Schibsted Grotesk',sans-serif!important}
+.legal-modal h2,.legal-modal h3,.legal-modal strong{color:var(--text)!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+.legal-modal :is(p,li,td){color:var(--text2)!important}
+.legal-modal a{color:#6330D1!important}
+.modal-close{background:var(--bg3)!important;color:var(--text)!important}
+
+@media (max-width:900px){
+  .pain-grid,.services-grid{grid-template-columns:1fr!important}
+  .steps-grid{margin-top:28px}
+}
+@media (max-width:640px){
+  #problema,#como,#servicios,#precios,#faq,#contacto{padding:52px 0!important}
+  .step,.step:hover{grid-template-columns:minmax(0,1fr)}
+  .step-time{grid-column:1;grid-row:1;padding:8px 4px 6px}
+  .step-title{grid-column:1;grid-row:2}
+  .step-desc{grid-column:1;grid-row:3}
+  #stats>.container,#cta-final>.container{width:calc(100% - 16px);border-width:5px;padding:36px 14px}
+  #contact-form{padding:20px}
+}
+</style>
 </body>
 </html>
