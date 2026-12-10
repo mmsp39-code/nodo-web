@@ -51,7 +51,7 @@
   '#nb-in:focus{border-color:var(--nb-v)}' +
   '#nb-send{border:0;border-radius:12px;padding:0 16px;background:linear-gradient(135deg,var(--nb-v),var(--nb-c));color:#fff;font-weight:700;cursor:pointer;font:inherit;font-weight:700}' +
   '#nb-send:disabled{opacity:.5;cursor:default}' +
-  '#nb-legal{font-size:11px;color:var(--nb-m);text-align:center;padding:0 12px 9px}' +
+  '#nb-legal{font-size:11px;line-height:1.35;color:var(--nb-m);text-align:center;padding:0 12px 9px}' +
   '@media (max-width:480px){#nb-root{right:14px;bottom:14px}#nb-panel{position:fixed;left:8px;right:8px;bottom:96px;width:auto;height:auto;top:76px;max-height:none}#nb-tip{width:220px}}' +
   '@media (prefers-reduced-motion:reduce){#nb-bot.nb-in,#nb-bot.nb-idle{animation:none;opacity:1;transform:none}}';
 
@@ -65,7 +65,7 @@
       '<div id="nb-msgs" aria-live="polite"></div>' +
       '<form id="nb-form"><input id="nb-in" type="text" placeholder="Escribe tu mensaje…" autocomplete="off" maxlength="600" aria-label="Tu mensaje">' +
       '<button id="nb-send" type="submit">Enviar</button></form>' +
-      '<div id="nb-legal">Asistente automático con IA. Tus datos solo se usan para contactarte.</div>' +
+      '<div id="nb-legal">Asistente automático con IA. Tus mensajes se envían a nuestros proveedores (incluida OpenAI) para responderte. No escribas datos de salud ni sensibles. <a href="/privacidad.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Más información</a></div>' +
     '</div>' +
     '<div id="nb-tip" role="status"><span></span><button aria-label="Cerrar mensaje">×</button></div>' +
     '<button id="nb-bot" aria-label="Abrir chat con el asistente de NodoBots"><img src="' + LOGO + '" alt=""></button>';

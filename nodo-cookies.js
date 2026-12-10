@@ -30,11 +30,28 @@
     document.head.appendChild(css);
     var d = document.createElement('div');
     d.id = 'nb-cookies'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Aviso de cookies');
-    d.innerHTML = '<p>Usamos cookies propias para analizar el tráfico y mejorar tu experiencia. <a href="/#cookies">Más información</a></p><div class="nb-cb"><button type="button" class="nb-no">Rechazar</button><button type="button" class="nb-si">Aceptar</button></div>';
+    d.innerHTML = '<p>Usamos cookies propias (para recordar tu elección) y, solo si aceptas, cookies de Google Analytics para medir las visitas. <a href="/cookies.html">Más información</a></p><div class="nb-cb"><button type="button" class="nb-no">Rechazar</button><button type="button" class="nb-si">Aceptar</button></div>';
     document.body.appendChild(d);
     d.querySelector('.nb-si').addEventListener('click', function () { set('accepted'); d.remove(); cargarGA(); });
     d.querySelector('.nb-no').addEventListener('click', function () { set('declined'); d.remove(); });
   }
+  // Enlace "Configurar cookies" del pie: borra la elección y las cookies de Google Analytics y recarga para volver a elegir.
+  function reconfigurar() {
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    var hosts = [location.hostname, '.' + location.hostname, '.' + location.hostname.replace(/^www\./, '')];
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (n === '_ga' || n.indexOf('_ga_') === 0 || n === '_gid') {
+        hosts.forEach(function (h) { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + h; });
+        document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      }
+    });
+    location.reload();
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-nb-cookies]');
+    if (a) { e.preventDefault(); reconfigurar(); }
+  });
   function init() {
     if (document.getElementById('cookie-banner')) { enlazarExistente(); return; }
     if (!get()) crearAviso();

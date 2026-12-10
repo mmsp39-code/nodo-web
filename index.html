@@ -129,9 +129,7 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/fonts.css">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -2490,7 +2488,7 @@ html:not(.js) #demo .dv-hueco{display:none}
           ¿Los datos de mis clientes están seguros?
           <span class="faq-arrow">▾</span>
         </button>
-        <div class="faq-a">Sí. Los bots funcionan sobre las APIs oficiales de WhatsApp Business y Telegram. No almacenamos datos personales de tus clientes más allá de lo necesario para gestionar las conversaciones, cumpliendo con el RGPD.</div>
+        <div class="faq-a">Sí. Los bots funcionan sobre las APIs oficiales de WhatsApp Business y Telegram. Tratamos los datos de tus clientes solo para dar el servicio y firmamos contigo un contrato de tratamiento de datos conforme al RGPD.</div>
       </div>
       <div class="faq-item reveal">
         <button class="faq-q">
@@ -2545,7 +2543,12 @@ html:not(.js) #demo .dv-hueco{display:none}
         <label for="f-telefono">WhatsApp *</label>
         <input id="f-telefono" type="tel" required placeholder="600 000 000">
       </div>
+      <div style="display:flex;gap:10px;align-items:flex-start;margin:4px 0 10px;text-align:left">
+        <input id="f-acepto" type="checkbox" required style="margin-top:2px;width:20px;height:20px;padding:0;flex:none">
+        <label for="f-acepto" style="font-size:.9rem;line-height:1.4;margin:0">He leído y acepto la <a href="/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>. *</label>
+      </div>
       <button type="submit" class="btn-full grad">Enviar solicitud →</button>
+      <p style="font-size:.75rem;line-height:1.45;margin:10px 0 0;opacity:.8;text-align:left">Responsable: Marcos Miguel Signes Peretó. Para qué: contactarte sobre tu solicitud de demo. Base legal: tu consentimiento. Destinatarios: Google, OVHcloud y Telegram, como proveedores del servicio. Derechos: acceso, corrección, borrado y otros, escribiendo a hola@nodobots.com. Más información en la <a href="/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
       <div id="form-msg" style="display:none;"></div>
     </form>
   </div>
@@ -2597,9 +2600,10 @@ html:not(.js) #demo .dv-hueco{display:none}
       <div class="footer-col">
         <h4>Legal</h4>
         <ul>
-          <li><a href="#" onclick="openModal('modal-legal');return false;">Aviso legal</a></li>
-          <li><a href="#" onclick="openModal('modal-privacidad');return false;">Privacidad</a></li>
-          <li><a href="#" onclick="openModal('modal-cookies');return false;">Cookies</a></li>
+          <li><a href="/aviso-legal.html">Aviso legal</a></li>
+          <li><a href="/privacidad.html">Privacidad</a></li>
+          <li><a href="/cookies.html">Cookies</a></li>
+          <li><a href="#" data-nb-cookies>Configurar cookies</a></li>
         </ul>
       </div>
     </div>
@@ -2623,7 +2627,7 @@ html:not(.js) #demo .dv-hueco{display:none}
      COOKIE BANNER
 ════════════════════════════════════════ -->
 <div id="cookie-banner">
-  <p>Usamos cookies propias para analizar el tráfico y mejorar tu experiencia. <a href="#" onclick="openModal('modal-cookies');return false;">Más información</a></p>
+  <p>Usamos cookies propias (para recordar tu elección) y, solo si aceptas, cookies de Google Analytics para medir las visitas. <a href="/cookies.html">Más información</a></p>
   <div class="cookie-btns">
     <button class="btn-cookie-decline" id="cookie-decline">Rechazar</button>
     <button class="btn-cookie-accept" id="cookie-accept">Aceptar</button>
@@ -2755,80 +2759,6 @@ document.getElementById('cookie-decline').addEventListener('click', () => {
 <!-- Overlay -->
 <div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:9998;backdrop-filter:blur(4px);"></div>
 
-<!-- AVISO LEGAL -->
-<div id="modal-legal" class="legal-modal" style="display:none;">
-  <button class="modal-close" onclick="closeModal()">✕</button>
-  <h2>Aviso Legal</h2>
-  <p><strong>Titular del sitio web:</strong> Marcos Miguel Signes Peretó</p>
-  <p><strong>Correo electrónico:</strong> hola@nodobots.com</p>
-  <p><strong>Teléfono:</strong> 620 502 131</p>
-  <p><strong>Domicilio:</strong> Valencia, España</p>
-  <p><strong>Actividad:</strong> Servicios de automatización e inteligencia artificial para negocios</p>
-
-  <h3>Condiciones de uso</h3>
-  <p>El acceso y uso de este sitio web (nodobots.com) atribuye la condición de usuario e implica la aceptación de las presentes condiciones. Marcos Miguel Signes Peretó se reserva el derecho a modificar, en cualquier momento y sin previo aviso, la presentación y configuración del sitio web.</p>
-
-  <h3>Propiedad intelectual</h3>
-  <p>Todos los contenidos del sitio web, incluyendo textos, imágenes, diseño gráfico y código fuente, son propiedad de Marcos Miguel Signes Peretó o de terceros que han autorizado su uso. Queda prohibida su reproducción, distribución o comunicación pública sin autorización expresa.</p>
-
-  <h3>Responsabilidad</h3>
-  <p>El titular no se hace responsable de los daños o perjuicios derivados del uso del sitio web ni de la información contenida en el mismo. Los enlaces a terceros se facilitan únicamente como recurso informativo y no implican ningún tipo de respaldo.</p>
-
-  <h3>Legislación aplicable</h3>
-  <p>Las presentes condiciones se rigen por la legislación española. Para cualquier controversia derivada del uso de este sitio web, las partes se someten a los juzgados y tribunales de Valencia.</p>
-</div>
-
-<!-- POLÍTICA DE PRIVACIDAD -->
-<div id="modal-privacidad" class="legal-modal" style="display:none;">
-  <button class="modal-close" onclick="closeModal()">✕</button>
-  <h2>Política de Privacidad</h2>
-  <p>En cumplimiento del Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), te informamos sobre el tratamiento de tus datos personales.</p>
-
-  <h3>Responsable del tratamiento</h3>
-  <p><strong>Identidad:</strong> Marcos Miguel Signes Peretó<br>
-  <strong>Correo:</strong> hola@nodobots.com<br>
-  <strong>Teléfono:</strong> 620 502 131<br>
-  <strong>Ubicación:</strong> Valencia, España</p>
-
-  <h3>Datos que recopilamos</h3>
-  <p>A través del formulario de contacto y del asistente virtual de la web recopilamos: nombre, teléfono, correo electrónico, sector de actividad y el contenido de tu mensaje o descripción del proyecto. Se usan exclusivamente para contactarte y ofrecerte información sobre nuestros servicios.</p>
-
-  <h3>Finalidad y base legal</h3>
-  <p>El tratamiento de tus datos tiene como finalidad atender tu solicitud de información o demo (base legal: consentimiento del interesado, art. 6.1.a RGPD). No usamos tus datos para ningún otro fin sin tu consentimiento explícito.</p>
-
-  <h3>Conservación</h3>
-  <p>Conservamos tus datos hasta 12 meses desde tu último contacto si no llega a haber relación comercial, o mientras dure ésta. Puedes pedir que los borremos antes.</p>
-
-  <h3>Destinatarios</h3>
-  <p>No vendemos ni cedemos tus datos a terceros, salvo obligación legal. Para prestar el servicio usamos proveedores que los tratan por nuestra cuenta: Google (formulario y hoja de contactos), OVHcloud (el servidor, en el Reino Unido, donde funciona nuestra automatización con n8n), OpenAI (que genera las respuestas del asistente virtual) y Telegram (avisos internos). Algunos de estos proveedores están en Estados Unidos y operan con las garantías previstas por el RGPD para transferencias internacionales.</p>
-
-  <h3>Tus derechos</h3>
-  <p>Tienes derecho a acceder, rectificar, suprimir, oponerte y solicitar la portabilidad de tus datos. Puedes ejercerlos escribiendo a hola@nodobots.com. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
-</div>
-
-<!-- POLÍTICA DE COOKIES -->
-<div id="modal-cookies" class="legal-modal" style="display:none;">
-  <button class="modal-close" onclick="closeModal()">✕</button>
-  <h2>Política de Cookies</h2>
-  <p>Este sitio web utiliza cookies propias con finalidad técnica y analítica. A continuación te explicamos qué cookies usamos y para qué.</p>
-
-  <h3>¿Qué es una cookie?</h3>
-  <p>Una cookie es un pequeño archivo de texto que se almacena en tu dispositivo cuando visitas una web. Permite recordar tus preferencias y mejorar tu experiencia de navegación.</p>
-
-  <h3>Cookies que utilizamos</h3>
-  <p><strong>Cookies propias técnicas:</strong> Necesarias para el correcto funcionamiento del sitio (recordar si has aceptado las cookies, por ejemplo). No requieren consentimiento.</p>
-  <p><strong>Cookies analíticas:</strong> Usamos datos de navegación de forma agregada y anónima para entender cómo se usa el sitio y mejorarlo. No se identifican usuarios individuales.</p>
-
-  <h3>Cómo gestionar las cookies</h3>
-  <p>Puedes aceptar o rechazar las cookies usando los botones del banner que aparece al entrar. También puedes configurar tu navegador para bloquearlas o eliminarlas:</p>
-  <p>• <strong>Chrome:</strong> Configuración → Privacidad y seguridad → Cookies<br>
-  • <strong>Firefox:</strong> Opciones → Privacidad y seguridad<br>
-  • <strong>Safari:</strong> Preferencias → Privacidad</p>
-
-  <h3>Más información</h3>
-  <p>Para cualquier consulta sobre el uso de cookies en este sitio puedes contactarnos en hola@nodobots.com.</p>
-</div>
-
 <!-- CSS + JS MODALES -->
 <style>
 .legal-modal {
@@ -2901,8 +2831,8 @@ function closeModal() {
   document.body.style.overflow = '';
 }
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
-var _h={'#aviso-legal':'modal-legal','#privacidad':'modal-privacidad','#cookies':'modal-cookies'}[location.hash];
-if(_h&&document.getElementById(_h)) openModal(_h);
+var _r={'#aviso-legal':'/aviso-legal.html','#privacidad':'/privacidad.html','#cookies':'/cookies.html'}[location.hash];
+if(_r) location.replace(_r);
 </script>
 
 <script src="/nodo-nav.js" defer></script><script src="/nodo-cookies.js" defer></script><script src="/nodo-eventos.js" defer></script>
