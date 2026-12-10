@@ -45,13 +45,13 @@ class Component extends DCLogic {
       { nombre: 'Fisioterapia', ancho: 'img/portada/fisio-ancho.jpg', alto: 'img/portada/fisio-alto.jpg', color: '#059669', fuerte: '#047857', foto: 'img/portada/cab-fisio.jpg', negocio: 'Clínica Demo', nueva: '10:00', corto: 'Fisioterapia',
         chat: ['Necesito una sesión de fisio, me duele el hombro', 'Mañana hay hueco a las 10:00 y a las 17:00. ¿Cuál te viene bien?', 'A las 10', 'Apuntado: mañana a las 10:00, sesión de fisioterapia (38 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Valoración'],['10:00',''],['11:00','Masaje'],['12:00','Rehabilitación'],['16:00','Punción seca'],['17:00',''],['18:00','Fisioterapia']] },
-      { nombre: 'Estética', ancho: 'img/portada/estetica-ancho.jpg', alto: 'img/portada/estetica-alto.jpg', color: '#8B5CF6', fuerte: '#6D28D9', foto: '', negocio: 'Estética Demo', nueva: '18:00', corto: 'Manicura',
+      { nombre: 'Estética', ancho: 'img/portada/estetica-ancho.jpg', alto: 'img/portada/estetica-alto.jpg', color: '#8B5CF6', fuerte: '#6D28D9', foto: 'img/portada/cab-estetica.jpg', negocio: 'Estética Demo', nueva: '18:00', corto: 'Manicura',
         chat: ['Quiero hacerme la manicura mañana', 'Mañana quedan las 11:00 y las 18:00. ¿Cuál prefieres?', 'A las 18:00', 'Apuntado: mañana a las 18:00, manicura (desde 15 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Facial'],['10:00','Depilación'],['11:00',''],['12:00','Pedicura'],['16:00','Masaje'],['18:00',''],['19:00','Depilación']] },
       { nombre: 'Dentista', ancho: 'img/portada/dentista-ancho.jpg', alto: 'img/portada/dentista-alto.jpg', color: '#2563EB', fuerte: '#1D4ED8', foto: 'img/portada/cab-dentista.jpg', negocio: 'Clínica Dental Demo', nueva: '16:30', corto: 'Limpieza',
         chat: ['Hola, quiero hacerme una limpieza', 'Mañana hay hueco a las 09:30 y a las 16:30. ¿Cuál te va mejor?', 'A las 16:30', 'Apuntado: mañana a las 16:30, limpieza (desde 50 €). Te mando un recordatorio antes.'],
         agenda: [['09:30',''],['10:30','Revisión'],['11:30','Empaste'],['12:30','Ortodoncia'],['16:30',''],['17:30','Blanqueamiento'],['18:30','Revisión']] },
-      { nombre: 'Lavandería', ancho: 'img/portada/lavanderia-ancho.jpg', alto: 'img/portada/lavanderia-alto.jpg', color: '#0D9488', fuerte: '#0F766E', foto: '', negocio: 'Lavandería Demo', nueva: '17:00', corto: 'Recoger edredón',
+      { nombre: 'Lavandería', ancho: 'img/portada/lavanderia-ancho.jpg', alto: 'img/portada/lavanderia-alto.jpg', color: '#0D9488', fuerte: '#0F766E', foto: 'img/portada/cab-lavanderia.jpg', negocio: 'Lavandería Demo', nueva: '17:00', corto: 'Recoger edredón',
         chat: ['¿Podéis recoger un edredón mañana?', 'Sí, vamos a domicilio. Mañana quedan libres las 10:00 y las 17:00.', 'A las 17:00', 'Apuntado: recogida mañana a las 17:00, edredón (desde 12 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Entrega'],['10:00',''],['11:00','Recogida'],['12:00','Entrega'],['16:00','Recogida'],['17:00',''],['18:00','Entrega']] }
     ];
@@ -170,13 +170,13 @@ class Component extends DCLogic {
       { nombre: 'Fisioterapia', ancho: 'img/portada/fisio-ancho.jpg', alto: 'img/portada/fisio-alto.jpg', color: '#059669', fuerte: '#047857', foto: 'img/portada/cab-fisio.jpg', negocio: 'Clínica Demo', nueva: '10:00', corto: 'Fisioterapia',
         chat: ['Necesito una sesión de fisio, me duele el hombro', 'Mañana hay hueco a las 10:00 y a las 17:00. ¿Cuál te viene bien?', 'A las 10', 'Apuntado: mañana a las 10:00, sesión de fisioterapia (38 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Valoración'],['10:00',''],['11:00','Masaje'],['12:00','Rehabilitación'],['16:00','Punción seca'],['17:00',''],['18:00','Fisioterapia']] },
-      { nombre: 'Estética', ancho: 'img/portada/estetica-ancho.jpg', alto: 'img/portada/estetica-alto.jpg', color: '#8B5CF6', fuerte: '#6D28D9', foto: '', negocio: 'Estética Demo', nueva: '18:00', corto: 'Manicura',
+      { nombre: 'Estética', ancho: 'img/portada/estetica-ancho.jpg', alto: 'img/portada/estetica-alto.jpg', color: '#8B5CF6', fuerte: '#6D28D9', foto: 'img/portada/cab-estetica.jpg', negocio: 'Estética Demo', nueva: '18:00', corto: 'Manicura',
         chat: ['Quiero hacerme la manicura mañana', 'Mañana quedan las 11:00 y las 18:00. ¿Cuál prefieres?', 'A las 18:00', 'Apuntado: mañana a las 18:00, manicura (desde 15 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Facial'],['10:00','Depilación'],['11:00',''],['12:00','Pedicura'],['16:00','Masaje'],['18:00',''],['19:00','Depilación']] },
       { nombre: 'Dentista', ancho: 'img/portada/dentista-ancho.jpg', alto: 'img/portada/dentista-alto.jpg', color: '#2563EB', fuerte: '#1D4ED8', foto: 'img/portada/cab-dentista.jpg', negocio: 'Clínica Dental Demo', nueva: '16:30', corto: 'Limpieza',
         chat: ['Hola, quiero hacerme una limpieza', 'Mañana hay hueco a las 09:30 y a las 16:30. ¿Cuál te va mejor?', 'A las 16:30', 'Apuntado: mañana a las 16:30, limpieza (desde 50 €). Te mando un recordatorio antes.'],
         agenda: [['09:30',''],['10:30','Revisión'],['11:30','Empaste'],['12:30','Ortodoncia'],['16:30',''],['17:30','Blanqueamiento'],['18:30','Revisión']] },
-      { nombre: 'Lavandería', ancho: 'img/portada/lavanderia-ancho.jpg', alto: 'img/portada/lavanderia-alto.jpg', color: '#0D9488', fuerte: '#0F766E', foto: '', negocio: 'Lavandería Demo', nueva: '17:00', corto: 'Recoger edredón',
+      { nombre: 'Lavandería', ancho: 'img/portada/lavanderia-ancho.jpg', alto: 'img/portada/lavanderia-alto.jpg', color: '#0D9488', fuerte: '#0F766E', foto: 'img/portada/cab-lavanderia.jpg', negocio: 'Lavandería Demo', nueva: '17:00', corto: 'Recoger edredón',
         chat: ['¿Podéis recoger un edredón mañana?', 'Sí, vamos a domicilio. Mañana quedan libres las 10:00 y las 17:00.', 'A las 17:00', 'Apuntado: recogida mañana a las 17:00, edredón (desde 12 €). Te mando un recordatorio antes.'],
         agenda: [['09:00','Entrega'],['10:00',''],['11:00','Recogida'],['12:00','Entrega'],['16:00','Recogida'],['17:00',''],['18:00','Entrega']] }
     ];
