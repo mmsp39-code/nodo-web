@@ -17,6 +17,8 @@ Sectores con página propia: fisioterapia, clínicas dentales, peluquerías, res
 - [Fisioterapia](https://nodobots.com/fisios.html): recepcionista virtual para clínicas de fisioterapia en Alzira
 - [Clínicas dentales](https://nodobots.com/dentistas.html): recepcionista virtual para clínicas dentales en Alzira
 - [Peluquerías](https://nodobots.com/peluquerias.html): recepcionista virtual para peluquerías en Alzira
+- [Estética](https://nodobots.com/estetica.html): recepcionista virtual para centros de estética en Alzira
+- [Lavanderías](https://nodobots.com/lavanderia.html): recepcionista virtual para lavanderías en Alzira
 - [Restaurantes](https://nodobots.com/restaurantes.html): recepcionista virtual para restaurantes en Alzira
 - [Talleres mecánicos](https://nodobots.com/talleres.html): recepcionista virtual para talleres en Alzira, Valencia y la Ribera Alta
 

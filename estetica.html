@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script>try{var m=location.search.match(/[?&]interno=([01])/);if(m)localStorage.setItem('nb_interno',m[1]);if(localStorage.getItem('nb_interno')==='1')window['ga-disable-G-TT2LZB7ZVK']=true;}catch(e){}</script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TT2LZB7ZVK');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot de WhatsApp para centros de estética en Alzira | NodoBots</title>
+  <meta name="description" content="Recepcionista virtual para tu centro de estética en Alzira: contesta WhatsApp, reserva citas y manda recordatorios, 24/7. Prueba la demo gratis.">
+  <meta name="keywords" content="recepcionista virtual estetica, bot whatsapp estetica alzira, chatbot centro de estetica valencia, reservas estetica ribera alta, recordatorio citas estetica, asistente virtual whatsapp estetica">
+  <meta name="author" content="NodoBots">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nodobots.com/estetica.html">
+  <meta property="og:title" content="Bot de WhatsApp para centros de estética en Alzira y Valencia | NodoBots">
+  <meta property="og:description" content="Recepcionista virtual con IA para tu centro de estética. Contesta WhatsApp, reserva citas y manda recordatorios, 24/7.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nodobots.com/estetica.html">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="NodoBots">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bot de WhatsApp para centros de estética en Alzira y Valencia | NodoBots">
+  <meta name="twitter:description" content="Recepcionista virtual con IA para tu centro de estética. Contesta WhatsApp, reserva citas y manda recordatorios, 24/7.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "NodoBots — Bots para centros de estética",
+    "description": "Bot de WhatsApp para centros de estética en Alzira, Valencia y la Ribera Alta. Gestión automática de citas, recordatorios y atención al cliente 24/7.",
+    "url": "https://nodobots.com/estetica.html",
+    "telephone": "+34620502131",
+    "email": "hola@nodobots.com",
+    "areaServed": [
+      {"@type": "City", "name": "Alzira"},
+      {"@type": "City", "name": "Valencia"},
+      {"@type": "AdministrativeArea", "name": "Ribera Alta"}
+    ],
+    "address": {"@type": "PostalAddress", "addressLocality": "Alzira", "addressRegion": "Valencia", "addressCountry": "ES"},
+    "serviceType": ["Chatbot WhatsApp para centros de estética", "Bot reservas estética", "Recordatorios automáticos citas estética"],
+    "knowsAbout": ["centros de estética", "manicura y pedicura", "depilación", "tratamientos faciales"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "¿Mis clientes tienen que descargar alguna app para pedir cita?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben al número de tu centro y el bot les gestiona la cita directamente."}},
+      {"@type": "Question", "name": "¿Funciona para centros de estética fuera de Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, montamos el bot para centros de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación."}}
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/fonts/fonts.css">
+
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+    :root{
+      --bg:#fdf2f8;--bg2:#fff1f5;--surface:#fff;
+      --rose:#e11d48;--rose-light:#ffe4e6;--rose-dark:#9f1239;
+      --pink:#ec4899;--warm:#f59e0b;
+      --text:#1c1917;--text2:#57534e;--text3:#a8a29e;
+      --border:#fecdd3;
+      --font-body:'Plus Jakarta Sans',sans-serif;
+      --font-display:'Playfair Display',serif;
+      --radius:16px;
+    }
+
+    html{scroll-behavior:smooth}
+    body{font-family:var(--font-body);background:var(--bg);color:var(--text);font-size:16px;line-height:1.7;overflow-x:hidden}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 5%;height:64px;display:flex;align-items:center;justify-content:space-between}
+    .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .nav-logo img{height:32px}
+    .nav-links{display:flex;gap:24px;list-style:none}
+    .nav-links a{text-decoration:none;color:var(--text2);font-size:14px;font-weight:500;transition:color .2s}
+    .nav-links a:hover{color:var(--rose)}
+    .dropdown{position:relative}
+    .dropdown-trigger{cursor:pointer}
+    .dropdown-content{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--border);border-radius:12px;padding:.5rem 0;min-width:220px;list-style:none;box-shadow:0 10px 30px rgba(0,0,0,.1);z-index:1000;margin-top:.5rem}
+    .dropdown-content::before{content:'';position:absolute;top:-.5rem;left:0;right:0;height:.5rem}
+    .dropdown-content li a{display:flex;align-items:center;padding:.5rem 1rem;color:var(--text2)!important;font-size:.85rem;transition:background .2s;white-space:nowrap}
+    .dropdown-content li a:hover{background:var(--rose-light);color:var(--rose)!important}
+    .dropdown:hover .dropdown-content{display:block}
+    .nav-cta{background:var(--rose);color:#fff;padding:8px 18px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;transition:opacity .2s}
+    .nav-cta:hover{opacity:.85}
+    .hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+    .hamburger span{display:block;width:24px;height:2px;background:var(--text2);border-radius:2px}
+    .mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(255,255,255,.98);backdrop-filter:blur(20px);padding:1.5rem 5%;border-bottom:1px solid var(--border);z-index:99;flex-direction:column;gap:1rem}
+    .mobile-menu.open{display:flex}
+    .mobile-menu a{color:var(--text2);text-decoration:none;font-size:1rem}
+
+    .container{max-width:1100px;margin:0 auto;padding:0 5%}
+
+    .hero{min-height:100vh;display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden;background:url('img/portada/estetica-ancho.jpg') center/cover no-repeat}
+    .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(253,242,248,.92) 0%,rgba(253,242,248,.85) 50%,rgba(252,231,243,.75) 100%);z-index:0}
+    .hero-content{position:relative;z-index:1;max-width:560px}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:100px;background:rgba(255,255,255,.8);border:1px solid var(--border);font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:1.5rem;backdrop-filter:blur(4px)}
+    .hero-badge .dot{width:6px;height:6px;background:var(--rose);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+    .hero h1{font-family:var(--font-display);font-size:clamp(2.4rem,5.5vw,4rem);font-weight:700;line-height:1.15;color:var(--text);margin-bottom:1.2rem;text-shadow:0 1px 2px rgba(255,255,255,.5)}
+    .hero h1 em{font-style:italic;color:var(--rose)}
+    .hero-sub{font-size:1.05rem;color:var(--text2);margin-bottom:2rem;max-width:480px}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2rem}
+    .btn-rose{display:inline-flex;align-items:center;gap:6px;padding:14px 28px;background:var(--rose);color:#fff;border-radius:10px;font-size:.95rem;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(225,29,72,.25)}
+    .btn-rose:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(225,29,72,.3)}
+    .btn-outline{display:inline-flex;align-items:center;gap:6px;padding:14px 28px;background:rgba(255,255,255,.7);color:var(--text);border:1.5px solid var(--border);border-radius:10px;font-size:.95rem;font-weight:500;text-decoration:none;transition:border-color .2s;backdrop-filter:blur(4px)}
+    .btn-outline:hover{border-color:var(--rose)}
+    .hero-proof{display:flex;align-items:center;gap:12px;font-size:.82rem;color:var(--text2)}
+    .hero-proof .stars{color:#f59e0b;letter-spacing:2px}
+    .hero-geo{margin-top:.6rem;font-size:.78rem;color:var(--text2)}
+
+    .stats-bar{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:2.5rem 5%}
+    .stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:1100px;margin:0 auto;text-align:center}
+    .stat-num{font-family:var(--font-display);font-size:2.2rem;font-weight:700;color:var(--rose);display:block;line-height:1;margin-bottom:4px}
+    .stat-label{font-size:.78rem;color:var(--text2)}
+
+    .problem{padding:5rem 0}
+    .section-tag{display:inline-block;padding:4px 12px;border-radius:100px;background:var(--rose-light);border:1px solid var(--border);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:1rem;font-weight:600}
+    .section-h2{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;line-height:1.2;margin-bottom:.8rem}
+    .section-sub{font-size:1rem;color:var(--text2);max-width:540px;margin-bottom:2.5rem}
+    .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+    .pain-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.8rem;transition:transform .3s,box-shadow .3s}
+    .pain-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(225,29,72,.08)}
+    .pain-icon{font-size:1.8rem;margin-bottom:.8rem;display:block}
+    .pain-title{font-size:1rem;font-weight:700;margin-bottom:.4rem}
+    .pain-desc{font-size:.85rem;color:var(--text2);line-height:1.6}
+
+    .demo{padding:5rem 0;background:var(--surface)}
+    .demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:2rem}
+    .demo-chat{background:linear-gradient(145deg,#1c1917,#292524);border-radius:20px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.15)}
+    .chat-top{background:rgba(255,255,255,.06);padding:.8rem 1rem;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.08)}
+    .chat-avatar{width:36px;height:36px;background:linear-gradient(135deg,var(--rose),var(--pink));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:700;flex-shrink:0}
+    .chat-name{font-size:.85rem;font-weight:600;color:#fff}
+    .chat-status{font-size:.68rem;color:#4ade80;display:flex;align-items:center;gap:4px}
+    .chat-status::before{content:'';width:5px;height:5px;background:#4ade80;border-radius:50%;box-shadow:0 0 6px #4ade80}
+    .chat-msgs{padding:1rem;display:flex;flex-direction:column;gap:8px;min-height:360px}
+    .msg{font-size:.8rem;padding:8px 12px;border-radius:12px;max-width:85%;line-height:1.5}
+    .msg.user{background:rgba(255,255,255,.08);color:#d6d3d1;align-self:flex-start;border-bottom-left-radius:4px}
+    .msg.bot{background:linear-gradient(135deg,rgba(225,29,72,.4),rgba(236,72,153,.3));color:#fecdd3;align-self:flex-end;border-bottom-right-radius:4px}
+    .chat-input{padding:.6rem 1rem;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;gap:8px}
+    .chat-input input{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:8px 12px;color:#d6d3d1;font-family:var(--font-body);font-size:.8rem;outline:none}
+    .chat-input button{width:34px;height:34px;background:linear-gradient(135deg,var(--rose),var(--pink));border:none;border-radius:8px;cursor:pointer;color:#fff;font-size:14px}
+    .demo-info h2{margin-bottom:.8rem}
+    .demo-info p{color:var(--text2);margin-bottom:1.5rem;line-height:1.7}
+    .demo-features{display:flex;flex-direction:column;gap:.7rem;margin-bottom:2rem}
+    .demo-feat{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--text2)}
+    .demo-feat::before{content:'✓';color:var(--rose);font-weight:700;width:22px;height:22px;background:var(--rose-light);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.75rem}
+
+    .services{padding:5rem 0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
+    .service-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.8rem;text-align:center;transition:transform .3s,box-shadow .3s}
+    .service-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(225,29,72,.08)}
+    .service-icon{font-size:2.2rem;margin-bottom:.8rem;display:block}
+    .service-title{font-size:.95rem;font-weight:700;margin-bottom:.3rem}
+    .service-desc{font-size:.82rem;color:var(--text2);line-height:1.6}
+
+    .how{padding:5rem 0;background:var(--surface)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2rem}
+    .step{text-align:center;padding:1.5rem}
+    .step-num{font-family:var(--font-display);font-size:2.5rem;font-weight:700;color:var(--rose);opacity:.3;margin-bottom:.5rem}
+    .step-title{font-size:.95rem;font-weight:700;margin-bottom:.4rem}
+    .step-desc{font-size:.82rem;color:var(--text2);line-height:1.6}
+    .step-time{display:inline-block;margin-top:.5rem;font-size:.7rem;color:var(--rose);background:var(--rose-light);padding:3px 10px;border-radius:100px;font-weight:600}
+
+    .pricing{padding:5rem 0}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;align-items:start}
+    .price-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;transition:transform .3s}
+    .price-card:hover{transform:translateY(-4px)}
+    .price-card.featured{border-color:var(--rose);position:relative}
+    .featured-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--rose);color:#fff;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 14px;border-radius:100px;white-space:nowrap}
+    .price-name{font-family:var(--font-display);font-size:1rem;font-weight:700;margin-bottom:.3rem}
+    .price-desc{font-size:.8rem;color:var(--text2);margin-bottom:1.2rem}
+    .price-amount{display:flex;align-items:baseline;gap:4px;margin-bottom:.3rem}
+    .price-eur{font-family:var(--font-display);font-size:2.4rem;font-weight:700;color:var(--rose)}
+    .price-period{font-size:.82rem;color:var(--text2)}
+    .price-setup{font-size:.72rem;color:var(--text3);margin-bottom:1.2rem}
+    .price-features{list-style:none;display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.5rem}
+    .price-features li{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--text2)}
+    .price-features li::before{content:'✓';color:var(--rose);font-weight:700;font-size:.75rem}
+    .btn-full{width:100%;padding:12px;border-radius:10px;font-family:var(--font-body);font-size:.9rem;font-weight:600;cursor:pointer;text-align:center;text-decoration:none;display:block;border:none;transition:transform .2s}
+    .btn-full.solid{background:var(--rose);color:#fff}
+    .btn-full.solid:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(225,29,72,.25)}
+    .btn-full.outline{background:transparent;border:1.5px solid var(--border);color:var(--text2)}
+    .btn-full.outline:hover{border-color:var(--rose);color:var(--rose)}
+
+    .faq{padding:5rem 0;background:var(--surface)}
+    .faq-list{max-width:680px;margin:2rem auto 0;display:flex;flex-direction:column;gap:.8rem}
+    .faq-item{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg)}
+    .faq-item.open{border-color:var(--rose)}
+    .faq-q{width:100%;background:none;border:none;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;text-align:left;color:var(--text);font-family:var(--font-body);font-size:.9rem;font-weight:600}
+    .faq-arrow{color:var(--text3);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
+    .faq-item.open .faq-arrow{transform:rotate(180deg);color:var(--rose)}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;font-size:.85rem;color:var(--text2);line-height:1.7}
+    .faq-item.open .faq-a{max-height:200px;padding:0 1.2rem 1rem}
+
+    .cta-final{padding:5rem 0;text-align:center;background:linear-gradient(135deg,#9f1239,#e11d48,#ec4899);position:relative;overflow:hidden}
+    .cta-final::after{content:'✂️';position:absolute;right:10%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.08;pointer-events:none}
+    .cta-final h2{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.6rem);color:#fff;margin-bottom:.8rem;position:relative;z-index:1}
+    .cta-final p{color:rgba(255,255,255,.85);font-size:1rem;margin-bottom:2rem;position:relative;z-index:1}
+    .cta-final .btn-white{display:inline-block;background:#fff;color:var(--rose);padding:14px 32px;border-radius:10px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .2s,box-shadow .2s;position:relative;z-index:1}
+    .cta-final .btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+    .cta-pills{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:1rem;position:relative;z-index:1}
+    .cta-pill{font-size:.75rem;color:rgba(255,255,255,.7);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:4px 12px;border-radius:100px}
+
+    footer{background:#1c1917;color:rgba(255,255,255,.6);padding:3rem 5%;font-size:.82rem}
+    .footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr repeat(3,1fr);gap:2rem}
+    .footer-brand{color:rgba(255,255,255,.5);line-height:1.7}
+    .footer-brand strong{color:#fff;font-size:1.1rem;display:block;margin-bottom:.5rem}
+    .footer-col h4{color:rgba(255,255,255,.4);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.8rem}
+    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+    .footer-col a{color:rgba(255,255,255,.6);text-decoration:none;font-size:.82rem;transition:color .2s}
+    .footer-col a:hover{color:#fff}
+    .footer-bottom{max-width:1100px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.75rem;color:rgba(255,255,255,.35)}
+
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+
+    @media(max-width:900px){
+      .pain-grid,.services-grid,.pricing-grid{grid-template-columns:1fr 1fr}
+      .demo-grid{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr 1fr}
+      .stats-inner{grid-template-columns:1fr 1fr}
+      .footer-inner{grid-template-columns:1fr 1fr}
+      .hero::before{opacity:.93}
+    }
+    @media(max-width:640px){
+      .nav-links{display:none}.hamburger{display:flex}
+      .pain-grid,.services-grid,.pricing-grid,.steps{grid-template-columns:1fr}
+      .stats-inner{grid-template-columns:1fr 1fr}
+      .footer-inner{grid-template-columns:1fr;gap:1.5rem}
+      .hero-ctas{flex-direction:column;align-items:stretch}
+      .hero-ctas a{text-align:center}
+    }
+  </style>
+<style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:100000;background:#fff;color:#000;padding:10px 16px;border-radius:8px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:12px;outline:3px solid #38bdf8;outline-offset:2px}main#contenido:focus{outline:none}nav.toc{position:static}.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:28px 0}.table-scroll .compare-table{margin:0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}.mobile-menu{max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto;overscroll-behavior:contain}.mobile-menu a:not(.btn-primary){min-height:40px;display:flex;align-items:center}.nb-navbtn{display:none;background:none;border:0;cursor:pointer;min-width:44px;min-height:44px;flex-direction:column;align-items:center;justify-content:center;margin-left:4px;padding:0}.nb-navbtn span{display:block;width:22px;height:2px;background:var(--color-text,#1f2937);border-radius:2px;margin:2.5px 0}@media(max-width:640px){.nb-navbtn{display:inline-flex}.nav-inner .nav-cta{margin-left:auto}nav.nb-open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--color-border,#e5e7eb);padding:8px 24px 16px}nav.nb-open .nav-links a{display:flex;align-items:center;min-height:44px;font-size:16px}}</style>
+<style>[id]{scroll-margin-top:84px}.link-ejemplos{font-weight:600;text-decoration:underline;text-underline-offset:3px;color:inherit}.link-ejemplos:hover{opacity:.8}</style>
+</head>
+<body>
+<a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+<nav>
+  <a href="https://nodobots.com/" class="nav-logo"><img src="nodobots-logo.png" alt="NodoBots"></a>
+  <ul class="nav-links">
+    <li class="dropdown">
+      <a class="dropdown-trigger">Sectores ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="fisios.html">🏥 Fisioterapia</a></li>
+        <li><a href="dentistas.html">🦷 Clínicas Dentales</a></li>
+        <li><a href="peluquerias.html">💇 Peluquerías</a></li>
+        <li><a href="restaurantes.html">🍽️ Restaurantes</a></li>
+        <li><a href="talleres.html">🔧 Talleres Mecánicos</a></li>
+        <li><a href="estetica.html">💅 Estética</a></li>
+        <li><a href="lavanderia.html">🧺 Lavandería</a></li>
+      </ul>
+    </li>
+    <li><a href="index.html#demo">Demo</a></li>
+    <li><a href="index.html#precios">Precios</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="index.html#contacto">Contacto</a></li>
+  </ul>
+  <a href="index.html#contacto" class="nav-cta">Pedir demo gratuita →</a>
+  <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="fisios.html">🏥 Fisioterapia</a>
+  <a href="dentistas.html">🦷 Clínicas Dentales</a>
+  <a href="peluquerias.html">💇 Peluquerías</a>
+  <a href="restaurantes.html">🍽️ Restaurantes</a>
+  <a href="talleres.html">🔧 Talleres Mecánicos</a>
+  <a href="estetica.html">💅 Estética</a>
+  <a href="lavanderia.html">🧺 Lavandería</a>
+  <a href="blog.html">Blog</a>
+  <a href="index.html#contacto">Contacto</a>
+</div>
+
+<main id="contenido" tabindex="-1">
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span> Estética · Alzira & Valencia</div>
+    <h1>La agenda de tu centro de estética se llena <em>sola</em></h1>
+    <p class="hero-sub">Un bot de WhatsApp que reserva citas, manda recordatorios y contesta a tus clientes mientras tú estás con el tratamiento.</p>
+    <p class="hero-sub" style="margin-top:1rem">Adem&aacute;s de la recepcionista, te monto una <strong>secretaria virtual</strong> que automatiza tus tareas m&aacute;s repetitivas. <a href="#automatizacion" class="link-ejemplos">Ver ejemplos &#8595;</a></p>
+    <div class="hero-ctas">
+      <a href="index.html#contacto" class="btn-rose">Pedir demo gratuita →</a>
+      <a href="#demo" class="btn-outline">Ver cómo funciona ↓</a>
+    </div>
+    <div class="hero-proof">
+      <span class="stars">&#9989;</span>
+      <span>Demo real que puedes probar &#183; Primera versión en 5–7 días laborables &#183; Sin permanencia</span>
+    </div>
+    <p class="hero-geo">📍 Centros de estética en Alzira, Valencia, Ribera Alta y alrededores</p>
+  </div>
+</section>
+
+<section class="stats-bar">
+  <div class="stats-inner">
+    <div><span class="stat-num">~30%</span><span class="stat-label">menos citas no presentadas de media*</span></div>
+    <div><span class="stat-num">24h</span><span class="stat-label">atención al cliente sin descanso</span></div>
+    <div><span class="stat-num">5–7 días</span><span class="stat-label">laborables hasta tener la primera versión</span></div>
+    <div><span class="stat-num">0€</span><span class="stat-label">coste de la demo inicial</span></div>
+  </div>
+  <p style="text-align:center;font-size:.72rem;color:var(--text2);max-width:1100px;margin:1rem auto 0">* Media de una revisión de 29 estudios sobre citas hospitalarias (Hasvold y Wootton, 2011). No es un resultado de clientes de NodoBots.</p>
+</section>
+
+<section class="problem">
+  <div class="container">
+    <span class="section-tag reveal">El problema</span>
+    <h2 class="section-h2 reveal">Estás con un tratamiento y suena el móvil. Otra vez.</h2>
+    <p class="section-sub reveal">Estas cosas pasan todos los días en tu centro:</p>
+    <div class="pain-grid">
+      <div class="pain-card reveal">
+        <span class="pain-icon">📱</span>
+        <div class="pain-title">Llamadas durante el tratamiento</div>
+        <p class="pain-desc">Estás con una clienta y tienes 3 llamadas perdidas. Devuelves la primera y pierdes las otras dos.</p>
+      </div>
+      <div class="pain-card reveal">
+        <span class="pain-icon">🕳️</span>
+        <div class="pain-title">Huecos que no se llenan</div>
+        <p class="pain-desc">Alguien cancela a última hora y te queda un hueco que ya no puedes llenar.</p>
+      </div>
+      <div class="pain-card reveal">
+        <span class="pain-icon">🌙</span>
+        <div class="pain-title">Mensajes a las 11 de la noche</div>
+        <p class="pain-desc">Tu cliente quiere cita pero te escribe cuando ya estás en casa. Si no contestas, busca otro centro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="container">
+    <span class="section-tag reveal">Demo en vivo</span>
+    <h2 class="section-h2 reveal">Así reserva tu cliente — sin que tú toques el móvil</h2>
+    <div class="demo-grid">
+      <div class="demo-chat reveal">
+        <div class="chat-top">
+          <div class="chat-avatar">💅</div>
+          <div>
+            <div class="chat-name">Tu Centro de Estética · Alzira</div>
+            <div class="chat-status">En línea</div>
+          </div>
+        </div>
+        <div class="chat-msgs" style="min-height:0">
+          <div class="msg bot">Pruébalo tú mismo: pide una cita como lo haría tu cliente y mira cómo queda apuntada en la agenda. Es una demostración con respuestas preparadas.</div>
+        </div>
+        <div style="padding:0 1rem 1.2rem"><a href="index.html?demo=estetica#demo" class="btn-rose">Probar la demo interactiva →</a></div>
+      </div>
+      <div class="demo-info reveal">
+        <h2 class="section-h2">El bot conoce tu centro</h2>
+        <p>No es un menú de "pulse 1, pulse 2". Tu cliente escribe como le da la gana y el bot entiende lo que quiere.</p>
+        <div class="demo-features">
+          <div class="demo-feat">Sabe tus servicios: manicura, pedicura, depilación, faciales...</div>
+          <div class="demo-feat">Conoce los precios y la duración de cada tratamiento</div>
+          <div class="demo-feat">Mira tu Google Calendar en tiempo real</div>
+          <div class="demo-feat">Manda recordatorio 24h antes de cada cita</div>
+          <div class="demo-feat">Si alguien cancela, el hueco se libera al momento</div>
+        </div>
+        <a href="index.html#contacto" class="btn-rose">Quiero uno para mi centro →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="container">
+    <span class="section-tag reveal">Qué hace el bot</span>
+    <h2 class="section-h2 reveal">Todo lo que necesita tu centro de estética, automatizado</h2>
+    <div class="services-grid">
+      <div class="service-card reveal"><span class="service-icon">📅</span><div class="service-title">Citas automáticas</div><p class="service-desc">El cliente pide cita por WhatsApp a cualquier hora. El bot mira tu agenda, encuentra hueco y confirma.</p></div>
+      <div class="service-card reveal"><span class="service-icon">🔔</span><div class="service-title">Recordatorios</div><p class="service-desc">24h antes y 2h antes. El cliente confirma o cancela desde el propio WhatsApp. Bajan las ausencias cerca de un 30% de media.</p></div>
+      <div class="service-card reveal"><span class="service-icon">💰</span><div class="service-title">Precios y servicios</div><p class="service-desc">Contesta las preguntas de siempre: cuánto cuesta una depilación, si hacéis faciales, horarios, dirección...</p></div>
+      <div class="service-card reveal"><span class="service-icon">🔄</span><div class="service-title">Cancelaciones</div><p class="service-desc">Si alguien cancela, el hueco se libera automáticamente. Otro cliente puede cogerlo al momento.</p></div>
+      <div class="service-card reveal"><span class="service-icon">👩‍⚕️</span><div class="service-title">Varias profesionales</div><p class="service-desc">Si sois más de una persona, el bot puede asignar la cita a la profesional correcta según disponibilidad.</p></div>
+      <div class="service-card reveal"><span class="service-icon">🌙</span><div class="service-title">Funciona 24/7</div><p class="service-desc">A las 3 de la madrugada. En domingo. En festivo. El bot siempre está ahí para coger la cita.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="automatizacion">
+  <div class="container">
+    <h2 class="section-h2 reveal">Tu secretaria virtual: te ayudo a automatizar tus tareas m&aacute;s repetitivas</h2>
+    <div class="services-grid">
+      <div class="service-card reveal"><span class="service-icon">&#128230;</span><div class="service-title">Aviso de stock bajo</div><p class="service-desc">Me dices el m&iacute;nimo de cada producto y te aviso cuando se acerca. Funciona si llevas tu inventario en una hoja de c&aacute;lculo.</p></div>
+      <div class="service-card reveal"><span class="service-icon">&#128135;</span><div class="service-title">Aviso a clientes habituales</div><p class="service-desc">Cuando pasan unas semanas desde su &uacute;ltimo tratamiento, recibe un mensaje con opciones de cita.</p></div>
+    </div>
+    <p class="service-desc reveal" style="text-align:center;margin-top:2rem">&iquest;Tienes otra tarea que te quita tiempo? <a href="index.html#contacto">Cu&eacute;ntamela</a> y te digo si se puede automatizar.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="container">
+    <span class="section-tag reveal">Cómo empezar</span>
+    <h2 class="section-h2 reveal">Primera versión funcionando en 5–7 días laborables</h2>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">1</div><div class="step-title">Nos cuentas tu centro</div><p class="step-desc">Videollamada para mapear tus horarios, servicios y las preguntas que más recibes. Sin compromiso y sin coste.</p><span class="step-time">Día 1</span></div>
+      <div class="step reveal"><div class="step-num">2</div><div class="step-title">Configuramos tu bot</div><p class="step-desc">Entrenamos la IA con el tono de tu negocio, conectamos tu agenda (Google Calendar) y enlazamos WhatsApp.</p><span class="step-time">Días 2–5</span></div>
+      <div class="step reveal"><div class="step-num">3</div><div class="step-title">Probamos juntos</div><p class="step-desc">Lanzamos en producción y monitorizamos las primeras conversaciones contigo. Afinamos hasta que funcione perfecto.</p><span class="step-time">Días 5–7</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="precios">
+  <div class="container">
+    <span class="section-tag reveal">Precios</span>
+    <h2 class="section-h2 reveal">Menos que el coste de un no-show a la semana</h2>
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <div class="price-name">Básico</div>
+        <p class="price-desc">Para negocios que empiezan con la automatización</p>
+        <div class="price-amount"><span class="price-eur">95€</span><span class="price-period">/mes IVA incl.</span></div>
+        <p class="price-setup">+ configuración inicial 299€ (IVA incluido)</p><p class="price-setup">Configuración: 50 % al empezar y 50 % cuando lo des por bueno. Sin permanencia: baja con 30 días de preaviso.</p>
+        <ul class="price-features"><li>1 bot (WhatsApp o Telegram)</li><li>Gestión de citas con Google Calendar</li><li>Recordatorios automáticos</li><li>Respuestas a preguntas frecuentes</li><li>Soporte por email</li></ul>
+        <a href="index.html#contacto" class="btn-full outline">Pedir demo gratuita →</a>
+      </div>
+      <div class="price-card featured reveal">
+        <span class="featured-badge">Recomendado</span>
+        <div class="price-name">Profesional</div>
+        <p class="price-desc">Para negocios que quieren automatizar de verdad</p>
+        <div class="price-amount"><span class="price-eur">179€</span><span class="price-period">/mes IVA incl.</span></div>
+        <p class="price-setup">+ configuración inicial 479€ (IVA incluido)</p><p class="price-setup">Configuración: 50 % al empezar y 50 % cuando lo des por bueno. Sin permanencia: baja con 30 días de preaviso.</p>
+        <ul class="price-features"><li>1 bot multicanal (WhatsApp + Telegram)</li><li>Gestión avanzada de reservas</li><li>Recordatorios y seguimiento</li><li>Panel de conversaciones</li><li>Soporte prioritario por WhatsApp</li><li>Ajustes ilimitados el 1er mes</li></ul>
+        <a href="index.html#contacto" class="btn-full solid">Pedir demo gratuita →</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="price-name">Empresa</div>
+        <p class="price-desc">Para varios negocios o flujos más complejos</p>
+        <div class="price-amount"><span class="price-eur">A medida</span></div>
+        <p class="price-setup">Presupuesto personalizado</p>
+        <ul class="price-features"><li>Múltiples bots y canales</li><li>Integraciones a medida</li><li>Formación para tu equipo</li><li>Gestor de cuenta dedicado</li></ul>
+        <a href="index.html#contacto" class="btn-full outline">Hablemos →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <span class="section-tag reveal">Preguntas frecuentes</span>
+    <h2 class="section-h2 reveal" style="text-align:center">Preguntas frecuentes de los centros de estética</h2>
+    <div class="faq-list">
+      <div class="faq-item reveal"><button class="faq-q">¿Mis clientes tienen que descargar alguna app? <span class="faq-arrow">▼</span></button><div class="faq-a">No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben a tu número y el bot les gestiona la cita.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿El bot sabe diferenciar entre servicios? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Sabe lo que dura cada tratamiento (por ejemplo, una manicura o una depilación) y busca el hueco adecuado según el servicio que pida el cliente.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Qué pasa si el cliente necesita hablar conmigo? <span class="faq-arrow">▼</span></button><div class="faq-a">El bot te avisa y tú tomas la conversación. Siempre tienes el control.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi centro de estética en Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Desde 95€/mes (IVA incluido), sin permanencia. Baja con 30 días de preaviso. La configuración inicial es de 299€ (IVA incluido) y se paga 50 % al empezar y 50 % cuando des el bot por bueno.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Funciona para centros de estética fuera de Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Montamos el bot para centros de estética de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="container">
+    <h2>¿Quieres ver cómo quedaría en tu centro de estética?</h2>
+    <p>Te hacemos una demo con tus servicios y precios reales. En 30 minutos sabes si te compensa.</p>
+    <a href="index.html#contacto" class="btn-white">Pedir demo gratuita →</a>
+    <div class="cta-pills">
+      <span class="cta-pill">Sin permanencia</span>
+      <span class="cta-pill">Primera versión en 5–7 días laborables</span>
+      <span class="cta-pill">Soporte en español</span>
+      <span class="cta-pill">📍 Alzira, Valencia</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>NodoBots</strong>
+      Automatización inteligente para negocios locales. Bots de WhatsApp que trabajan mientras tú descansas.
+      <br><br><a href="tel:+34620502131" style="color:#e11d48;text-decoration:none;font-weight:600">📞 620 502 131</a>
+    </div>
+    <div class="footer-col"><h4>Sectores</h4><ul><li><a href="fisios.html">Fisioterapia</a></li><li><a href="dentistas.html">Clínicas Dentales</a></li><li><a href="peluquerias.html">Peluquerías</a></li><li><a href="restaurantes.html">Restaurantes</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="estetica.html">Estética</a></li><li><a href="lavanderia.html">Lavandería</a></li></ul></div>
+    <div class="footer-col"><h4>Blog</h4><ul><li><a href="bot-whatsapp-peluqueria.html">Bot para peluquerías</a></li><li><a href="bot-whatsapp-fisioterapia.html">Bot para fisioterapeutas</a></li><li><a href="blog.html">Todos los artículos</a></li></ul></div>
+    <div class="footer-col"><h4>Empresa</h4><ul><li><a href="index.html#precios">Precios</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 NodoBots · Alzira, Valencia · Todos los derechos reservados</span>
+    <span>Centros de estética en Alzira · Estética Valencia · Centros de belleza Ribera Alta</span>
+  </div>
+  <p style="text-align:center;font-size:.8rem;margin:1rem 0 0"><a href="/aviso-legal.html" style="color:inherit;opacity:.7;text-decoration:none">Aviso legal</a> · <a href="/privacidad.html" style="color:inherit;opacity:.7;text-decoration:none">Privacidad</a> · <a href="/cookies.html" style="color:inherit;opacity:.7;text-decoration:none">Cookies</a> · <a href="#" data-nb-cookies style="color:inherit;opacity:.7;text-decoration:none">Configurar cookies</a></p>
+</footer>
+
+<script>
+document.getElementById('hamburger').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('open')});
+var reveals=document.querySelectorAll('.reveal');
+var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:0.1});
+reveals.forEach(function(el){obs.observe(el)});
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){this.closest('.faq-item').classList.toggle('open')})});
+</script>
+
+<script src="/nodo-nav.js" defer></script><script src="/nodo-cookies.js" defer></script><script src="/nodo-eventos.js" defer></script>
+<script src="/nodo-chat.js" defer></script>
+</body>
+</html>

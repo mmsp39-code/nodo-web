@@ -237,6 +237,7 @@
     }
   </style>
 <style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:100000;background:#fff;color:#000;padding:10px 16px;border-radius:8px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none}.skip-link:focus{left:12px;outline:3px solid #38bdf8;outline-offset:2px}main#contenido:focus{outline:none}nav.toc{position:static}.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:28px 0}.table-scroll .compare-table{margin:0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center}.mobile-menu{max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto;overscroll-behavior:contain}.mobile-menu a:not(.btn-primary){min-height:40px;display:flex;align-items:center}.nb-navbtn{display:none;background:none;border:0;cursor:pointer;min-width:44px;min-height:44px;flex-direction:column;align-items:center;justify-content:center;margin-left:4px;padding:0}.nb-navbtn span{display:block;width:22px;height:2px;background:var(--color-text,#1f2937);border-radius:2px;margin:2.5px 0}@media(max-width:640px){.nb-navbtn{display:inline-flex}.nav-inner .nav-cta{margin-left:auto}nav.nb-open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--color-border,#e5e7eb);padding:8px 24px 16px}nav.nb-open .nav-links a{display:flex;align-items:center;min-height:44px;font-size:16px}}</style>
+<style>[id]{scroll-margin-top:84px}.link-ejemplos{font-weight:600;text-decoration:underline;text-underline-offset:3px;color:inherit}.link-ejemplos:hover{opacity:.8}</style>
 </head>
 <body>
 <a href="#contenido" class="skip-link">Saltar al contenido</a>
@@ -252,6 +253,8 @@
         <li><a href="peluquerias.html">💇 Peluquerías</a></li>
         <li><a href="restaurantes.html">🍽️ Restaurantes</a></li>
         <li><a href="talleres.html">🔧 Talleres Mecánicos</a></li>
+        <li><a href="estetica.html">💅 Estética</a></li>
+        <li><a href="lavanderia.html">🧺 Lavandería</a></li>
       </ul>
     </li>
     <li><a href="index.html#demo">Demo</a></li>
@@ -259,7 +262,7 @@
     <li><a href="blog.html">Blog</a></li>
     <li><a href="index.html#contacto">Contacto</a></li>
   </ul>
-  <a href="index.html#contacto" class="nav-cta">Demo gratuita →</a>
+  <a href="index.html#contacto" class="nav-cta">Pedir demo gratuita →</a>
   <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
 </nav>
 
@@ -269,6 +272,8 @@
   <a href="peluquerias.html">💇 Peluquerías</a>
   <a href="restaurantes.html">🍽️ Restaurantes</a>
   <a href="talleres.html">🔧 Talleres Mecánicos</a>
+  <a href="estetica.html">💅 Estética</a>
+  <a href="lavanderia.html">🧺 Lavandería</a>
   <a href="blog.html">Blog</a>
   <a href="index.html#contacto">Contacto</a>
 </div>
@@ -279,14 +284,14 @@
     <div class="hero-badge"><span class="dot"></span> Peluquerías · Alzira & Valencia</div>
     <h1>Tu agenda de peluquería se llena <em>sola</em></h1>
     <p class="hero-sub">Un bot de WhatsApp que reserva citas, manda recordatorios y contesta a tus clientes mientras tú estás con las tijeras en la mano.</p>
-    <p class="hero-sub" style="margin-top:1rem">Adem&aacute;s de la recepcionista, te monto una <strong>secretaria virtual</strong> que automatiza tus tareas m&aacute;s repetitivas. <a href="#automatizacion" style="font-weight:600;text-decoration:underline">Ver ejemplos &#8595;</a></p>
+    <p class="hero-sub" style="margin-top:1rem">Adem&aacute;s de la recepcionista, te monto una <strong>secretaria virtual</strong> que automatiza tus tareas m&aacute;s repetitivas. <a href="#automatizacion" class="link-ejemplos">Ver ejemplos &#8595;</a></p>
     <div class="hero-ctas">
       <a href="index.html#contacto" class="btn-rose">Pedir demo gratuita →</a>
       <a href="#demo" class="btn-outline">Ver cómo funciona ↓</a>
     </div>
     <div class="hero-proof">
       <span class="stars">&#9989;</span>
-      <span>Demo real que puedes probar &#183; Listo en menos de 1 semana &#183; Sin permanencia</span>
+      <span>Demo real que puedes probar &#183; Primera versión en 5–7 días laborables &#183; Sin permanencia</span>
     </div>
     <p class="hero-geo">📍 Peluquerías en Alzira, Valencia, Ribera Alta y alrededores</p>
   </div>
@@ -296,7 +301,7 @@
   <div class="stats-inner">
     <div><span class="stat-num">~30%</span><span class="stat-label">menos citas no presentadas de media*</span></div>
     <div><span class="stat-num">24h</span><span class="stat-label">atención al cliente sin descanso</span></div>
-    <div><span class="stat-num">7 días</span><span class="stat-label">de cero a bot en producción</span></div>
+    <div><span class="stat-num">5–7 días</span><span class="stat-label">laborables hasta tener la primera versión</span></div>
     <div><span class="stat-num">0€</span><span class="stat-label">coste de la demo inicial</span></div>
   </div>
   <p style="text-align:center;font-size:.72rem;color:var(--text2);max-width:1100px;margin:1rem auto 0">* Media de una revisión de 29 estudios sobre citas hospitalarias (Hasvold y Wootton, 2011). No es un resultado de clientes de NodoBots.</p>
@@ -340,17 +345,10 @@
             <div class="chat-status">En línea</div>
           </div>
         </div>
-        <div class="chat-msgs">
-          <div class="msg user">Hola! Quiero pedir cita para mechas y corte</div>
-          <div class="msg bot">¡Hola! Para mechas + corte necesitamos unas 2h 30min. Esta semana tengo hueco:<br><br>📅 Miércoles 10:00h<br>📅 Jueves 16:30h<br>📅 Sábado 11:00h<br><br>¿Cuál te viene mejor?</div>
-          <div class="msg user">El sábado a las 11 perfecto, cuanto sale?</div>
-          <div class="msg bot">Las mechas + corte son 85€. Te confirmo:<br><br>📅 Sábado 26 jul · 11:00h<br>💇 Mechas + corte (2h 30min)<br>💰 85€<br>📍 C/ Mayor 12, Alzira<br><br>Te mando un recordatorio el viernes. Si necesitas cambiar algo, escríbeme aquí. ¡Te esperamos!</div>
-          <div class="msg user">Genial gracias!!</div>
+        <div class="chat-msgs" style="min-height:0">
+          <div class="msg bot">Pruébalo tú mismo: pide una cita como lo haría tu cliente y mira cómo queda apuntada en la agenda. Es una demostración con respuestas preparadas.</div>
         </div>
-        <div class="chat-input">
-          <input type="text" placeholder="Escribe un mensaje..." aria-label="Mensaje de ejemplo (demostración)" disabled>
-          <button disabled>→</button>
-        </div>
+        <div style="padding:0 1rem 1.2rem"><a href="index.html?demo=peluqueria#demo" class="btn-rose">Probar la demo interactiva →</a></div>
       </div>
       <div class="demo-info reveal">
         <h2 class="section-h2">El bot conoce tu peluquería</h2>
@@ -397,11 +395,11 @@
 <section class="how">
   <div class="container">
     <span class="section-tag reveal">Cómo empezar</span>
-    <h2 class="section-h2 reveal">En una semana lo tienes funcionando</h2>
+    <h2 class="section-h2 reveal">Primera versión funcionando en 5–7 días laborables</h2>
     <div class="steps">
-      <div class="step reveal"><div class="step-num">1</div><div class="step-title">Nos cuentas tu pelu</div><p class="step-desc">Videollamada para mapear tus horarios, servicios y las preguntas que más recibes. Sin compromiso y sin coste.</p><span class="step-time">Días 1–2</span></div>
-      <div class="step reveal"><div class="step-num">2</div><div class="step-title">Configuramos tu bot</div><p class="step-desc">Entrenamos la IA con el tono de tu negocio, conectamos tu agenda (Google Calendar) y enlazamos WhatsApp.</p><span class="step-time">Días 3–5</span></div>
-      <div class="step reveal"><div class="step-num">3</div><div class="step-title">Probamos juntos</div><p class="step-desc">Lanzamos en producción y monitorizamos las primeras conversaciones contigo. Afinamos hasta que funcione perfecto.</p><span class="step-time">Semana 2</span></div>
+      <div class="step reveal"><div class="step-num">1</div><div class="step-title">Nos cuentas tu pelu</div><p class="step-desc">Videollamada para mapear tus horarios, servicios y las preguntas que más recibes. Sin compromiso y sin coste.</p><span class="step-time">Día 1</span></div>
+      <div class="step reveal"><div class="step-num">2</div><div class="step-title">Configuramos tu bot</div><p class="step-desc">Entrenamos la IA con el tono de tu negocio, conectamos tu agenda (Google Calendar) y enlazamos WhatsApp.</p><span class="step-time">Días 2–5</span></div>
+      <div class="step reveal"><div class="step-num">3</div><div class="step-title">Probamos juntos</div><p class="step-desc">Lanzamos en producción y monitorizamos las primeras conversaciones contigo. Afinamos hasta que funcione perfecto.</p><span class="step-time">Días 5–7</span></div>
     </div>
   </div>
 </section>
@@ -415,18 +413,18 @@
         <div class="price-name">Básico</div>
         <p class="price-desc">Para negocios que empiezan con la automatización</p>
         <div class="price-amount"><span class="price-eur">95€</span><span class="price-period">/mes IVA incl.</span></div>
-        <p class="price-setup">+ configuración inicial 299€ (IVA incluido)</p>
+        <p class="price-setup">+ configuración inicial 299€ (IVA incluido)</p><p class="price-setup">Configuración: 50 % al empezar y 50 % cuando lo des por bueno. Sin permanencia: baja con 30 días de preaviso.</p>
         <ul class="price-features"><li>1 bot (WhatsApp o Telegram)</li><li>Gestión de citas con Google Calendar</li><li>Recordatorios automáticos</li><li>Respuestas a preguntas frecuentes</li><li>Soporte por email</li></ul>
-        <a href="index.html#contacto" class="btn-full outline">Solicitar info →</a>
+        <a href="index.html#contacto" class="btn-full outline">Pedir demo gratuita →</a>
       </div>
       <div class="price-card featured reveal">
         <span class="featured-badge">Recomendado</span>
         <div class="price-name">Profesional</div>
         <p class="price-desc">Para negocios que quieren automatizar de verdad</p>
         <div class="price-amount"><span class="price-eur">179€</span><span class="price-period">/mes IVA incl.</span></div>
-        <p class="price-setup">+ configuración inicial 479€ (IVA incluido)</p>
+        <p class="price-setup">+ configuración inicial 479€ (IVA incluido)</p><p class="price-setup">Configuración: 50 % al empezar y 50 % cuando lo des por bueno. Sin permanencia: baja con 30 días de preaviso.</p>
         <ul class="price-features"><li>1 bot multicanal (WhatsApp + Telegram)</li><li>Gestión avanzada de reservas</li><li>Recordatorios y seguimiento</li><li>Panel de conversaciones</li><li>Soporte prioritario por WhatsApp</li><li>Ajustes ilimitados el 1er mes</li></ul>
-        <a href="index.html#contacto" class="btn-full solid">Solicitar demo gratuita →</a>
+        <a href="index.html#contacto" class="btn-full solid">Pedir demo gratuita →</a>
       </div>
       <div class="price-card reveal">
         <div class="price-name">Empresa</div>
@@ -461,7 +459,7 @@
     <a href="index.html#contacto" class="btn-white">Pedir demo gratuita →</a>
     <div class="cta-pills">
       <span class="cta-pill">Sin permanencia</span>
-      <span class="cta-pill">Bot listo en 1 semana</span>
+      <span class="cta-pill">Primera versión en 5–7 días laborables</span>
       <span class="cta-pill">Soporte en español</span>
       <span class="cta-pill">📍 Alzira, Valencia</span>
     </div>
@@ -477,7 +475,7 @@
       Automatización inteligente para negocios locales. Bots de WhatsApp que trabajan mientras tú descansas.
       <br><br><a href="tel:+34620502131" style="color:#e11d48;text-decoration:none;font-weight:600">📞 620 502 131</a>
     </div>
-    <div class="footer-col"><h4>Sectores</h4><ul><li><a href="fisios.html">Fisioterapia</a></li><li><a href="dentistas.html">Clínicas Dentales</a></li><li><a href="peluquerias.html">Peluquerías</a></li><li><a href="restaurantes.html">Restaurantes</a></li><li><a href="talleres.html">Talleres</a></li></ul></div>
+    <div class="footer-col"><h4>Sectores</h4><ul><li><a href="fisios.html">Fisioterapia</a></li><li><a href="dentistas.html">Clínicas Dentales</a></li><li><a href="peluquerias.html">Peluquerías</a></li><li><a href="restaurantes.html">Restaurantes</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="estetica.html">Estética</a></li><li><a href="lavanderia.html">Lavandería</a></li></ul></div>
     <div class="footer-col"><h4>Blog</h4><ul><li><a href="bot-whatsapp-peluqueria.html">Bot para peluquerías</a></li><li><a href="bot-whatsapp-fisioterapia.html">Bot para fisioterapeutas</a></li><li><a href="blog.html">Todos los artículos</a></li></ul></div>
     <div class="footer-col"><h4>Empresa</h4><ul><li><a href="index.html#precios">Precios</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></div>
   </div>

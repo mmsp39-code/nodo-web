@@ -12,7 +12,7 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NodoBots · Chatbot y automatización para negocios en Alzira</title>
+  <title>NodoBots · Bot de WhatsApp y recepcionista virtual en Alzira y la Ribera Alta</title>
   <meta name="description" content="Chatbot de WhatsApp que atiende a tus clientes y agenda citas, y secretaria virtual que automatiza tus tareas repetitivas. Negocios de Alzira y la Ribera.">
   <meta name="keywords" content="recepcionista virtual, recepcionista virtual whatsapp, recepcionista ia, contestador automatico whatsapp negocio, asistente virtual whatsapp negocio, que whatsapp responda solo, bot whatsapp negocios locales, chatbot telegram españa, automatización negocios, bot reservas citas, bot taller mecánico, bot peluquería, bot restaurante, bot bar, bot lavandería, inteligencia artificial negocios valencia, chatbot sin código, automatización whatsapp telegram, bot whatsapp valencia, bot reservas alzira, automatización negocios locales ribera alta, chatbot negocios alzira, bot citas valencia">
   <meta name="author" content="NodoBots">
@@ -20,7 +20,7 @@
   <link rel="canonical" href="https://nodobots.com/">
 
   <!-- Open Graph / WhatsApp / Redes sociales -->
-  <meta property="og:title" content="NodoBots · Chatbot y automatización para negocios en Alzira">
+  <meta property="og:title" content="NodoBots · Bot de WhatsApp y recepcionista virtual en Alzira y la Ribera Alta">
   <meta property="og:description" content="Chatbot de WhatsApp que atiende a tus clientes y agenda citas, y secretaria virtual que automatiza tus tareas repetitivas. Negocios de Alzira y la Ribera.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nodobots.com/">
@@ -29,7 +29,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NodoBots · Chatbot y automatización para negocios en Alzira">
+  <meta name="twitter:title" content="NodoBots · Bot de WhatsApp y recepcionista virtual en Alzira y la Ribera Alta">
   <meta name="twitter:description" content="Chatbot de WhatsApp que atiende a tus clientes y agenda citas, y secretaria virtual que automatiza tus tareas repetitivas. Negocios de Alzira y la Ribera.">
 
   <!-- Schema.org: Negocio local -->
@@ -107,7 +107,7 @@
         "name": "¿Cuánto tiempo tarda en estar listo el bot?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "En NodoBots podemos tener tu bot funcionando en menos de 1 semana desde que nos das la información de tu negocio."
+          "text": "En NodoBots podemos tener tu bot funcionando en 5–7 días laborables desde que nos das la información de tu negocio."
         }
       },
       {
@@ -1787,6 +1787,23 @@ html:not(.js) #demo .dv-hueco{display:none}
 }
 @media (max-width:599px){section#demo{padding-top:66px!important}}
 @media (prefers-reduced-motion:reduce){#demo *{animation:none!important;transition:none!important}}
+
+/* Botones bajo el titular (móvil) y varios ajustes */
+#demo .dv-botones{display:none}
+html{scroll-padding-top:84px}[id]{scroll-margin-top:84px}
+@media (max-width:959px){
+  #demo .dv>.dv-texto>.dv-botones{order:1;display:flex;flex-wrap:wrap;gap:10px;align-self:stretch;margin-top:14px}
+  #demo .dv-botones a{flex:1 1 150px;text-align:center;text-decoration:none;font:700 15px 'Schibsted Grotesk',sans-serif;padding:13px 14px;border-radius:26px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+  #demo .dv-b1{background:#6330D1;color:#fff;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
+  #demo .dv-b2{background:#fff;color:#0F1420}
+  #demo .dv>.dv-texto>.dv-quiero{display:none}
+}
+#demo .dv-chips button.dv-principal{background:var(--fuerte);color:#fff;font-size:14.5px;height:40px}
+.contacto-datos{margin:.6rem 0 0;font-size:1.05rem}
+.contacto-datos a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.quien-box{display:flex;gap:1.5rem;align-items:center;max-width:760px;margin:0 auto;text-align:left}
+.quien-foto{flex:none;width:112px;height:112px;border-radius:50%;border:2px dashed currentColor;opacity:.75;display:flex;align-items:center;justify-content:center;font:800 40px 'Schibsted Grotesk',sans-serif}
+@media (max-width:560px){.quien-box{flex-direction:column;text-align:center}}
 </style>
 </head>
 <body>
@@ -1810,9 +1827,11 @@ html:not(.js) #demo .dv-hueco{display:none}
         <li><a href="peluquerias.html">💇 Peluquerías</a></li>
         <li><a href="restaurantes.html">🍽️ Restaurantes</a></li>
         <li><a href="talleres.html">🔧 Talleres Mecánicos</a></li>
+        <li><a href="estetica.html">💅 Estética</a></li>
+        <li><a href="lavanderia.html">🧺 Lavandería</a></li>
       </ul>
     </li>
-    <li><a href="#demo">Demo</a></li>
+    <li><a href="#demo">Demo interactiva</a></li>
     <li><a href="#precios">Precios</a></li>
     <li><a href="#faq">Preguntas</a></li>
     <li><a href="blog.html">Blog</a></li>
@@ -1820,7 +1839,7 @@ html:not(.js) #demo .dv-hueco{display:none}
   </ul>
 
   <div class="nav-actions">
-    <a href="#demo" class="btn-primary">Probar la demo</a>
+    <a href="#demo" class="btn-primary">Probar la demo interactiva</a>
   </div>
 
   <button class="hamburger" id="hamburger" aria-label="Menú">
@@ -1834,11 +1853,13 @@ html:not(.js) #demo .dv-hueco{display:none}
   <a href="peluquerias.html" class="mobile-link">Peluquerías</a>
   <a href="restaurantes.html" class="mobile-link">Restaurantes</a>
   <a href="talleres.html" class="mobile-link">Talleres Mecánicos</a>
-  <a href="#demo" class="mobile-link">Demo en vivo</a>
+  <a href="estetica.html" class="mobile-link">Estética</a>
+  <a href="lavanderia.html" class="mobile-link">Lavandería</a>
+  <a href="#demo" class="mobile-link">Demo interactiva</a>
   <a href="#precios" class="mobile-link">Precios</a>
   <a href="blog.html" class="mobile-link">Blog</a>
   <a href="#contacto" class="mobile-link">Contacto</a>
-  <a href="#demo" class="btn-primary" style="width:fit-content">Probar la demo</a>
+  <a href="#demo" class="btn-primary" style="width:fit-content">Probar la demo interactiva</a>
 </div>
 
 
@@ -1850,19 +1871,20 @@ html:not(.js) #demo .dv-hueco{display:none}
 <div class="dv"><div class="dv-fondo" aria-hidden="true"></div>
   <div class="dv-texto">
     <h1>Tu cliente <br>escribe. <br>La cita queda <br>apuntada. <span>Chatbot y recepcionista virtual para negocios de Alzira y la Ribera Alta</span></h1>
+    <div class="dv-botones"><a class="dv-b1" href="#contacto">Pedir demo gratuita</a><a class="dv-b2" href="#demo-interactiva">Probar la demo interactiva</a></div>
     <p class="dv-secre">Y una secretaria virtual con IA que automatiza tus tareas repetitivas. También en Valencia.</p>
     <div class="dv-elige"><b class="dv-miralo">Míralo con tu negocio</b>
     <div class="dv-tabs" role="group" aria-label="Tipo de negocio">
       <button type="button" data-s="peluqueria">Peluquería</button><button type="button" data-s="restaurante">Restaurante</button><button type="button" data-s="clinica">Fisioterapia</button>
-      <button type="button" data-s="estetica">Estética</button><button type="button" data-s="dentista">Dentista</button><button type="button" data-s="lavanderia">Lavandería</button>
+      <button type="button" data-s="estetica">Estética</button><button type="button" data-s="dentista">Dentista</button><button type="button" data-s="lavanderia">Lavandería</button><button type="button" data-s="taller">Taller</button>
     </div></div>
     <p class="dv-pide">Pide cita en el móvil y mira cómo queda apuntada. Es una demostración con respuestas preparadas.</p>
-    <a class="dv-quiero" href="https://wa.me/34620502131?text=Hola%2C%20quiero%20ver%20una%20demo%20de%20NodoBots" target="_blank" rel="noopener">Quiero uno para mi negocio</a>
+    <a class="dv-quiero" href="#contacto">Pedir demo gratuita</a>
     <button type="button" class="dv-reinicia">Empezar de nuevo</button>
     <p class="dv-precio">Desde <strong>95&nbsp;€ al mes</strong> (IVA incluido), más configuración inicial de 299&nbsp;€ (IVA incluido). Sin permanencia.</p>
     <a class="dv-dudas" href="#asistente"><img src="img/nodobots-asistente.png" alt="" width="30" height="30">¿Dudas? Pregunta a nuestro asistente</a>
   </div>
-  <div class="dv-hueco"><div class="dv-escena">
+  <div class="dv-hueco" id="demo-interactiva"><div class="dv-escena">
     <div class="dv-luz" aria-hidden="true"></div>
     <div class="dv-peana" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <div class="dv-persp"><div class="dv-movil"><i style="transform:translateZ(-14px);background:#9298A3"></i><i style="transform:translateZ(-13px);background:#9298A3"></i><i style="transform:translateZ(-12px);background:#B9BEC7"></i><i style="transform:translateZ(-11px);background:#B9BEC7"></i><i style="transform:translateZ(-10px);background:#B9BEC7"></i><i style="transform:translateZ(-9px);background:#B9BEC7"></i><i style="transform:translateZ(-8px);background:#C9CDD4"></i><i style="transform:translateZ(-7px);background:#C9CDD4"></i><i style="transform:translateZ(-6px);background:#C9CDD4"></i><i style="transform:translateZ(-5px);background:#C9CDD4"></i><i style="transform:translateZ(-4px);background:#AEB4BE"></i><i style="transform:translateZ(-3px);background:#AEB4BE"></i><i style="transform:translateZ(-2px);background:#AEB4BE"></i><i style="transform:translateZ(-1px);background:#AEB4BE"></i>
@@ -2228,7 +2250,7 @@ html:not(.js) #demo .dv-hueco{display:none}
   <div class="container">
     <div class="reveal" style="text-align:center">
       <span class="section-tag">Cómo funciona</span>
-      <h2 class="section-h2">De cero a bot en producción<br>en una semana</h2>
+      <h2 class="section-h2">Primera versión funcionando<br>en 5–7 días laborables</h2>
       <p class="section-sub" style="margin:0 auto">Sin migrar herramientas, sin reuniones interminables. Tres pasos y tu negocio ya está automatizado.</p>
     </div>
 
@@ -2238,21 +2260,21 @@ html:not(.js) #demo .dv-hueco{display:none}
         <span class="step-icon">🔍</span>
         <div class="step-title">Analizamos tu negocio</div>
         <p class="step-desc">30 minutos de videollamada para mapear tus horarios, servicios y las 20 preguntas que más recibes. Sin compromiso y sin coste.</p>
-        <span class="step-time">Días 1–2</span>
+        <span class="step-time">Día 1</span>
       </div>
       <div class="step reveal">
         <div class="step-num">02</div>
         <span class="step-icon">⚙️</span>
         <div class="step-title">Configuramos tu bot</div>
         <p class="step-desc">Entrenamos la IA con el tono de tu negocio, conectamos tu agenda (Google Calendar) y enlazamos WhatsApp o Telegram.</p>
-        <span class="step-time">Días 3–5</span>
+        <span class="step-time">Días 2–5</span>
       </div>
       <div class="step reveal">
         <div class="step-num">03</div>
         <span class="step-icon">🚀</span>
         <div class="step-title">Activamos y monitorizamos</div>
         <p class="step-desc">Lanzamos en producción y monitorizamos las primeras conversaciones contigo. Afinamos hasta que funcione perfecto.</p>
-        <span class="step-time">Semana 2</span>
+        <span class="step-time">Días 5–7</span>
       </div>
     </div>
   </div>
@@ -2275,25 +2297,25 @@ html:not(.js) #demo .dv-hueco{display:none}
         <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></div>
         <div class="service-title">Bot de reservas y citas</div>
         <p class="service-desc">Gestiona citas en lenguaje natural. El cliente escribe como hablaría, el bot lee tu calendario y confirma en segundos.</p>
-        <a href="#contacto" class="service-link">Saber más →</a>
+        <a href="peluquerias.html" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
         <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
         <div class="service-title">Recordatorios automáticos</div>
         <p class="service-desc">Envía recordatorios 24h y 2h antes de cada cita. Reduce las no-presentaciones en torno a un 30% de media, sin intervención manual.</p>
-        <a href="#contacto" class="service-link">Saber más →</a>
+        <a href="fisios.html" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
         <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
         <div class="service-title">Atención al cliente 24/7</div>
         <p class="service-desc">Responde preguntas frecuentes, precios, horarios y ubicación a cualquier hora. Tu negocio nunca duerme.</p>
-        <a href="#contacto" class="service-link">Saber más →</a>
+        <a href="contestador-automatico-whatsapp.html" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
         <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a2.5 2.5 0 0 0 5 0V3M7.5 3v18M18 21V3c-2.5 1.5-3.5 4.5-3.5 8H18"/></svg></div>
         <div class="service-title">Bot de pedidos y delivery</div>
         <p class="service-desc">Recoge pedidos por WhatsApp, confirma disponibilidad y notifica al equipo. Ideal para restaurantes y dark kitchens.</p>
-        <a href="#contacto" class="service-link">Saber más →</a>
+        <a href="restaurantes.html" class="service-link">Saber más →</a>
       </div>
       <div class="service-card reveal">
         <div class="service-icon-wrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></div>
@@ -2324,8 +2346,8 @@ html:not(.js) #demo .dv-hueco{display:none}
         <div class="stat-label">Atención al cliente<br>sin descanso</div>
       </div>
       <div class="stat-card reveal">
-        <div class="stat-num" data-target="7" data-suffix=" días">0 días</div>
-        <div class="stat-label">De cero a bot<br>en producción</div>
+        <div class="stat-num">5–7 días</div>
+        <div class="stat-label">Laborables hasta la<br>primera versión</div>
       </div>
       <div class="stat-card reveal">
         <div class="stat-num" data-target="0" data-suffix="€">0€</div>
@@ -2364,7 +2386,7 @@ html:not(.js) #demo .dv-hueco{display:none}
           <li>Respuestas a preguntas frecuentes</li>
           <li>Soporte por email</li>
         </ul>
-        <a href="#contacto" class="btn-full outline">Solicitar info</a>
+        <a href="#contacto" class="btn-full outline">Pedir demo gratuita</a>
       </div>
 
       <div class="precio-card featured reveal">
@@ -2384,7 +2406,7 @@ html:not(.js) #demo .dv-hueco{display:none}
           <li>Soporte prioritario por WhatsApp</li>
           <li>Ajustes ilimitados el 1er mes</li>
         </ul>
-        <a href="#contacto" class="btn-full grad">Solicitar demo gratuita</a>
+        <a href="#contacto" class="btn-full grad">Pedir demo gratuita</a>
       </div>
 
       <div class="precio-card reveal">
@@ -2416,7 +2438,7 @@ html:not(.js) #demo .dv-hueco{display:none}
       <div class="roi-card-footer">
         <span class="facilidades-badge">Configuración: 50% al empezar y 50% cuando lo des por bueno</span>
         <a href="https://wa.me/34620502131?text=Hola%2C%20quiero%20una%20llamada%20de%20diagn%C3%B3stico%20gratuita" target="_blank" rel="noopener" class="btn-diagnostico">
-          Agendar llamada de diagnóstico gratuita
+          Llamada de 15 minutos
         </a>
       </div>
     </div>
@@ -2492,12 +2514,26 @@ html:not(.js) #demo .dv-hueco{display:none}
 <!-- ═══════════════════════════════════════
      CTA FINAL
 ════════════════════════════════════════ -->
+<section id="quien">
+  <div class="container">
+    <div class="quien-box reveal">
+      <!-- FOTO DE MARCOS: sustituir este bloque por <img src="img/marcos.jpg" alt="Marcos, de NodoBots" width="112" height="112" style="border-radius:50%;object-fit:cover"> -->
+      <div class="quien-foto" aria-hidden="true">M</div>
+      <div>
+        <span class="section-tag">Quién está detrás</span>
+        <h2 class="section-h2" style="font-size:clamp(1.6rem,4vw,2.4rem)">Soy Marcos</h2>
+        <p>Estoy detrás de NodoBots. Estoy en Alzira y trabajo con negocios de la Ribera Alta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="cta-final">
   <div class="container">
     <div class="cta-inner reveal">
       <h2 class="section-h2" style="font-size:clamp(2rem,5vw,3.5rem)">¿Listo para automatizar<br>tu negocio?</h2>
       <p>Cuéntanos qué hace tu negocio y en 24 horas te decimos si un bot te ayudaría y cómo.</p>
-      <a href="#contacto" class="btn-primary" style="font-size:1rem; padding:14px 28px">Solicitar demo gratuita →</a>
+      <a href="#contacto" class="btn-primary" style="font-size:1rem; padding:14px 28px">Pedir demo gratuita →</a>
       <div class="cta-pills">
         <span class="cta-pill">Sin permanencia</span>
         <span class="cta-pill">Soporte incluido</span>
@@ -2517,8 +2553,9 @@ html:not(.js) #demo .dv-hueco{display:none}
   <div class="container">
     <div class="reveal">
       <span class="section-tag">Contacto</span>
-      <h2 class="section-h2">Solicita tu demo gratuita</h2>
+      <h2 class="section-h2">Pide tu demo gratuita</h2>
       <p>Sin compromiso. Te respondemos en menos de 24 horas para explicarte si un bot encaja con tu negocio.</p>
+      <p class="contacto-datos">📞 <a href="tel:+34620502131">620 502 131</a> · ✉️ <a href="mailto:hola@nodobots.com">hola@nodobots.com</a></p>
     </div>
 
     <form id="contact-form" class="reveal">
@@ -2529,6 +2566,10 @@ html:not(.js) #demo .dv-hueco{display:none}
       <div>
         <label for="f-telefono">WhatsApp *</label>
         <input id="f-telefono" type="tel" required placeholder="600 000 000">
+      </div>
+      <div>
+        <label for="f-negocio">¿Qué negocio tienes? (opcional)</label>
+        <input id="f-negocio" type="text" placeholder="Ej.: peluquería, taller, clínica…" maxlength="80">
       </div>
       <div style="display:flex;gap:10px;align-items:flex-start;margin:4px 0 10px;text-align:left">
         <input id="f-acepto" type="checkbox" required style="margin-top:2px;width:20px;height:20px;padding:0;flex:none">
@@ -2555,6 +2596,7 @@ html:not(.js) #demo .dv-hueco{display:none}
           <img src="nodobots-logo.png" alt="NodoBots" class="nav-logo-img">
         </a>
         <p>Automatización inteligente para negocios locales. Bots de WhatsApp y Telegram que trabajan mientras tú descansas.</p>
+        <p style="margin-top:.8rem"><a href="tel:+34620502131">📞 620 502 131</a><br><a href="mailto:hola@nodobots.com">✉️ hola@nodobots.com</a></p>
       </div>
       <div class="footer-col">
         <h4>Sectores</h4>
@@ -2564,6 +2606,8 @@ html:not(.js) #demo .dv-hueco{display:none}
           <li><a href="peluquerias.html">Peluquerías</a></li>
           <li><a href="restaurantes.html">Restaurantes</a></li>
           <li><a href="talleres.html">Talleres Mecánicos</a></li>
+          <li><a href="estetica.html">Estética</a></li>
+          <li><a href="lavanderia.html">Lavandería</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -2693,7 +2737,7 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
   formData.append('entry.1786228736', document.getElementById('f-nombre').value.trim());
   formData.append('entry.974887443',  document.getElementById('f-telefono').value.trim());
   formData.append('entry.2007879917', 'no-proporcionado@web.com');
-  formData.append('entry.928953787',  'Solicitud desde formulario web');
+  formData.append('entry.928953787',  'Solicitud desde formulario web' + (document.getElementById('f-negocio').value.trim() ? '. Negocio: ' + document.getElementById('f-negocio').value.trim() : ''));
   formData.append('entry.1577238219', '');
 
   fetch('https://docs.google.com/forms/d/e/1FAIpQLSd1W4CnXZVNEtWniaLizf_os0c0XtATrZrk-7gGnWsROh65Sw/formResponse', {
@@ -2707,7 +2751,7 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
     method: 'POST',
     body: new URLSearchParams({
       conversacion: '',
-      mensaje: '[FORMULARIO] Solicitud de demo gratuita desde la web. Nombre: ' + document.getElementById('f-nombre').value.trim() + '. WhatsApp: ' + document.getElementById('f-telefono').value.trim(),
+      mensaje: '[FORMULARIO] Solicitud de demo gratuita desde la web. Nombre: ' + document.getElementById('f-nombre').value.trim() + '. WhatsApp: ' + document.getElementById('f-telefono').value.trim() + (document.getElementById('f-negocio').value.trim() ? '. Negocio: ' + document.getElementById('f-negocio').value.trim() : ''),
       origen: 'Formulario web'
     })
   }).catch(function(){});
@@ -2832,6 +2876,7 @@ var TEXTOS = {
   restaurante:{ nombre:'Restaurante Demo · Agenda', bienvenida:'¡Bienvenido! Puedo ayudarte a hacer una reserva o informarte del menú. ¿Qué necesitas?', precios:'Menú del día 13€. Carta desde 10€. Menú degustación 45€ por persona.', horario:'Todos los días de 13:00 a 16:00 y de 20:00 a 24:00.', servicios:'Cocina mediterránea, menú del día, carta, eventos privados y catering.', horaInicio:12, horaFin:24, eventos:[['Reserva x4','green',0,0],['Disponible','yellow',1,1],['Reserva x2','green',2,2],['Evento privado','green',3,0],['Disponible','yellow',4,3],['Reserva x6','green',0,4],['Disponible','yellow',1,2],['Reserva x3','green',2,1],['Disponible','yellow',3,3],['Reserva x2','green',4,0],['Reserva x8','green',5,0],['Disponible','yellow',5,3],['Reserva x5','green',5,4],['Reserva x6','green',6,0],['Reserva x4','green',6,1],['Disponible','yellow',6,3]] },
   lavanderia: { nombre:'Lavandería Demo · Agenda', bienvenida:'¡Hola! Puedo informarte de precios, tiempos de entrega y servicios. ¿En qué te ayudo?', precios:'Lavado y secado desde 5€. Planchado desde 3€. Edredones desde 12€. Limpieza en seco y tintorería desde 8€ (trajes regionales y de fallera, según la prenda).', horario:'Lunes a sábado de 9:00 a 20:00. Recogida a domicilio lunes a viernes.', servicios:'Lavado, secado, planchado, tintorería, limpieza en seco y recogida a domicilio.', horaInicio:9, horaFin:20, eventos:[['Recogida','green',0,0],['Disponible','yellow',1,1],['Entrega','green',2,2],['Recogida','green',3,0],['Disponible','yellow',4,3],['Entrega','green',0,4],['Recogida','green',1,2],['Disponible','yellow',2,1],['Entrega','green',3,3],['Recogida','green',4,0]] },
   estetica:   { nombre:'Estética Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de este centro de estética. ¿Quieres reservar cita o consultar tratamientos?', precios:'Manicura desde 15€, pedicura desde 20€. Depilación láser desde 25€. Faciales desde 35€.', horario:'Lunes a sábado de 9:00 a 21:00. Solo con cita previa.', servicios:'Manicura, pedicura, depilación láser, faciales, masajes y diseño de cejas.', horaInicio:9, horaFin:21, eventos:[['Manicura','green',0,0],['Depilación','green',1,1],['Facial','green',2,2],['Disponible','yellow',3,0],['Pedicura','green',4,3],['Masaje','green',0,4],['Disponible','yellow',1,2],['Depilación','green',2,1],['Facial','green',3,3],['Manicura','green',4,0]] },
+  taller:     { nombre:'Taller Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de este taller. Puedo darte cita para ITV, revisión o reparación. ¿Qué necesitas?', precios:'Revisión pre-ITV + cambio de aceite y filtros, 95€ (precio estimado, puede variar según el vehículo). Frenos: presupuesto según el coche.', horario:'Lunes a viernes de 8:30 a 18:30. Sábados y domingos cerrado.', servicios:'ITV, cambio de aceite, frenos, neumáticos, diagnosis y reparaciones.', horaInicio:9, horaFin:19, eventos:[] },
   dentista:   { nombre:'Clínica Dental Demo · Agenda', bienvenida:'¡Hola! Soy el asistente de esta clínica dental. ¿Necesitas cita o tienes alguna duda?', precios:'Revisión y limpieza desde 50€. Empaste desde 60€. Blanqueamiento desde 200€.', horario:'Lunes a viernes de 9:00 a 21:00. Urgencias disponibles.', servicios:'Revisiones, limpiezas, empastes, blanqueamiento, ortodoncia e implantes.', horaInicio:9, horaFin:21, eventos:[['Revisión','green',0,0],['Limpieza','green',1,1],['Disponible','yellow',2,2],['Empaste','green',3,0],['Disponible','yellow',4,3],['Ortodoncia','green',0,4],['Revisión','green',1,2],['Disponible','yellow',2,1],['Limpieza','green',3,3],['Blanqueo','green',4,0]] },
 };
 
@@ -2842,6 +2887,7 @@ var SERVICIOS = {
   restaurante:{ label: 'Reserva',     items: ['Mesa para 2', 'Mesa para 4', 'Mesa para 6', 'Mesa para 8', 'Evento privado'] },
   lavanderia: { label: 'Servicio',    items: ['Lavado y secado', 'Planchado', 'Limpieza en seco', 'Edredón', 'Recogida a domicilio'] },
   estetica:   { label: 'Tratamiento', items: ['Manicura', 'Pedicura', 'Depilación láser', 'Facial hidratante', 'Diseño de cejas'] },
+  taller:     { label: 'Servicio',    items: ['Pre-ITV y cambio de aceite', 'Cambio de aceite', 'Frenos', 'Neumáticos', 'Diagnosis'] },
   dentista:   { label: 'Tratamiento', items: ['Revisión y limpieza', 'Empaste', 'Blanqueamiento', 'Ortodoncia', 'Implante'] }
 };
 var MIRADA = {
@@ -2849,6 +2895,7 @@ var MIRADA = {
   restaurante:{c:'#D97706',f:'#A34A08',foto:'restaurante',cab:'cab-restaurante',cerrado:[],agenda:[['13:00','Mesa para 2'],['13:30','Mesa para 6'],['14:00','Mesa para 3'],['15:00','Mesa para 2'],['20:30',''],['21:00','Mesa para 8'],['22:00','']]},
   clinica:{c:'#059669',f:'#047857',foto:'fisio',cab:'cab-fisio',cerrado:[0,6],agenda:[['09:00','Valoración'],['10:00',''],['11:00','Masaje'],['12:00','Rehabilitación'],['16:00','Punción seca'],['17:00',''],['18:00','Fisioterapia']]},
   estetica:{c:'#8B5CF6',f:'#6D28D9',foto:'estetica',cab:'cab-estetica',cerrado:[0],agenda:[['09:00','Facial'],['10:00','Depilación'],['11:00',''],['12:00','Pedicura'],['16:00','Masaje'],['18:00',''],['19:00','Depilación']]},
+  taller:{c:'#475569',f:'#334155',foto:null,cab:null,cerrado:[0,6],agenda:[['09:00','Cambio de aceite'],['10:00',''],['11:00','Pre-ITV'],['12:00','Frenos'],['16:00','Neumáticos'],['17:00',''],['18:00','Diagnosis']]},
   dentista:{c:'#2563EB',f:'#1D4ED8',foto:'dentista',cab:'cab-dentista',cerrado:[0,6],agenda:[['09:30',''],['10:30','Revisión'],['11:30','Empaste'],['12:30','Ortodoncia'],['16:30',''],['17:30','Blanqueamiento'],['18:30','Revisión']]},
   lavanderia:{c:'#0D9488',f:'#0F766E',foto:'lavanderia',cab:'cab-lavanderia',cerrado:[0],agenda:[['09:00','Entrega'],['10:00',''],['11:00','Recogida'],['12:00','Entrega'],['16:00','Recogida'],['17:00',''],['18:00','Entrega']]}
 };
@@ -2859,6 +2906,7 @@ var DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 var NUM={dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8};
 var k, cita, paso, citas, reloj=[];
+var QUIERO='Quiero uno así para mi negocio';
 
 function llano(t){ return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
 function ahora(){ var d=new Date(); return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
@@ -2880,7 +2928,9 @@ function burbuja(texto,quien){
 function opciones(lista){
   chips.textContent='';
   (lista||[]).forEach(function(o){ var b=document.createElement('button'); b.type='button'; b.textContent=o;
-    b.addEventListener('click',function(){ envia(o); }); chips.appendChild(b); });
+    if(o===QUIERO){ b.className='dv-principal'; b.addEventListener('click',function(){ window.location.hash='contacto'; try{ if(window.nbTrack) window.nbTrack('click_pedir_demo',{origen:'demo_interactiva'}); }catch(e){} }); }
+    else b.addEventListener('click',function(){ envia(o); });
+    chips.appendChild(b); });
   msgs.scrollTop=msgs.scrollHeight;
 }
 function responde(texto,lista){
@@ -2957,7 +3007,7 @@ function confirma(){
   pintaAgenda(d,cita.hora);
   aviso.querySelector('small').textContent=d.nombre+' a las '+cita.hora+': '+cita.servicio.toLowerCase();
   aviso.classList.add('si'); paso='hecho';
-  responde('¡Hecho, '+quien+'! Ya está en la agenda. Es una demostración: no se envía ningún aviso.',['Otra cita','Precios']);
+  responde('¡Hecho, '+quien+'! Ya está en la agenda. Es una demostración: no se envía ningún aviso.',[QUIERO,'Otra cita','Precios']);
 }
 function envia(texto){
   texto=texto.trim(); if(!texto) return;
@@ -3012,7 +3062,7 @@ function elige(nuevo){
   k=nuevo; var d=MIRADA[k], v=demo.style;
   v.setProperty('--acento',d.c); v.setProperty('--fuerte',d.f);
   v.setProperty('--rgb',[1,3,5].map(function(i){return parseInt(d.c.substr(i,2),16);}).join(','));
-  v.setProperty('--fondo-demo',url(d.foto+(window.matchMedia('(max-width:759px)').matches?'-alto':'-ancho')));
+  v.setProperty('--fondo-demo',d.foto?url(d.foto+(window.matchMedia('(max-width:759px)').matches?'-alto':'-ancho')):'linear-gradient(135deg,'+d.c+','+d.f+')');
   v.setProperty('--cab',d.cab?url(d.cab):'linear-gradient(135deg,'+d.c+','+d.f+')');
   var nombre=TEXTOS[k].nombre.split('·')[0].trim();
   q('.dv-negocio').textContent=nombre; q('.dv-agenda-de').textContent='Agenda de '+nombre;
@@ -3047,7 +3097,9 @@ if(window.IntersectionObserver) new IntersectionObserver(function(e){ var r=docu
 window.addEventListener('load',function(){ var r=document.getElementById('nb-root'); if(r) r.classList.toggle('dv-aparta',visible); });
 document.querySelectorAll('a[href="#demo"]:not(.nav-logo)').forEach(function(a){ a.addEventListener('click',function(){ if(window.matchMedia('(pointer: fine)').matches) setTimeout(function(){ campo.focus({preventScroll:true}); },600); }); });
 q('.dv-hora').textContent=ahora();
-elige('peluqueria'); mide();
+var pd=(window.location.search.match(/[?&]demo=([a-z]+)/)||[])[1];
+elige(pd&&MIRADA[pd]?pd:'peluqueria'); mide();
+if(pd&&MIRADA[pd]){ var ab=q('.dv-tabs button[aria-pressed=true]'), tb=q('.dv-tabs'); if(ab&&tb) tb.scrollLeft=Math.max(0,ab.offsetLeft-20); }
 })();
 </script>
 <style id="pagina-escaparate">

@@ -53,6 +53,10 @@
   '#nb-send:disabled{opacity:.5;cursor:default}' +
   '#nb-legal{font-size:11px;line-height:1.35;color:var(--nb-m);text-align:center;padding:0 12px 9px}' +
   '@media (max-width:480px){#nb-root{right:14px;bottom:14px}#nb-panel{position:fixed;left:8px;right:8px;bottom:96px;width:auto;height:auto;top:76px;max-height:none}#nb-tip{width:220px}}' +
+  '#nb-sug{display:flex;flex-wrap:wrap;gap:6px;padding:6px 12px 2px}' +
+  '#nb-sug button{background:transparent;border:1.5px solid rgba(124,109,240,.6);color:inherit;border-radius:16px;font-family:inherit;font-weight:600;font-size:13px;line-height:1.2;padding:7px 11px;cursor:pointer}' +
+  '#nb-sug button:hover{background:rgba(124,109,240,.18)}' +
+  '#nb-root.nb-aparta #nb-bot{opacity:0!important;pointer-events:none}' +
   '@media (prefers-reduced-motion:reduce){#nb-bot.nb-in,#nb-bot.nb-idle{animation:none;opacity:1;transform:none}}';
 
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
@@ -63,6 +67,7 @@
       '<div id="nb-head"><img src="' + LOGO + '" alt=""><div><b>Asistente IA de NodoBots</b><span>● En línea</span></div>' +
       '<button id="nb-close" aria-label="Cerrar chat">×</button></div>' +
       '<div id="nb-msgs" aria-live="polite"></div>' +
+      '<div id="nb-sug"></div>' +
       '<form id="nb-form"><input id="nb-in" type="text" placeholder="Escribe tu mensaje…" autocomplete="off" maxlength="600" aria-label="Tu mensaje">' +
       '<button id="nb-send" type="submit">Enviar</button></form>' +
       '<div id="nb-legal">Asistente automático con IA. Tus mensajes se envían a nuestros proveedores (incluida OpenAI) para responderte. No escribas datos de salud ni sensibles. <a href="/privacidad.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Más información</a></div>' +
@@ -75,6 +80,13 @@
   var msgs = root.querySelector('#nb-msgs'), form = root.querySelector('#nb-form'), inp = root.querySelector('#nb-in'), send = root.querySelector('#nb-send');
   tip.querySelector('span').textContent = SALUDO;
 
+  var movil = window.matchMedia && window.matchMedia('(max-width:759px)').matches;
+  var sug = root.querySelector('#nb-sug');
+  ['¿Cuánto cuesta?', '¿Cómo funciona?', '¿En cuánto tiempo estaría listo?', 'Quiero una demo gratuita'].forEach(function (q) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = q;
+    b.addEventListener('click', function () { inp.value = q; form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', { cancelable: true })); });
+    sug.appendChild(b);
+  });
   var historial = []; // {q:'V'|'A', t:'...'}
   var abierto = false, ocupado = false;
 
@@ -99,7 +111,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var txt = inp.value.trim(); if (!txt || ocupado) return;
-    inp.value = ''; burbuja(txt, 'V');
+    inp.value = ''; sug.style.display = 'none'; burbuja(txt, 'V');
     if (!window.__nbChatEv) { window.__nbChatEv = 1; try { if (window.nbTrack) window.nbTrack('chat_mensaje', { pagina: location.pathname }); } catch (err) {} }
     var conv = historial.slice(-14).map(function (h) { return h.q + ': ' + h.t; }).join('\n');
     historial.push({ q: 'V', t: txt });
@@ -133,9 +145,21 @@
     bot.classList.add('nb-in');
     setTimeout(function () {
       bot.classList.remove('nb-in'); bot.style.opacity = '1'; bot.style.transform = 'none';
-      if (!ss('nb-tip-off') && !abierto) tip.classList.add('nb-show');
+      if (!movil && !ss('nb-tip-off') && !abierto) tip.classList.add('nb-show');
     }, 1650);
   }, 2500);
+
+  // En móvil el botón se aparta cuando hay un botón o campo en la franja de abajo
+  if (movil && window.IntersectionObserver) {
+    var tocando = 0;
+    var banda = Math.max(60, Math.round(window.innerHeight)) ;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.target.__nbIn = e.isIntersecting; });
+      tocando = 0; document.querySelectorAll('[data-nb-obs]').forEach(function (n) { if (n.__nbIn) tocando++; });
+      root.classList.toggle('nb-aparta', tocando > 0 && !abierto);
+    }, { rootMargin: '-' + (banda - 84) + 'px 0px 0px 0px' });
+    document.querySelectorAll('a.btn-full,.btn-primary,.btn-rose,.btn-accent,.btn-white,.btn-outline,.dv-botones a,.service-link,#contact-form button,#contact-form input,.btn-diagnostico').forEach(function (n) { n.setAttribute('data-nb-obs', '1'); io.observe(n); });
+  }
 
   // Pequeño salto de vez en cuando mientras nadie lo usa
   setInterval(function () {
