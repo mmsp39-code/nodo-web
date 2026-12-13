@@ -1134,10 +1134,32 @@
       border-radius: 16px;
       border: 1px solid rgba(124,109,240,0.55);
       background: linear-gradient(135deg, rgba(124,109,240,0.18), rgba(56,189,248,0.12));
-      text-align: center;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      text-align: left;
       font-size: 1rem;
       line-height: 1.6;
       color: var(--text);
+    }
+    .oferta-nodi {
+      flex: 0 0 auto;
+      width: 128px;
+      height: 128px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 2px solid rgba(124,109,240,0.55);
+      background: #0e0b2a;
+    }
+    .oferta-texto p { margin: 0; }
+    .oferta-saludo {
+      margin-top: 0.6rem !important;
+      font-size: 0.88rem;
+      font-style: italic;
+      opacity: 0.85;
+    }
+    @media (max-width: 640px) {
+      .oferta-aviso { flex-direction: column; text-align: center; }
     }
     .oferta-aviso strong { color: inherit; font-weight: 800; }
     .precio-oferta {
@@ -2395,7 +2417,11 @@ html{scroll-padding-top:84px}[id]{scroll-margin-top:84px}
     </div>
 
     <div class="oferta-aviso reveal" role="note">
-      <strong>Oferta de diciembre:</strong> prueba Nodi 14 días en tu peluquería. Solo para las 3 primeras peluquerías de Alzira. Si no te convence, la retiramos y no pagas nada. Si continúas, alta de lanzamiento 149&nbsp;€ (antes 299&nbsp;€) y 95&nbsp;€/mes, IVA incluido.
+      <img class="oferta-nodi" src="img/nodi.webp" width="128" height="128" loading="lazy" alt="Nodi, la recepcionista virtual de NodoBots, saludando con auriculares y una agenda en la mano">
+      <div class="oferta-texto">
+        <p><strong>Oferta de diciembre:</strong> prueba Nodi 14 días en tu peluquería. Solo para las 3 primeras peluquerías de Alzira. Si no te convence, la retiramos y no pagas nada. Si continúas, alta de lanzamiento 149&nbsp;€ (antes 299&nbsp;€) y 95&nbsp;€/mes, IVA incluido.</p>
+        <p class="oferta-saludo">«Hola, soy Nodi, la recepcionista virtual de NodoBots. Te ayudo a atender a tus clientes y a apuntar sus citas, también cuando tu negocio está cerrado.»</p>
+      </div>
     </div>
 
     <div class="precios-grid">
