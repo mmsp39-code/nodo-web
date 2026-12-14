@@ -45,10 +45,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "&iquest;Cu&aacute;nto cuesta un bot de WhatsApp para mi restaurante en Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "El precio de un bot de WhatsApp para negocios locales var&iacute;a seg&uacute;n las funcionalidades. En NodoBots ofrecemos bots desde una tarifa mensual sin permanencia, con gesti&oacute;n de reservas, recordatorios autom&aacute;ticos y atenci&oacute;n 24/7."}},
-      {"@type": "Question", "name": "&iquest;Mis clientes tienen que descargar alguna app para reservar mesa?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben al n&uacute;mero de tu restaurante y el bot les gestiona la reserva directamente."}},
-      {"@type": "Question", "name": "&iquest;El bot puede gestionar diferentes turnos y mesas?", "acceptedAnswer": {"@type": "Answer", "text": "S&iacute;. El bot conoce los turnos de comida y cena, la capacidad de mesas y puede asignar reservas seg&uacute;n disponibilidad de cada turno."}},
-      {"@type": "Question", "name": "&iquest;Funciona para restaurantes fuera de Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "S&iacute;, montamos el bot para restaurantes de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicaci&oacute;n."}}
+      {"@type": "Question", "name": "¿Cómo pueden reservar mesa mis clientes por WhatsApp sin que yo coja el teléfono en pleno servicio?", "acceptedAnswer": {"@type": "Answer", "text": "El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, mira tu disponibilidad, encuentra mesa según el turno y confirma la reserva."}},
+      {"@type": "Question", "name": "¿Funciona cuando el restaurante está cerrado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda."}},
+      {"@type": "Question", "name": "¿El bot sabe diferenciar entre turnos y tamaños de mesa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Gestiona turnos de comida y cena, mesas para 2, 4 o grupos grandes, y asigna cada reserva al hueco correcto. Cuando piden mesa para un grupo grande o un evento, te avisa a ti directamente."}},
+      {"@type": "Question", "name": "¿Puede contestar preguntas sobre la carta, la terraza o los alérgenos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Contesta lo de siempre: menú del día, si tenéis terraza, horarios, dirección y opciones para alérgicos, según lo que tú le hayas indicado."}},
+      {"@type": "Question", "name": "¿Cuánto cuesta un bot para mi restaurante y hay permanencia?", "acceptedAnswer": {"@type": "Answer", "text": "El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso."}},
+      {"@type": "Question", "name": "¿Cuánto tardáis en dejarlo funcionando?", "acceptedAnswer": {"@type": "Answer", "text": "La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales."}}
     ]
   }
   </script>
@@ -195,7 +197,7 @@
     .faq-arrow{color:var(--text3);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
     .faq-item.open .faq-arrow{transform:rotate(180deg);color:var(--accent)}
     .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;font-size:.85rem;color:var(--text2);line-height:1.7}
-    .faq-item.open .faq-a{max-height:200px;padding:0 1.2rem 1rem}
+    .faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1rem}
 
     .cta-final{padding:5rem 0;text-align:center;background:linear-gradient(135deg,#92400e,#d97706,#f59e0b);position:relative;overflow:hidden}
     .cta-final::after{content:'\1F37D\FE0F';position:absolute;right:10%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.08;pointer-events:none}
@@ -443,11 +445,12 @@
     <span class="section-tag reveal">Preguntas frecuentes</span>
     <h2 class="section-h2 reveal" style="text-align:center">Preguntas frecuentes de los restaurantes</h2>
     <div class="faq-list">
-      <div class="faq-item reveal"><button class="faq-q">&iquest;Mis clientes tienen que descargar alguna app? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben a tu n&uacute;mero y el bot les gestiona la reserva.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">&iquest;El bot sabe diferenciar entre turnos y tama&ntilde;os de mesa? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">S&iacute;. Conoce los turnos de comida y cena, la capacidad de cada mesa y asigna las reservas seg&uacute;n disponibilidad real.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">&iquest;Qu&eacute; pasa si el cliente necesita hablar conmigo? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">El bot te avisa y t&uacute; tomas la conversaci&oacute;n. Siempre tienes el control.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">&iquest;Cu&aacute;nto cuesta un bot para mi restaurante en Alzira? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">Desde 95&#8364;/mes (IVA incluido), sin permanencia. Baja con 30 días de preaviso. La configuraci&oacute;n inicial es de 299&#8364; (IVA incluido) y se paga 50 % al empezar y 50 % cuando des el bot por bueno.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">&iquest;Funciona para restaurantes fuera de Alzira? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">S&iacute;. Montamos el bot para restaurantes de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicaci&oacute;n.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cómo pueden reservar mesa mis clientes por WhatsApp sin que yo coja el teléfono en pleno servicio? <span class="faq-arrow">▼</span></button><div class="faq-a">El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, mira tu disponibilidad, encuentra mesa según el turno y confirma la reserva.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Funciona cuando el restaurante está cerrado? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿El bot sabe diferenciar entre turnos y tamaños de mesa? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Gestiona turnos de comida y cena, mesas para 2, 4 o grupos grandes, y asigna cada reserva al hueco correcto. Cuando piden mesa para un grupo grande o un evento, te avisa a ti directamente.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Puede contestar preguntas sobre la carta, la terraza o los alérgenos? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Contesta lo de siempre: menú del día, si tenéis terraza, horarios, dirección y opciones para alérgicos, según lo que tú le hayas indicado.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi restaurante y hay permanencia? <span class="faq-arrow">▼</span></button><div class="faq-a">El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto tardáis en dejarlo funcionando? <span class="faq-arrow">▼</span></button><div class="faq-a">La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales.</div></div>
     </div>
   </div>
 </section>

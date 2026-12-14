@@ -45,8 +45,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "¿Mis clientes tienen que descargar alguna app?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben al número de tu lavandería y el bot les contesta."}},
-      {"@type": "Question", "name": "¿Funciona para lavanderías fuera de Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, montamos el bot para lavanderías de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación."}}
+      {"@type": "Question", "name": "¿Cómo pueden preguntar precios o pedir una recogida mis clientes por WhatsApp sin que yo coja el teléfono?", "acceptedAnswer": {"@type": "Answer", "text": "El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, contesta precios, horarios y plazos, y si ofreces recogida a domicilio recoge la dirección y el día que le viene bien."}},
+      {"@type": "Question", "name": "¿Funciona cuando la lavandería está cerrada?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda."}},
+      {"@type": "Question", "name": "¿Puede avisar a los clientes de que su ropa está lista?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cuando terminas el trabajo, el bot avisa al cliente de que su ropa está lista para recoger, sin llamadas."}},
+      {"@type": "Question", "name": "¿Sabe cuánto cuesta un edredón y cuánto tarda cada servicio?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Le indicas tus servicios (lavado, planchado, limpieza en seco, edredones...), sus precios y plazos, y contesta siempre lo que tú hayas indicado."}},
+      {"@type": "Question", "name": "¿Cuánto cuesta un bot para mi lavandería y hay permanencia?", "acceptedAnswer": {"@type": "Answer", "text": "El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso."}},
+      {"@type": "Question", "name": "¿Cuánto tardáis en dejarlo funcionando?", "acceptedAnswer": {"@type": "Answer", "text": "La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales."}}
     ]
   }
   </script>
@@ -193,7 +197,7 @@
     .faq-arrow{color:var(--text3);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
     .faq-item.open .faq-arrow{transform:rotate(180deg);color:var(--rose)}
     .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;font-size:.85rem;color:var(--text2);line-height:1.7}
-    .faq-item.open .faq-a{max-height:200px;padding:0 1.2rem 1rem}
+    .faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1rem}
 
     .cta-final{padding:5rem 0;text-align:center;background:linear-gradient(135deg,#9f1239,#e11d48,#ec4899);position:relative;overflow:hidden}
     .cta-final::after{content:'✂️';position:absolute;right:10%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.08;pointer-events:none}
@@ -439,11 +443,12 @@
     <span class="section-tag reveal">Preguntas frecuentes</span>
     <h2 class="section-h2 reveal" style="text-align:center">Preguntas frecuentes de las lavanderías</h2>
     <div class="faq-list">
-      <div class="faq-item reveal"><button class="faq-q">¿Mis clientes tienen que descargar alguna app? <span class="faq-arrow">▼</span></button><div class="faq-a">No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben a tu número y el bot les gestiona la cita.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿El bot sabe diferenciar entre servicios? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Sabe los servicios que le indiques (lavado, planchado, limpieza en seco, edredones...) con sus precios y plazos, y contesta según lo que pida el cliente.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Qué pasa si el cliente necesita hablar conmigo? <span class="faq-arrow">▼</span></button><div class="faq-a">El bot te avisa y tú tomas la conversación. Siempre tienes el control.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi lavandería en Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Desde 95€/mes (IVA incluido), sin permanencia. Baja con 30 días de preaviso. La configuración inicial es de 299€ (IVA incluido) y se paga 50 % al empezar y 50 % cuando des el bot por bueno.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Funciona para lavanderías fuera de Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Montamos el bot para lavanderías de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cómo pueden preguntar precios o pedir una recogida mis clientes por WhatsApp sin que yo coja el teléfono? <span class="faq-arrow">▼</span></button><div class="faq-a">El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, contesta precios, horarios y plazos, y si ofreces recogida a domicilio recoge la dirección y el día que le viene bien.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Funciona cuando la lavandería está cerrada? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Puede avisar a los clientes de que su ropa está lista? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Cuando terminas el trabajo, el bot avisa al cliente de que su ropa está lista para recoger, sin llamadas.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Sabe cuánto cuesta un edredón y cuánto tarda cada servicio? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Le indicas tus servicios (lavado, planchado, limpieza en seco, edredones...), sus precios y plazos, y contesta siempre lo que tú hayas indicado.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi lavandería y hay permanencia? <span class="faq-arrow">▼</span></button><div class="faq-a">El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto tardáis en dejarlo funcionando? <span class="faq-arrow">▼</span></button><div class="faq-a">La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales.</div></div>
     </div>
   </div>
 </section>
