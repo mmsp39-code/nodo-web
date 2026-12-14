@@ -45,10 +45,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "Cuánto cuesta un bot de WhatsApp para mi taller mecánico en Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "El precio de un bot de WhatsApp para negocios locales varia según las funcionalidades. En NodoBots ofrecemos bots desde una tarifa mensual sin permanencia, con gestión de citas, recordatorios automáticos y atención 24/7."}},
-      {"@type": "Question", "name": "Mis clientes tienen que descargar alguna app para pedir cita en el taller?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben al número de tu taller y el bot les gestiona la cita directamente."}},
-      {"@type": "Question", "name": "El bot puede gestionar diferentes servicios y mecánicos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El bot sabe tus servicios (revisión ITV, cambio de aceite, reparaciones, neumáticos...), sus precios estimados y duración, y puede asignar citas al mecánico correcto según disponibilidad."}},
-      {"@type": "Question", "name": "Funciona para talleres fuera de Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, montamos el bot para talleres de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación."}}
+      {"@type": "Question", "name": "¿Cómo pueden pedir cita mis clientes por WhatsApp si estoy debajo de un coche?", "acceptedAnswer": {"@type": "Answer", "text": "El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, mira tu Google Calendar, encuentra hueco para la ITV, revisión o reparación y apunta la cita."}},
+      {"@type": "Question", "name": "¿Funciona cuando el taller está cerrado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda."}},
+      {"@type": "Question", "name": "¿Puede avisar al cliente de que su coche está listo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cuando terminas la reparación, el bot avisa al cliente de que su coche está listo para recoger, sin llamadas. También avisa cuando se acerca la fecha de la ITV."}},
+      {"@type": "Question", "name": "¿Gestiona varios mecánicos y elevadores?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Si tenéis más de un mecánico o elevador, el bot asigna la cita al puesto correcto según disponibilidad."}},
+      {"@type": "Question", "name": "¿Cuánto cuesta un bot para mi taller y hay permanencia?", "acceptedAnswer": {"@type": "Answer", "text": "El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso."}},
+      {"@type": "Question", "name": "¿Cuánto tardáis en dejarlo funcionando?", "acceptedAnswer": {"@type": "Answer", "text": "La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales."}}
     ]
   }
   </script>
@@ -195,7 +197,7 @@
     .faq-arrow{color:var(--text3);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
     .faq-item.open .faq-arrow{transform:rotate(180deg);color:var(--accent-dark)}
     .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;font-size:.85rem;color:var(--text2);line-height:1.7}
-    .faq-item.open .faq-a{max-height:200px;padding:0 1.2rem 1rem}
+    .faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1rem}
 
     .cta-final{padding:5rem 0;text-align:center;background:linear-gradient(135deg,#0f172a,#1e293b,#475569);position:relative;overflow:hidden}
     .cta-final::after{content:'\1F527';position:absolute;right:10%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.06;pointer-events:none}
@@ -443,12 +445,12 @@
     <span class="section-tag reveal">Preguntas frecuentes</span>
     <h2 class="section-h2 reveal" style="text-align:center">Preguntas frecuentes de los talleres</h2>
     <div class="faq-list">
-      <div class="faq-item reveal"><button class="faq-q">¿Mis clientes tienen que descargar alguna app? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben a tu número y el bot les gestiona la cita.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿El bot sabe diferenciar entre servicios del taller? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">Sí. Sabe que una revisión pre-ITV dura 1h y un cambio de embrague 4h. Busca el hueco adecuado según el servicio que pida el cliente.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Qué pasa si el cliente necesita hablar conmigo? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">El bot te avisa y tú tomas la conversación. Siempre tienes el control.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi taller en Alzira? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">Desde 95&#8364;/mes (IVA incluido), sin permanencia. Baja con 30 días de preaviso. La configuración inicial es de 299&#8364; (IVA incluido) y se paga 50 % al empezar y 50 % cuando des el bot por bueno.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Funciona para talleres fuera de Alzira? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">Sí. Montamos el bot para talleres de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Necesito conocimientos técnicos para usar el bot? <span class="faq-arrow">&#9660;</span></button><div class="faq-a">Cero. Tú nos das acceso a tu agenda de Google y nosotros hacemos todo lo demás. Si quieres cambiar horarios, servicios o respuestas, nos lo dices y lo actualizamos.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cómo pueden pedir cita mis clientes por WhatsApp si estoy debajo de un coche? <span class="faq-arrow">▼</span></button><div class="faq-a">El cliente escribe a tu WhatsApp. Nodi, la recepcionista virtual de NodoBots, mira tu Google Calendar, encuentra hueco para la ITV, revisión o reparación y apunta la cita.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Funciona cuando el taller está cerrado? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Puede avisar al cliente de que su coche está listo? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Cuando terminas la reparación, el bot avisa al cliente de que su coche está listo para recoger, sin llamadas. También avisa cuando se acerca la fecha de la ITV.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Gestiona varios mecánicos y elevadores? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Si tenéis más de un mecánico o elevador, el bot asigna la cita al puesto correcto según disponibilidad.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi taller y hay permanencia? <span class="faq-arrow">▼</span></button><div class="faq-a">El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto tardáis en dejarlo funcionando? <span class="faq-arrow">▼</span></button><div class="faq-a">La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales.</div></div>
     </div>
   </div>
 </section>

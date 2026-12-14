@@ -45,8 +45,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "¿Mis clientes tienen que descargar alguna app para pedir cita?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben al número de tu centro y el bot les gestiona la cita directamente."}},
-      {"@type": "Question", "name": "¿Funciona para centros de estética fuera de Alzira?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, montamos el bot para centros de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación."}}
+      {"@type": "Question", "name": "¿Cómo pueden reservar cita mis clientas por WhatsApp si estoy en pleno tratamiento?", "acceptedAnswer": {"@type": "Answer", "text": "Escriben a tu WhatsApp y Nodi, la recepcionista virtual de NodoBots, mira tu Google Calendar, propone un hueco según el tratamiento y apunta la cita. Tú no tienes que tocar el móvil."}},
+      {"@type": "Question", "name": "¿Funciona cuando el centro está cerrado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda."}},
+      {"@type": "Question", "name": "¿Sabe la duración y el precio de cada tratamiento?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Le indicas tus servicios (manicura, pedicura, depilación, faciales...) con sus precios y duración, y contesta a las preguntas de siempre sobre horarios y dirección."}},
+      {"@type": "Question", "name": "¿Qué pasa si una clienta cancela a última hora?", "acceptedAnswer": {"@type": "Answer", "text": "Si cancela, el hueco se libera al momento para que otra persona pueda cogerlo. Además, el bot manda recordatorios 24 h y 2 h antes para que confirmen o cancelen desde el propio WhatsApp."}},
+      {"@type": "Question", "name": "¿Cuánto cuesta un bot para mi centro de estética y hay permanencia?", "acceptedAnswer": {"@type": "Answer", "text": "El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso."}},
+      {"@type": "Question", "name": "¿Cuánto tardáis en dejarlo funcionando?", "acceptedAnswer": {"@type": "Answer", "text": "La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales."}}
     ]
   }
   </script>
@@ -193,7 +197,7 @@
     .faq-arrow{color:var(--text3);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
     .faq-item.open .faq-arrow{transform:rotate(180deg);color:var(--rose)}
     .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;font-size:.85rem;color:var(--text2);line-height:1.7}
-    .faq-item.open .faq-a{max-height:200px;padding:0 1.2rem 1rem}
+    .faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1rem}
 
     .cta-final{padding:5rem 0;text-align:center;background:linear-gradient(135deg,#9f1239,#e11d48,#ec4899);position:relative;overflow:hidden}
     .cta-final::after{content:'✂️';position:absolute;right:10%;top:50%;transform:translateY(-50%);font-size:200px;opacity:.08;pointer-events:none}
@@ -441,11 +445,12 @@
     <span class="section-tag reveal">Preguntas frecuentes</span>
     <h2 class="section-h2 reveal" style="text-align:center">Preguntas frecuentes de los centros de estética</h2>
     <div class="faq-list">
-      <div class="faq-item reveal"><button class="faq-q">¿Mis clientes tienen que descargar alguna app? <span class="faq-arrow">▼</span></button><div class="faq-a">No. Todo funciona por WhatsApp, que es lo que ya usan. Escriben a tu número y el bot les gestiona la cita.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿El bot sabe diferenciar entre servicios? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Sabe lo que dura cada tratamiento (por ejemplo, una manicura o una depilación) y busca el hueco adecuado según el servicio que pida el cliente.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Qué pasa si el cliente necesita hablar conmigo? <span class="faq-arrow">▼</span></button><div class="faq-a">El bot te avisa y tú tomas la conversación. Siempre tienes el control.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi centro de estética en Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Desde 95€/mes (IVA incluido), sin permanencia. Baja con 30 días de preaviso. La configuración inicial es de 299€ (IVA incluido) y se paga 50 % al empezar y 50 % cuando des el bot por bueno.</div></div>
-      <div class="faq-item reveal"><button class="faq-q">¿Funciona para centros de estética fuera de Alzira? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Montamos el bot para centros de estética de toda la Ribera Alta, Valencia y alrededores. El bot funciona igual independientemente de la ubicación.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cómo pueden reservar cita mis clientas por WhatsApp si estoy en pleno tratamiento? <span class="faq-arrow">▼</span></button><div class="faq-a">Escriben a tu WhatsApp y Nodi, la recepcionista virtual de NodoBots, mira tu Google Calendar, propone un hueco según el tratamiento y apunta la cita. Tú no tienes que tocar el móvil.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Funciona cuando el centro está cerrado? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. El bot atiende por WhatsApp (y Telegram) a cualquier hora, también de noche, en domingo y en festivo. A la mañana siguiente tienes las citas ya apuntadas en tu agenda.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Sabe la duración y el precio de cada tratamiento? <span class="faq-arrow">▼</span></button><div class="faq-a">Sí. Le indicas tus servicios (manicura, pedicura, depilación, faciales...) con sus precios y duración, y contesta a las preguntas de siempre sobre horarios y dirección.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Qué pasa si una clienta cancela a última hora? <span class="faq-arrow">▼</span></button><div class="faq-a">Si cancela, el hueco se libera al momento para que otra persona pueda cogerlo. Además, el bot manda recordatorios 24 h y 2 h antes para que confirmen o cancelen desde el propio WhatsApp.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto cuesta un bot para mi centro de estética y hay permanencia? <span class="faq-arrow">▼</span></button><div class="faq-a">El plan Básico cuesta 95 €/mes con 299 € de configuración, y el Profesional 149 €/mes con 349 €; todo con IVA incluido. No hay permanencia: puedes darte de baja con 30 días de aviso.</div></div>
+      <div class="faq-item reveal"><button class="faq-q">¿Cuánto tardáis en dejarlo funcionando? <span class="faq-arrow">▼</span></button><div class="faq-a">La primera versión suele estar lista en 5–7 días laborables desde que nos das la información de tu negocio. Después hay 1–2 semanas de ajuste con conversaciones reales.</div></div>
     </div>
   </div>
 </section>
